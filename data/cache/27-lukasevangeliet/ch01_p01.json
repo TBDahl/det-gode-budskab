@@ -1,0 +1,494 @@
+{
+  "verses": [
+    {
+      "v": 1,
+      "ord_for_ord": "Eftersom mange har forsøgt at sammenstille [en] beretning om de fuldbragte begivenheder iblandt os,",
+      "hverdagsdansk": "Eftersom mange allerede har forsøgt at skrive en samlet beretning om det, der er sket iblandt os,",
+      "new_paragraph": true
+    },
+    {
+      "v": 2,
+      "ord_for_ord": "ligesom de, [der] fra begyndelsen blev øjenvidner og ordets tjenere, har overleveret os [det],",
+      "hverdagsdansk": "sådan som det er blevet overleveret til os af dem, der fra begyndelsen var øjenvidner og blev tjenere for budskabet,",
+      "new_paragraph": false
+    },
+    {
+      "v": 3,
+      "ord_for_ord": "besluttede også jeg, efter at have fulgt alt nøje fra begyndelsen, at skrive i rækkefølge til dig, højtærede Teofilus,",
+      "hverdagsdansk": "har også jeg — efter grundigt at have undersøgt alt helt fra begyndelsen — besluttet at skrive en ordnet beretning til dig, højtærede Teofilus,",
+      "new_paragraph": false
+    },
+    {
+      "v": 4,
+      "ord_for_ord": "for at du kan erkende pålideligheden af de ord, som du er blevet undervist i.",
+      "hverdagsdansk": "så du kan få fuld vished om, at det, du er blevet undervist i, er pålideligt.",
+      "new_paragraph": false
+    },
+    {
+      "v": 5,
+      "ord_for_ord": "Der var i Judæas konge Herodes' dage en vis præst ved navn Zakarias fra Abijas skiftehold, og han havde [en] hustru af Arons døtre, og hendes navn [var] Elisabet.",
+      "hverdagsdansk": "På den tid, da Herodes var konge i Judæa, levede der en præst ved navn Zakarias, som hørte til Abijas præsteafdeling. Hans kone hed Elisabet og nedstammede fra Aron.",
+      "new_paragraph": true
+    },
+    {
+      "v": 6,
+      "ord_for_ord": "Men de var begge retfærdige over for Gud, levende i alle herrens bud og forskrifter uden dadel.",
+      "hverdagsdansk": "De var begge retskafne over for Gud og levede fuldstændig dadelfrit efter alle herrens bud og forskrifter.",
+      "new_paragraph": false
+    },
+    {
+      "v": 7,
+      "ord_for_ord": "Og de havde intet barn, eftersom Elisabet var ufrugtbar, og begge var langt fremme i deres dage.",
+      "hverdagsdansk": "Men de havde ingen børn, fordi Elisabet ikke kunne få børn, og de var begge blevet gamle.",
+      "new_paragraph": false
+    },
+    {
+      "v": 8,
+      "ord_for_ord": "Men det skete, mens han gjorde præstetjeneste i sit skifteholds rækkefølge over for Gud,",
+      "hverdagsdansk": "En dag, da det var hans afdelings tur til at gøre tjeneste for Gud,",
+      "new_paragraph": true
+    },
+    {
+      "v": 9,
+      "ord_for_ord": "[at] han efter præsteskabets skik fik loddet til at brænde røgelse, idet [han] gik ind i herrens tempel,",
+      "hverdagsdansk": "faldt loddet på ham til at gå ind i herrens tempel og tænde røgelsen, sådan som præsteskabets skik var.",
+      "new_paragraph": false
+    },
+    {
+      "v": 10,
+      "ord_for_ord": "og hele folkets skare var bedende udenfor ved røgningstimen;",
+      "hverdagsdansk": "Imens stod hele folkemængden udenfor og bad, mens røgelsen blev ofret.",
+      "new_paragraph": false
+    },
+    {
+      "v": 11,
+      "ord_for_ord": "men [en] herrens engel viste sig for ham, stående på højre [side] af røgelsesalteret.",
+      "hverdagsdansk": "Pludselig viste en engel fra herren sig for ham og stod til højre for røgelsesalteret.",
+      "new_paragraph": false
+    },
+    {
+      "v": 12,
+      "ord_for_ord": "Og Zakarias blev forfærdet, da [han] så [ham], og frygt faldt over ham.",
+      "hverdagsdansk": "Zakarias blev forskrækket, da han så ham, og blev grebet af frygt.",
+      "new_paragraph": false
+    },
+    {
+      "v": 13,
+      "ord_for_ord": "Men englen sagde til ham: Frygt ikke, Zakarias, fordi din bøn er blevet bønhørt, og din hustru Elisabet skal føde dig [en] søn, og du skal kalde hans navn Johannes;",
+      "hverdagsdansk": "Men englen sagde til ham: \"Vær ikke bange, Zakarias! Gud har hørt din bøn: Din kone Elisabet skal føde dig en søn, og du skal give ham navnet Johannes.",
+      "new_paragraph": false
+    },
+    {
+      "v": 14,
+      "ord_for_ord": "og der skal være glæde for dig og jubel, og mange skal glæde sig over hans fødsel;",
+      "hverdagsdansk": "Han vil bringe dig stor glæde og jubel, og mange vil glæde sig over hans fødsel.",
+      "new_paragraph": false
+    },
+    {
+      "v": 15,
+      "ord_for_ord": "for han skal være stor for herren, og vin og stærk drik skal han slet ikke drikke, og med hellig ånd skal han fyldes allerede fra sin mors liv,",
+      "hverdagsdansk": "For han skal blive stor i herrens øjne. Vin og stærke drikke må han aldrig drikke, og han vil blive fyldt med Helligånden allerede fra moders liv.",
+      "new_paragraph": false
+    },
+    {
+      "v": 16,
+      "ord_for_ord": "og mange af Israels sønner skal han vende tilbage til herren, deres Gud;",
+      "hverdagsdansk": "Han skal få mange i Israel til at vende om til herren, deres Gud.",
+      "new_paragraph": false
+    },
+    {
+      "v": 17,
+      "ord_for_ord": "og selv skal han gå foran ham i Elias' ånd og kraft for at vende fædres hjerter til børn og ulydige til retfærdiges sindelag, for at berede for herren [et] velforberedt folk.",
+      "hverdagsdansk": "Han skal gå foran ham med Elias' ånd og kraft for at skabe forsoning mellem fædre og børn og vende ulydige til retskafnes visdom — så han kan gøre et folk parat til herren.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 18,
+      "ord_for_ord": "Og Zakarias sagde til englen: Hvorpå skal jeg kende dette? For jeg er [en] gammel mand, og min hustru er langt fremme i sine dage.",
+      "hverdagsdansk": "Zakarias spurgte englen: \"Hvordan kan jeg være sikker på det? Jeg er jo en gammel mand, og min kone er også langt oppe i årene.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 19,
+      "ord_for_ord": "Og englen svarede [og] sagde til ham: Jeg er Gabriel, som står foran Gud, og jeg er udsendt for at tale til dig og forkynde dig dette gode budskab;",
+      "hverdagsdansk": "Englen svarede ham: \"Jeg er Gabriel, som står lige foran Gud! Jeg er sendt ud for at tale til dig og bringe dig dette gode budskab.",
+      "new_paragraph": false
+    },
+    {
+      "v": 20,
+      "ord_for_ord": "og se, du skal være tavs og ude af stand til at tale indtil den dag, da dette sker, til gengæld for at du ikke havde tillid til mine ord, som skal opfyldes til deres tid.",
+      "hverdagsdansk": "Men fordi du ikke troede på mine ord — som vil gå i opfyldelse til den fastsatte tid — skal du nu være stum og ikke kunne tale før den dag, det sker!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 21,
+      "ord_for_ord": "Og folket ventede på Zakarias, og de undrede sig over, [at] han tøvede i templet.",
+      "hverdagsdansk": "Imens stod folket udenfor og ventede på Zakarias og undrede sig over, at han var så længe inde i templet.",
+      "new_paragraph": true
+    },
+    {
+      "v": 22,
+      "ord_for_ord": "Men da han kom ud, kunne han ikke tale til dem, og de forstod, at han havde set [et] syn i templet; og selv gjorde han tegn til dem og forblev stum.",
+      "hverdagsdansk": "Da han endelig kom ud, kunne han ikke sige et ord til dem, så de forstod, at han havde haft et syn inde i templet. Han gjorde kun tegn til dem med hænderne og forblev stum.",
+      "new_paragraph": false
+    },
+    {
+      "v": 23,
+      "ord_for_ord": "Og det skete, da hans tjenestes dage var fuldendt, [at] han gik bort til sit hus.",
+      "hverdagsdansk": "Da hans tjenesteperiode var forbi, rejste han hjem til sig selv.",
+      "new_paragraph": false
+    },
+    {
+      "v": 24,
+      "ord_for_ord": "Men efter disse dage blev Elisabet, hans hustru, gravid; og hun holdt sig skjult [i] fem måneder, sigende,",
+      "hverdagsdansk": "Kort tid efter blev hans kone Elisabet gravid, og i fem måneder holdt hun sig hjemme for sig selv og sagde:",
+      "new_paragraph": false
+    },
+    {
+      "v": 25,
+      "ord_for_ord": "at: Således har herren gjort mod mig i dage, i hvilke han så til for at fjerne min vanære blandt mennesker.",
+      "hverdagsdansk": "\"Sådan har herren taget sig af mig og fjernet den skam, jeg har båret blandt folk!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 26,
+      "ord_for_ord": "Men i den sjette måned blev englen Gabriel udsendt fra Gud til [en] by i Galilæa, hvis navn [er] Nazaret,",
+      "hverdagsdansk": "I hendes sjette måned blev englen Gabriel sendt af Gud til en by i Galilæa, der hedder Nazaret,",
+      "new_paragraph": true
+    },
+    {
+      "v": 27,
+      "ord_for_ord": "til [en] ung kvinde forlovet med [en] mand, hvis navn [er] Josef, af Davids hus, og den unge kvindes navn [var] Mariam.",
+      "hverdagsdansk": "til en ung kvinde, der var forlovet med en mand ved navn Josef fra Davids slægt. Den unge kvinde hed Maria.",
+      "new_paragraph": false
+    },
+    {
+      "v": 28,
+      "ord_for_ord": "Og da [han] var kommet ind til hende, sagde [han]: Vær hilset, du benådede, herren [er] med dig.",
+      "hverdagsdansk": "Englen trådte ind til hende og sagde: \"Vær hilset, du som Gud har vist særlig nåde — herren er med dig!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 29,
+      "ord_for_ord": "Men hun blev stærkt forvirret over ordet og overvejede, hvad denne hilsen mon betød.",
+      "hverdagsdansk": "Maria blev dybt forvirret over de ord og spekulerede på, hvad den hilsen dog skulle betyde.",
+      "new_paragraph": false
+    },
+    {
+      "v": 30,
+      "ord_for_ord": "Og englen sagde til hende: Frygt ikke, Mariam, for du har fundet nåde hos Gud;",
+      "hverdagsdansk": "Da sagde englen til hende: \"Vær ikke bange, Maria! Du har fundet nåde hos Gud.",
+      "new_paragraph": false
+    },
+    {
+      "v": 31,
+      "ord_for_ord": "og se, du skal blive gravid i moders liv og føde [en] søn, og du skal kalde hans navn Jesus.",
+      "hverdagsdansk": "Du skal blive gravid og føde en søn, og du skal give ham navnet Jesus.",
+      "new_paragraph": false
+    },
+    {
+      "v": 32,
+      "ord_for_ord": "Han skal være stor og kaldes den Højestes søn, og herren Gud skal give ham hans fader Davids trone,",
+      "hverdagsdansk": "Han skal blive stor og kaldes den Højestes søn. Herren Gud vil give ham hans forfader Davids trone,",
+      "new_paragraph": false
+    },
+    {
+      "v": 33,
+      "ord_for_ord": "og han skal være konge over Jakobs hus i evighederne, og på hans kongemagt skal der ikke være ende.",
+      "hverdagsdansk": "og han skal regere over Jakobs slægt til evig tid, og hans rige skal aldrig få ende.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 34,
+      "ord_for_ord": "Men Mariam sagde til englen: Hvordan skal dette ske, eftersom jeg ikke kender [en] mand?",
+      "hverdagsdansk": "Maria spurgte englen: \"Hvordan skal det gå til? Jeg har jo aldrig været sammen med en mand.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 35,
+      "ord_for_ord": "Og englen svarede [og] sagde til hende: Hellig ånd skal komme over dig, og den Højestes kraft skal overskygge dig; derfor skal også det hellige, [der] fødes, kaldes Guds søn;",
+      "hverdagsdansk": "Englen svarede hende: \"Helligånden skal komme over dig, og den Højestes kraft skal hvile over dig som en sky. Derfor skal det hellige barn, der fødes, kaldes Guds søn.",
+      "new_paragraph": false
+    },
+    {
+      "v": 36,
+      "ord_for_ord": "og se, Elisabet, din slægtning, også hun har undfanget [en] søn i sin alderdom, og dette er sjette måned for hende, den kaldte ufrugtbare;",
+      "hverdagsdansk": "Og tænk på din slægtning Elisabet: Hun venter også en søn i sin høje alder — hun, som man sagde ikke kunne få børn, er nu i sjette måned.",
+      "new_paragraph": false
+    },
+    {
+      "v": 37,
+      "ord_for_ord": "for intet ord skal være umuligt hos Gud.",
+      "hverdagsdansk": "For intet er umuligt for Gud.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 38,
+      "ord_for_ord": "Men Mariam sagde: Se, herrens slavekvinde; lad det ske for mig efter dit ord. Og englen gik bort fra hende.",
+      "hverdagsdansk": "Da sagde Maria: \"Jeg er herrens tjenerinde — lad det ske med mig, som du har sagt!\" Og så forlod englen hende.",
+      "new_paragraph": false
+    },
+    {
+      "v": 39,
+      "ord_for_ord": "Men Mariam rejste sig i de dage [og] drog med hast til bjerglandet, til [en] by i Juda,",
+      "hverdagsdansk": "Kort tid efter gjorde Maria sig klar og skyndte sig op i Judæas højland til den by, hvor Zakarias boede.",
+      "new_paragraph": true
+    },
+    {
+      "v": 40,
+      "ord_for_ord": "og hun gik ind i Zakarias' hus og hilste på Elisabet.",
+      "hverdagsdansk": "Hun gik ind i huset og hilste på Elisabet.",
+      "new_paragraph": false
+    },
+    {
+      "v": 41,
+      "ord_for_ord": "Og det skete, da Elisabet hørte Marias hilsen, [at] spædbarnet sprang i hendes liv, og Elisabet blev fyldt med hellig ånd,",
+      "hverdagsdansk": "Lige som Elisabet hørte Marias hilsen, sprang barnet i hendes mave, og Elisabet blev fyldt med Helligånden.",
+      "new_paragraph": false
+    },
+    {
+      "v": 42,
+      "ord_for_ord": "og hun råbte med højt råb og sagde: Velsignet [er] du blandt kvinder, og velsignet [er] dit livs frugt.",
+      "hverdagsdansk": "Hun udbrød med høj røst: \"Velsignet er du blandt alle kvinder, og velsignet er det barn, du bærer!",
+      "new_paragraph": false
+    },
+    {
+      "v": 43,
+      "ord_for_ord": "Og hvorfra [kommer] dette til mig, at min herres mor kommer til mig?",
+      "hverdagsdansk": "Hvordan kan det dog være, at min herres mor kommer på besøg hos mig?",
+      "new_paragraph": false
+    },
+    {
+      "v": 44,
+      "ord_for_ord": "For se, da lyden af din hilsen nåede mine ører, sprang spædbarnet med jubel i mit liv.",
+      "hverdagsdansk": "For så snart lyden af din hilsen nåede mine ører, sprang barnet i min mave af glæde!",
+      "new_paragraph": false
+    },
+    {
+      "v": 45,
+      "ord_for_ord": "Og lykkelig [er] hun, [som] har fattet tillid til, at der skal være fuldførelse af det, [der er] talt til hende fra herren.",
+      "hverdagsdansk": "Lykkelig er du, fordi du troede på, at det, herren har sagt til dig, vil gå i opfyldelse!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 46,
+      "ord_for_ord": "Og Mariam sagde: Min sjæl priser herren højt,",
+      "hverdagsdansk": "Da sagde Maria: \"Min sjæl lovpriser herren,",
+      "new_paragraph": true
+    },
+    {
+      "v": 47,
+      "ord_for_ord": "og min ånd jublede over Gud, min redningsmand;",
+      "hverdagsdansk": "og min ånd jubler over Gud, min redningsmand!",
+      "new_paragraph": false
+    },
+    {
+      "v": 48,
+      "ord_for_ord": "fordi han så ned til sin slavekvindes ringhed, for se, fra nu af skal alle slægterne prise mig lykkelig;",
+      "hverdagsdansk": "For han har set i nåde til sin ringe tjenerinde — ja, fra nu af skal alle generationer kalde mig lykkelig!",
+      "new_paragraph": false
+    },
+    {
+      "v": 49,
+      "ord_for_ord": "fordi den Mægtige har gjort store [ting] mod mig, og helligt [er] hans navn,",
+      "hverdagsdansk": "Den Almægtige har gjort store ting imod mig; helligt er hans navn!",
+      "new_paragraph": false
+    },
+    {
+      "v": 50,
+      "ord_for_ord": "og hans barmhjertighed [er] fra slægt til slægt mod dem, [der] frygter ham.",
+      "hverdagsdansk": "Hans barmhjertighed varer fra slægt til slægt mod dem, der ærer ham.",
+      "new_paragraph": false
+    },
+    {
+      "v": 51,
+      "ord_for_ord": "Han øvede vælde med sin arm, han spredte hovmodige i deres hjertes tanke;",
+      "hverdagsdansk": "Han har vist sin styrke med sin arm og splittet dem, der er hovmodige i deres tanker.",
+      "new_paragraph": false
+    },
+    {
+      "v": 52,
+      "ord_for_ord": "han styrtede magthavere ned fra troner og ophøjede ringe,",
+      "hverdagsdansk": "Han har styrtet magthavere fra tronen og løftet de små op;",
+      "new_paragraph": false
+    },
+    {
+      "v": 53,
+      "ord_for_ord": "sultne mættede han med gode gaver og rige sendte han tomhændede bort.",
+      "hverdagsdansk": "sultne har han mættet med gode gaver, men rige har han sendt tomhændede væk.",
+      "new_paragraph": false
+    },
+    {
+      "v": 54,
+      "ord_for_ord": "Han tog sig af Israel, sin tjener, for at huske barmhjertighed,",
+      "hverdagsdansk": "Han har taget sig af sin tjener Israel og husket sin barmhjertighed —",
+      "new_paragraph": false
+    },
+    {
+      "v": 55,
+      "ord_for_ord": "ligesom han talte til vore fædre, mod Abraham og hans afkom til evig tid.",
+      "hverdagsdansk": "præcis som han lovede vores forfædre, Abraham og hans efterkommere, til evig tid.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 56,
+      "ord_for_ord": "Men Mariam blev hos hende omkring tre måneder, og vendte tilbage til sit hus.",
+      "hverdagsdansk": "Maria blev hos Elisabet i omkring tre måneder og rejste så hjem til sig selv.",
+      "new_paragraph": false
+    },
+    {
+      "v": 57,
+      "ord_for_ord": "Men for Elisabet blev tiden fuldendt til at hun skulle føde, og hun fødte [en] søn.",
+      "hverdagsdansk": "Så kom tiden, hvor Elisabet skulle føde, og hun fik en søn.",
+      "new_paragraph": true
+    },
+    {
+      "v": 58,
+      "ord_for_ord": "Og hendes naboer og slægtninge hørte, at herren havde vist sin barmhjertighed stor mod hende, og de glædede sig sammen med hende.",
+      "hverdagsdansk": "Hendes naboer og familie hørte, hvor stor barmhjertighed herren havde vist hende, og de glædede sig sammen med hende.",
+      "new_paragraph": false
+    },
+    {
+      "v": 59,
+      "ord_for_ord": "Og det skete på den ottende dag, [at] de kom for at omskære barnet, og de ville kalde det efter dets fars navn Zakarias.",
+      "hverdagsdansk": "På den ottende dag kom de for at omskære drengen, og de ville kalde ham Zakarias efter hans far.",
+      "new_paragraph": false
+    },
+    {
+      "v": 60,
+      "ord_for_ord": "Og hans mor svarede [og] sagde: Nej, men han skal kaldes Johannes.",
+      "hverdagsdansk": "Men hans mor sagde: \"Nej, han skal hedde Johannes!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 61,
+      "ord_for_ord": "Og de sagde til hende, at: Der er ingen i din slægt, som kaldes med dette navn.",
+      "hverdagsdansk": "\"Der er jo ingen i din familie, der hedder sådan!\" indvendte de.",
+      "new_paragraph": false
+    },
+    {
+      "v": 62,
+      "ord_for_ord": "Men de gjorde tegn til hans far, hvad han måtte ønske, [at] han skulle kaldes.",
+      "hverdagsdansk": "Så gjorde de tegn til faren for at høre, hvad han ville have, drengen skulle hedde.",
+      "new_paragraph": false
+    },
+    {
+      "v": 63,
+      "ord_for_ord": "Og efter at have bedt om [en] lille skrivetavle skrev [han], sigende: Johannes er hans navn. Og alle undrede sig.",
+      "hverdagsdansk": "Zakarias bad om en skrivetavle og skrev: \"Han hedder Johannes.\" Det undrede de sig alle sammen over.",
+      "new_paragraph": false
+    },
+    {
+      "v": 64,
+      "ord_for_ord": "Men hans mund blev åbnet øjeblikkeligt og hans tunge, og han talte, lovprisende Gud.",
+      "hverdagsdansk": "I samme øjeblik kunne han pludselig tale igen, og han begyndte straks at lovprise Gud.",
+      "new_paragraph": false
+    },
+    {
+      "v": 65,
+      "ord_for_ord": "Og ærefrygt kom over alle, [der] boede omkring dem, og i hele Judæas bjergland blev alle disse ord talt vidt omkring,",
+      "hverdagsdansk": "Alle naboerne blev grebet af ærefrygt, og i hele Judæas højland snakkede folk om alt det, der var sket.",
+      "new_paragraph": false
+    },
+    {
+      "v": 66,
+      "ord_for_ord": "og alle, [der] hørte [det], lagde [det] i deres hjerte, sigende: Hvad skal dette barn dog blive? For herrens hånd var med ham.",
+      "hverdagsdansk": "Alle, der hørte det, lagde sig det på sinde og spurgte: \"Hvad skal der dog blive af det barn?\" For herrens hånd var tydeligt med ham.",
+      "new_paragraph": false
+    },
+    {
+      "v": 67,
+      "ord_for_ord": "Og Zakarias, hans far, blev fyldt med hellig ånd og profeterede, sigende:",
+      "hverdagsdansk": "Og hans far Zakarias blev fyldt med Helligånden og profeterede:",
+      "new_paragraph": true
+    },
+    {
+      "v": 68,
+      "ord_for_ord": "Priset [er] herren, Israels Gud, fordi han har set til og bragt forløsning for sit folk,",
+      "hverdagsdansk": "\"Lovet er herren, Israels Gud, for han har taget sig af sit folk og skaffet det frihed!",
+      "new_paragraph": false
+    },
+    {
+      "v": 69,
+      "ord_for_ord": "og rejst [et] frelsens horn for os i sin tjener Davids hus,",
+      "hverdagsdansk": "Han har rejst en stærk redningsmand for os i sin tjener Davids slægt —",
+      "new_paragraph": false
+    },
+    {
+      "v": 70,
+      "ord_for_ord": "ligesom han talte gennem sine hellige profeters mund fra ældgammel tid,",
+      "hverdagsdansk": "sådan som han fra ældgammel tid har lovet gennem sine hellige profeter:",
+      "new_paragraph": false
+    },
+    {
+      "v": 71,
+      "ord_for_ord": "redning fra vore fjender og fra alle deres hånd, [som] hader os,",
+      "hverdagsdansk": "redning fra vores fjender og fra alle dem, der hader os.",
+      "new_paragraph": false
+    },
+    {
+      "v": 72,
+      "ord_for_ord": "at øve barmhjertighed mod vore fædre og huske sin hellige pagt,",
+      "hverdagsdansk": "Han viser barmhjertighed mod vores forfædre og husker sin hellige pagt,",
+      "new_paragraph": false
+    },
+    {
+      "v": 73,
+      "ord_for_ord": "[den] ed, som han svor over for Abraham, vor far, at give os",
+      "hverdagsdansk": "den ed, han svor til vores stamfar Abraham: at give os",
+      "new_paragraph": false
+    },
+    {
+      "v": 74,
+      "ord_for_ord": "at vi uden frygt, befriet fra fjenders hånd, kan tjene ham",
+      "hverdagsdansk": "at vi, befriet fra vores fjenders magt, kan tjene ham uden frygt,",
+      "new_paragraph": false
+    },
+    {
+      "v": 75,
+      "ord_for_ord": "i hellighed og retfærdighed foran ham alle vore dage.",
+      "hverdagsdansk": "i hellighed og retfærdighed for hans øjne alle vores dage.",
+      "new_paragraph": false
+    },
+    {
+      "v": 76,
+      "ord_for_ord": "Og du, barn, skal kaldes den Højestes profet, for du skal gå foran for herrens ansigt for at berede hans veje,",
+      "hverdagsdansk": "Og du, mit barn, skal kaldes den Højestes profet! For du skal gå foran herren og bane vej for ham,",
+      "new_paragraph": false
+    },
+    {
+      "v": 77,
+      "ord_for_ord": "for at give kundskab om redning til hans folk ved tilgivelse for deres synder,",
+      "hverdagsdansk": "og give hans folk kundskab om redningen gennem tilgivelse for deres synder —",
+      "new_paragraph": false
+    },
+    {
+      "v": 78,
+      "ord_for_ord": "på grund af vor Guds inderlige barmhjertighed, ved hvilken [en] solopgang fra det høje skal besøge os,",
+      "hverdagsdansk": "på grund af vores Guds dybe barmhjertighed, som vil lade et lys fra det høje bryde frem over os",
+      "new_paragraph": false
+    },
+    {
+      "v": 79,
+      "ord_for_ord": "for at skinne for dem, [der] sidder i mørke og dødens skygge, for at lede vore fødder ind på fredens vej.",
+      "hverdagsdansk": "for at lyse for dem, der sidder i mørke og dødens skygge, og lede vores fødder ind på fredens vej.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 80,
+      "ord_for_ord": "Men barnet voksede og blev stærkt i ånd, og han var i ødemarkerne indtil dagen for sin fremtræden for Israel.",
+      "hverdagsdansk": "Drengen voksede op og blev stærk i ånden, og han opholdt sig i ørkenen indtil den dag, han trådte offentligt frem for Israel.",
+      "new_paragraph": true
+    }
+  ],
+  "notes": [
+    {
+      "note": "»Abijas skiftehold« (1:5) var den 8. af de 24 præsteafdelinger, som på skift gjorde tjeneste i templet en uge ad gangen (1 Krøn 24:10).",
+      "ref": "1:5"
+    },
+    {
+      "note": "Marias lovsang (1:46–55, latinsk Magnificat) og Zakarias' lovsang (1:68–79, Benedictus) er udformet i tæt tilknytning til Det Gamle Testamentes salmer og Hannas lovsang (1 Sam 2:1–10) i græsk Septuaginta-stil.",
+      "ref": "1:46–79"
+    }
+  ]
+}

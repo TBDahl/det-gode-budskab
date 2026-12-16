@@ -1,0 +1,230 @@
+{
+  "verses": [
+    {
+      "v": 1,
+      "ord_for_ord": "Men [der] var et menneske af farisæerne, Nikodemus [var] hans navn, en leder af judæerne;",
+      "hverdagsdansk": "Der var en mand blandt farisæerne ved navn Nikodemus, som var medlem af det jødiske råd.",
+      "new_paragraph": true
+    },
+    {
+      "v": 2,
+      "ord_for_ord": "han kom til ham om natten og sagde til ham: Rabbi, vi ved, at fra Gud er du kommet [som] lærer; for ingen kan gøre disse tegn, som du gør, hvis ikke Gud er med ham.",
+      "hverdagsdansk": "Han kom til Jesus om natten og sagde til ham: \"Rabbi, vi ved, at du er en lærer, der er kommet fra Gud; for ingen kan gøre sådanne tegn, som du gør, uden at Gud er med ham.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 3,
+      "ord_for_ord": "Jesus svarede og sagde til ham: Amen, amen siger jeg til dig, hvis ikke nogen bliver født ovenfra, kan han ikke se Guds kongemagt.",
+      "hverdagsdansk": "Jesus svarede ham: \"Det siger jeg dig rent ud: Hvis ikke et menneske bliver født ovenfra, kan det ikke se Guds rige.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 4,
+      "ord_for_ord": "Nikodemus siger til ham: Hvordan kan et menneske fødes, værende gammelt? Kan han gå ind i sin mors moderskød for anden gang og blive født?",
+      "hverdagsdansk": "Nikodemus spurgte ham: \"Hvordan kan et menneske blive født, når det er gammelt? Man kan vel ikke komme ind i sin mors mave igen og blive født en gang til?\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 5,
+      "ord_for_ord": "Jesus svarede: Amen, amen siger jeg til dig, hvis ikke nogen bliver født af vand og ånd, kan han ikke gå ind i Guds kongemagt.",
+      "hverdagsdansk": "Jesus svarede: \"Det siger jeg dig rent ud: Hvis ikke man bliver født af vand og ånd, kan man ikke komme ind i Guds rige.",
+      "new_paragraph": false
+    },
+    {
+      "v": 6,
+      "ord_for_ord": "Det fødte af kødet er kød, og det fødte af ånden er ånd.",
+      "hverdagsdansk": "Det, der er født af kød og blod, er jordisk natur; men det, der er født af ånden, er ånd.",
+      "new_paragraph": false
+    },
+    {
+      "v": 7,
+      "ord_for_ord": "Undr dig ikke over, at jeg sagde til dig: I må fødes ovenfra.",
+      "hverdagsdansk": "Du skal ikke undre dig over, at jeg sagde til dig: I må fødes ovenfra.",
+      "new_paragraph": false
+    },
+    {
+      "v": 8,
+      "ord_for_ord": "Vinden blæser, hvor den vil, og du hører dens lyd, men du ved ikke, hvorfra den kommer og hvorhen den går; således er enhver, den fødte af ånden.",
+      "hverdagsdansk": "Vinden blæser, hvorhen den vil, og du hører den suse, men du ved ikke, hvor den kommer fra, eller hvor den farer hen. Sådan er det også med enhver, der er født af ånden.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 9,
+      "ord_for_ord": "Nikodemus svarede og sagde til ham: Hvordan kan disse [ting] ske?",
+      "hverdagsdansk": "Nikodemus spurgte ham: \"Hvordan kan det lade sig gøre?\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 10,
+      "ord_for_ord": "Jesus svarede og sagde til ham: Du er Israels lærer og kender ikke disse [ting]?",
+      "hverdagsdansk": "Jesus svarede ham: \"Du er Israels store lærer, og så forstår du ikke det her?",
+      "new_paragraph": false
+    },
+    {
+      "v": 11,
+      "ord_for_ord": "Amen, amen siger jeg til dig, at hvad vi ved, taler vi, og hvad vi har set, vidner vi, og vores vidnesbyrd modtager I ikke.",
+      "hverdagsdansk": "Det siger jeg dig rent ud: Vi taler om det, vi ved, og vi vidner om det, vi har set — men I tager ikke imod vores vidnesbyrd.",
+      "new_paragraph": false
+    },
+    {
+      "v": 12,
+      "ord_for_ord": "Hvis jeg sagde jer de jordiske [ting] og I ikke sætter lid [til det], hvordan skal I sætte lid [til det], hvis jeg siger jer de himmelske [ting]?",
+      "hverdagsdansk": "Når I ikke engang tror mig, når jeg taler til jer om jordiske ting, hvordan skulle I så kunne tro, hvis jeg taler til jer om himmelske ting?",
+      "new_paragraph": false
+    },
+    {
+      "v": 13,
+      "ord_for_ord": "Og ingen er steget op til himlen undtagen den fra himlen nedstegne, menneskesønnen.",
+      "hverdagsdansk": "Ingen anden er steget op til himlen end ham, der er steget ned fra himlen: menneskesønnen.",
+      "new_paragraph": false
+    },
+    {
+      "v": 14,
+      "ord_for_ord": "Og ligesom Moses ophøjede slangen i ørkenen, således må menneskesønnen ophøjes,",
+      "hverdagsdansk": "Og ligesom Moses løftede slangen op på en stang i ørkenen, sådan må menneskesønnen løftes op,",
+      "new_paragraph": false
+    },
+    {
+      "v": 15,
+      "ord_for_ord": "for at enhver, den sætter lid til i ham, skal have evigt liv.",
+      "hverdagsdansk": "for at enhver, der sætter sin lid til ham, skal få evigt liv.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 16,
+      "ord_for_ord": "For således elskede Gud verden, at han gav den enestående søn, for at enhver, den sætter lid til ham, ikke skal gå til grunde, men have evigt liv.",
+      "hverdagsdansk": "For så højt elskede Gud verden, at han gav sin enestående søn, for at enhver, der sætter sin lid til ham, ikke skal gå fortabt, men få evigt liv.",
+      "new_paragraph": true
+    },
+    {
+      "v": 17,
+      "ord_for_ord": "For Gud sendte ikke sønnen ind i verden, for at han skal dømme verden, men for at verden skal reddes ved ham.",
+      "hverdagsdansk": "Gud sendte nemlig ikke sin søn til verden for at dømme verden, men for at verden skal frelses gennem ham.",
+      "new_paragraph": false
+    },
+    {
+      "v": 18,
+      "ord_for_ord": "Den sætter lid til ham dømmes ikke; men den ikke sætter lid til er allerede dømt, fordi han ikke har sat lid til Guds enestående søns navn.",
+      "hverdagsdansk": "Den, der sætter sin lid til ham, bliver ikke dømt; men den, der ikke gør det, er allerede dømt, fordi han ikke har sat sin lid til Guds enestående søns navn.",
+      "new_paragraph": false
+    },
+    {
+      "v": 19,
+      "ord_for_ord": "Men dette er dommen, at lyset er kommet ind i verden, og menneskene elskede mørket mere end lyset, for deres gerninger var onde.",
+      "hverdagsdansk": "Og dommen består i dette: Lyset er kommet til verden, men menneskene foretrak mørket frem for lyset, fordi deres gerninger var onde.",
+      "new_paragraph": false
+    },
+    {
+      "v": 20,
+      "ord_for_ord": "For enhver, den slette [ting] udøvende, hader lyset og kommer ikke til lyset, for at hans gerninger ikke skal afsløres;",
+      "hverdagsdansk": "Enhver, der gør det onde, hader nemlig lyset og holder sig væk fra det, så hans gerninger ikke skal blive afsløret.",
+      "new_paragraph": false
+    },
+    {
+      "v": 21,
+      "ord_for_ord": "men den øvende sandheden kommer til lyset, for at hans gerninger skal åbenbares, at de er udført i Gud.",
+      "hverdagsdansk": "Men den, der lever i sandhed, kommer frem til lyset, så det kan ses, at hans gerninger er gjort i fællesskab med Gud.",
+      "new_paragraph": false
+    },
+    {
+      "v": 22,
+      "ord_for_ord": "Efter dette kom Jesus og hans disciple til det judæiske land, og der opholdt han sig med dem og døbte.",
+      "hverdagsdansk": "Derefter tog Jesus og hans disciple ud i Judæas landområder, og dér blev han sammen med dem og døbte.",
+      "new_paragraph": true
+    },
+    {
+      "v": 23,
+      "ord_for_ord": "Men også Johannes var døbende i Ænon nær Salim, fordi [der] var meget vand der, og de kom til og blev døbt;",
+      "hverdagsdansk": "Også Johannes døbte i Ænon i nærheden af Salim, for der var rigeligt med vand, og folk kom derud og blev døbt —",
+      "new_paragraph": false
+    },
+    {
+      "v": 24,
+      "ord_for_ord": "for Johannes var endnu ikke kastet i fængslet.",
+      "hverdagsdansk": "Johannes var nemlig endnu ikke blevet kastet i fængsel.",
+      "new_paragraph": false
+    },
+    {
+      "v": 25,
+      "ord_for_ord": "Da opstod [der] en strid fra Johannes' disciple med en judæer om renselse.",
+      "hverdagsdansk": "Nu opstod der en diskussion mellem Johannes' disciple og en jøde om rituel renselse.",
+      "new_paragraph": false
+    },
+    {
+      "v": 26,
+      "ord_for_ord": "Og de kom til Johannes og sagde til ham: Rabbi, den [som] var med dig på den anden side af Jordan, om hvem du har vidnet, se, han døber og alle kommer til ham.",
+      "hverdagsdansk": "De gik hen til Johannes og sagde til ham: \"Rabbi, ham, der var hos dig øst for Jordan, og som du har vidnet om — se, nu døber han selv, og alle strømmer hen til ham!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 27,
+      "ord_for_ord": "Johannes svarede og sagde: Et menneske kan ikke modtage noget som helst, hvis det ikke er givet ham fra himlen.",
+      "hverdagsdansk": "Johannes svarede: \"Et menneske kan ikke tage sig noget som helst, hvis det ikke er blevet givet det fra himlen.",
+      "new_paragraph": false
+    },
+    {
+      "v": 28,
+      "ord_for_ord": "I selv vidner for mig, at jeg sagde: Jeg er ikke den salvede, men at jeg er udsendt foran ham.",
+      "hverdagsdansk": "I kan selv bevidne, at jeg sagde: 'Jeg er ikke Messias, men jeg er sendt i forvejen for ham.'",
+      "new_paragraph": false
+    },
+    {
+      "v": 29,
+      "ord_for_ord": "Den havende bruden er brudgom; men brudgommens ven, den stående og hørende ham, glæder sig med glæde over brudgommens stemme. Denne min glæde er altså fuldendt.",
+      "hverdagsdansk": "Det er brudgommen, der skal have bruden; men brudgommens ven, som står ved siden af og lytter efter ham, glæder sig inderligt over at høre brudgommens stemme. Den glæde er nu blevet fuldkommen for mig.",
+      "new_paragraph": false
+    },
+    {
+      "v": 30,
+      "ord_for_ord": "Han må vokse, men jeg [må] blive mindre.",
+      "hverdagsdansk": "Han skal blive større, og jeg skal blive mindre.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 31,
+      "ord_for_ord": "Den ovenfra kommende er over alle. Den værende af jorden er af jorden og taler af jorden; den fra himlen kommende er over alle;",
+      "hverdagsdansk": "Den, der kommer ovenfra, står over alle andre. Den, der hører jorden til, er jordisk og taler ud fra det jordiske; men den, der kommer fra himlen, står over alle.",
+      "new_paragraph": true
+    },
+    {
+      "v": 32,
+      "ord_for_ord": "hvad han har set og hørt, dette vidner han, og hans vidnesbyrd modtager ingen.",
+      "hverdagsdansk": "Han vidner om det, han selv har set og hørt, men ingen tager imod hans vidnesbyrd.",
+      "new_paragraph": false
+    },
+    {
+      "v": 33,
+      "ord_for_ord": "Den [som] har modtaget hans vidnesbyrd har beseglet, at Gud er sanddru.",
+      "hverdagsdansk": "Den, der tager imod hans vidnesbyrd, bekræfter med sit segl, at Gud taler sandt.",
+      "new_paragraph": false
+    },
+    {
+      "v": 34,
+      "ord_for_ord": "For den, som Gud sendte, taler Guds ord, for han giver ikke ånden efter mål.",
+      "hverdagsdansk": "For den, som Gud har sendt, taler Guds egne ord — Gud giver ham jo ikke ånden i afmålte portioner.",
+      "new_paragraph": false
+    },
+    {
+      "v": 35,
+      "ord_for_ord": "Faren elsker sønnen, og han har givet alt i hans hånd.",
+      "hverdagsdansk": "Faren elsker sønnen og har lagt alting i hans hånd.",
+      "new_paragraph": false
+    },
+    {
+      "v": 36,
+      "ord_for_ord": "Den sætter lid til sønnen har evigt liv; men den ulydige mod sønnen skal ikke se liv, men Guds vrede bliver over ham.",
+      "hverdagsdansk": "Den, der sætter sin lid til sønnen, har evigt liv; men den, der nægter at adlyde sønnen, skal ikke få livet at se — Guds vrede hviler stadig over ham.",
+      "new_paragraph": false
+    }
+  ],
+  "notes": [
+    {
+      "note": "Samtalen med Nikodemus bygger på to græske dobbeltbetydninger: ἄνωθεν (v. 3, 7) betyder både \"ovenfra\" og \"på ny/igen\" (hvor Nikodemus i v. 4 kun fanger sidstnævnte), og πνεῦμα (v. 8) betyder både \"vind\" og \"ånd\". I v. 13 udelader SBLGNT (med P66, P75, Sinaiticus, Vaticanus) den senere tilføjelse \"som er i himlen\". I v. 14 alluderes til kobberslangen i 4 Mos 21:8–9 (\"ophøjes\" peger hos Johannes både på korsfæstelsen og herliggørelsen).",
+      "ref": "3:1–15"
+    },
+    {
+      "note": "I Johannesevangeliet går overgangen mellem Jesus' tale og evangelistens egen refleksion ofte glidende i ét (v. 16–21 og v. 31–36, da antikke græske håndskrifter ikke havde anførselstegn). Πιστεύω gengives gennemgående med \"sætte lid til\" / \"stole på\". I v. 24 bemærker evangelisten, at Johannes endnu ikke var fængslet — modsat synoptikerne (Mark 1:14), hvor Jesus' virke først begynder efter Johannes' fængsling.",
+      "ref": "3:16–36"
+    }
+  ]
+}

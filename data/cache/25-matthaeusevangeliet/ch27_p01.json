@@ -1,0 +1,414 @@
+{
+  "verses": [
+    {
+      "v": 1,
+      "ord_for_ord": "Men da det var blevet morgen, lagde alle ypperstepræsterne og folkets ældste råd op imod Jesus for at slå ham ihjel;",
+      "hverdagsdansk": "Tidligt næste morgen holdt alle ypperstepræsterne og folkets ældste rådslagning om, hvordan de kunne få Jesus henrettet.",
+      "new_paragraph": true
+    },
+    {
+      "v": 2,
+      "ord_for_ord": "og efter at have bundet ham førte [de] ham bort og overgav [ham] til Pilatus, statholderen.",
+      "hverdagsdansk": "De bandt ham, førte ham bort og udleverede ham til den romerske statholder Pilatus.",
+      "new_paragraph": false
+    },
+    {
+      "v": 3,
+      "ord_for_ord": "Da Judas, som forrådte ham, så, at han var blevet dømt, fortrød [han] [og] bragte de tredive sølvmønter tilbage til ypperstepræsterne og de ældste",
+      "hverdagsdansk": "Da forræderen Judas så, at Jesus var blevet dømt, fortrød han og bragte de tredive sølvmønter tilbage til ypperstepræsterne og de ældste.",
+      "new_paragraph": true
+    },
+    {
+      "v": 4,
+      "ord_for_ord": "[og] sagde: Jeg har syndet ved at overgive uskyldigt blod. Men de sagde: Hvad [kommer det] os ved? Det må du selv se til.",
+      "hverdagsdansk": "\"Jeg har begået en frygtelig synd ved at udlevere en uskyldig mand til døden!\" sagde han. Men de svarede: \"Hvad rager det os? Det må du selv ligge og rode med.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 5,
+      "ord_for_ord": "Og da han havde kastet sølvmønterne ind i templet, trak [han] sig tilbage, og han gik bort [og] hængte sig selv.",
+      "hverdagsdansk": "Så smed Judas sølvmønterne ind i templet, gik sin vej og hængte sig.",
+      "new_paragraph": false
+    },
+    {
+      "v": 6,
+      "ord_for_ord": "Men ypperstepræsterne tog sølvmønterne [og] sagde: Det er ikke tilladt at lægge dem i tempelkassen, eftersom det er blodpenge;",
+      "hverdagsdansk": "Ypperstepræsterne samlede mønterne op og sagde: \"Det er ikke tilladt at lægge dem i tempelkassen, for det er blodpenge.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 7,
+      "ord_for_ord": "men da de havde lagt råd op, købte [de] for dem Pottemagerens Mark til gravplads for de fremmede.",
+      "hverdagsdansk": "Så blev de enige om at bruge pengene til at købe Pottemagerens Mark som gravplads for fremmede.",
+      "new_paragraph": false
+    },
+    {
+      "v": 8,
+      "ord_for_ord": "Derfor er den mark blevet kaldt Blodmarken indtil i dag.",
+      "hverdagsdansk": "Derfor kaldes den mark den dag i dag for Blodmarken.",
+      "new_paragraph": false
+    },
+    {
+      "v": 9,
+      "ord_for_ord": "Da blev det opfyldt, som var talt gennem profeten Jeremias, der siger: Og de tog de tredive sølvmønter, prisen på den vurderede, som de havde sat pris på fra Israels sønner,",
+      "hverdagsdansk": "På den måde gik profeten Jeremias' ord i opfyldelse: \"De tog de tredive sølvmønter, den pris, han blev vurderet til af Israels folk,",
+      "new_paragraph": false
+    },
+    {
+      "v": 10,
+      "ord_for_ord": "og de gav dem til pottemagerens mark, ligesom herren havde pålagt mig.",
+      "hverdagsdansk": "og de gav dem for pottemagerens mark, sådan som herren havde befalet mig.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 11,
+      "ord_for_ord": "Men Jesus blev stillet foran statholderen; og statholderen spurgte ham [og] sagde: Er du jødernes konge? Men Jesus sagde: Du siger [det].",
+      "hverdagsdansk": "Jesus blev nu ført frem for statholderen, og Pilatus spurgte ham: \"Er du jødernes konge?\" \"Det siger du selv,\" svarede Jesus.",
+      "new_paragraph": true
+    },
+    {
+      "v": 12,
+      "ord_for_ord": "Og mens han blev anklaget af ypperstepræsterne og de ældste, svarede [han] intet.",
+      "hverdagsdansk": "Da ypperstepræsterne og de ældste kom med deres anklager imod ham, svarede han ikke et ord.",
+      "new_paragraph": false
+    },
+    {
+      "v": 13,
+      "ord_for_ord": "Da siger Pilatus til ham: Hører du ikke, hvor meget de vidner imod dig?",
+      "hverdagsdansk": "Så spurgte Pilatus ham: \"Kan du ikke høre alt det, de anklager dig for?\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 14,
+      "ord_for_ord": "Og han svarede ham ikke på endda ét eneste ord, så statholderen undrede sig meget.",
+      "hverdagsdansk": "Men Jesus svarede ham ikke på et eneste punkt, så statholderen var dybt forundret.",
+      "new_paragraph": false
+    },
+    {
+      "v": 15,
+      "ord_for_ord": "Men ved højtiden plejede statholderen at løslade én fange til folkemængden, hvem de ønskede.",
+      "hverdagsdansk": "Ved påskefesten plejede statholderen at give folkemængden én fange fri — hvem de end ønskede.",
+      "new_paragraph": true
+    },
+    {
+      "v": 16,
+      "ord_for_ord": "Men de havde da [en] berygtet fange kaldet Jesus Barabbas.",
+      "hverdagsdansk": "På det tidspunkt havde de en berygtet fange, der hed Jesus Barabbas.",
+      "new_paragraph": false
+    },
+    {
+      "v": 17,
+      "ord_for_ord": "Da de nu var samlet, sagde Pilatus til dem: Hvem vil I, [at] jeg skal løslade til jer, Jesus Barabbas eller Jesus, den kaldte salvede?",
+      "hverdagsdansk": "Da folk havde samlet sig, spurgte Pilatus dem: \"Hvem vil I have, at jeg skal løslade til jer: Jesus Barabbas eller Jesus, som kaldes Messias?\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 18,
+      "ord_for_ord": "For han vidste, at de havde overgivet ham af misundelse.",
+      "hverdagsdansk": "Han var nemlig klar over, at det var af misundelse, de havde udleveret ham.",
+      "new_paragraph": false
+    },
+    {
+      "v": 19,
+      "ord_for_ord": "Men mens han sad på dommersædet, sendte hans hustru bud til ham [og] sagde: Hav intet at gøre med den retfærdige dér, for jeg har lidt meget i dag i [en] drøm på grund af ham.",
+      "hverdagsdansk": "Mens han sad på dommersædet, sendte hans kone bud til ham: \"Hold dig fra den uskyldige mand! Jeg har haft et frygteligt mareridt om ham i nat.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 20,
+      "ord_for_ord": "Men ypperstepræsterne og de ældste overtalte folkemængderne, for at de skulle kræve Barabbas, men ødelægge Jesus.",
+      "hverdagsdansk": "Men ypperstepræsterne og de ældste fik overtalt folkemængden til at kræve Barabbas løsladt og Jesus henrettet.",
+      "new_paragraph": false
+    },
+    {
+      "v": 21,
+      "ord_for_ord": "Men statholderen svarede [og] sagde til dem: Hvem af de to vil I, [at] jeg skal løslade til jer? Men de sagde: Barabbas.",
+      "hverdagsdansk": "Da statholderen spurgte igen: \"Hvem af de to vil I have, jeg skal løslade til jer?\", råbte de: \"Barabbas!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 22,
+      "ord_for_ord": "Pilatus siger til dem: Hvad skal jeg da gøre med Jesus, den kaldte salvede? Alle siger: Lad ham korsfæstes!",
+      "hverdagsdansk": "\"Hvad skal jeg så gøre med Jesus, som kaldes Messias?\" spurgte Pilatus. \"Korsfæst ham!\" råbte de alle sammen.",
+      "new_paragraph": false
+    },
+    {
+      "v": 23,
+      "ord_for_ord": "Men han sagde: Hvad ondt har han da gjort? Men de råbte endnu voldsommere [og] sagde: Lad ham korsfæstes!",
+      "hverdagsdansk": "\"Hvad ondt har han da gjort?\" spurgte Pilatus. Men de skreg bare endnu højere: \"Korsfæst ham!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 24,
+      "ord_for_ord": "Men da Pilatus så, at det intet nyttede, men der snarere opstod optøjer, tog [han] vand, vaskede hænderne foran folkemængden [og] sagde: Uskyldig er jeg i dette blod; det må I se til.",
+      "hverdagsdansk": "Da Pilatus så, at det ikke nyttede noget, og at der var optræk til oprør, tog han noget vand og vaskede sine hænder for øjnene af alle, mens han sagde: \"Jeg er uskyldig i denne mands død! Det bliver jeres eget ansvar.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 25,
+      "ord_for_ord": "Og hele folket svarede [og] sagde: Hans blod [komme] over os og over vore børn.",
+      "hverdagsdansk": "Hele folkemængden råbte tilbage: \"Lad ansvaret for hans død falde på os og vores børn!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 26,
+      "ord_for_ord": "Da løslod han Barabbas til dem, men Jesus piskede [han] [og] overgav [ham], for at han skulle korsfæstes.",
+      "hverdagsdansk": "Så løslod Pilatus Barabbas til dem, men han lod Jesus piske og udleverede ham til at blive korsfæstet.",
+      "new_paragraph": false
+    },
+    {
+      "v": 27,
+      "ord_for_ord": "Da tog statholderens soldater Jesus med ind i prætoriet [og] samlede hele kohorten omkring ham.",
+      "hverdagsdansk": "Statholderens soldater tog nu Jesus med ind i borgen og samlede hele deres afdeling omkring ham.",
+      "new_paragraph": true
+    },
+    {
+      "v": 28,
+      "ord_for_ord": "Og de klædte ham af [og] lagde [en] skarlagenrød soldaterkappe om ham,",
+      "hverdagsdansk": "De trak tøjet af ham og hang en skarlagenrød soldaterkappe over hans skuldre,",
+      "new_paragraph": false
+    },
+    {
+      "v": 29,
+      "ord_for_ord": "og de flettede [en] krone af torne, satte [den] på hans hoved og [gav ham] [et] rør i hans højre [hånd], og idet [de] faldt på knæ foran ham, hånede [de] ham [og] sagde: Vær hilset, jødernes konge!",
+      "hverdagsdansk": "flettede en krone af torne og satte den på hans hoved og gav ham en stok i højre hånd. Så faldt de på knæ for ham og hånede ham: \"Længe leve jødernes konge!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 30,
+      "ord_for_ord": "Og de spyttede på ham, tog røret og slog ham i hovedet.",
+      "hverdagsdansk": "De spyttede på ham, tog stokken og slog ham i hovedet med den.",
+      "new_paragraph": false
+    },
+    {
+      "v": 31,
+      "ord_for_ord": "Og da de havde hånet ham, tog [de] kappen af ham og gav ham hans egne klæder på og førte ham bort til korsfæstelsen.",
+      "hverdagsdansk": "Da de var færdige med at gøre nar ad ham, tog de kappen af ham, gav ham hans eget tøj på og førte ham ud for at korsfæste ham.",
+      "new_paragraph": false
+    },
+    {
+      "v": 32,
+      "ord_for_ord": "Men da de gik ud, fandt [de] [en] mand fra Kyrene ved navn Simon; ham tvang de til at bære hans kors.",
+      "hverdagsdansk": "På vejen ud af byen mødte de en mand fra Kyrene, som hed Simon, og ham tvang de til at bære Jesu kors.",
+      "new_paragraph": true
+    },
+    {
+      "v": 33,
+      "ord_for_ord": "Og da de kom til [et] sted kaldet Golgata, hvilket er: Kaldet Hovedskalsted,",
+      "hverdagsdansk": "De kom til et sted, der hedder Golgata — det betyder Hovedskalsted.",
+      "new_paragraph": false
+    },
+    {
+      "v": 34,
+      "ord_for_ord": "gav [de] ham vin blandet med malurt at drikke; og da [han] havde smagt [den], ville [han] ikke drikke.",
+      "hverdagsdansk": "Dér tilbød de ham vin blandet med bittert stof, men da han havde smagt på det, ville han ikke drikke det.",
+      "new_paragraph": false
+    },
+    {
+      "v": 35,
+      "ord_for_ord": "Men da de havde korsfæstet ham, delte [de] hans klæder imellem sig ved at kaste lod,",
+      "hverdagsdansk": "Da de havde naglet ham til korset, kastede de lod om hans tøj og delte det imellem sig,",
+      "new_paragraph": false
+    },
+    {
+      "v": 36,
+      "ord_for_ord": "og de sad [dér] og holdt vagt over ham.",
+      "hverdagsdansk": "og så satte de sig ned for at holde vagt over ham.",
+      "new_paragraph": false
+    },
+    {
+      "v": 37,
+      "ord_for_ord": "Og oven over hans hoved satte [de] anklagen imod ham skrevet: Denne er Jesus, jødernes konge.",
+      "hverdagsdansk": "Over hans hoved havde de sat et skilt med anklagen imod ham: \"Dette er Jesus, jødernes konge.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 38,
+      "ord_for_ord": "Da korsfæstes sammen med ham to røvere, én ved højre og én ved venstre [side].",
+      "hverdagsdansk": "Samtidig blev to forbrydere korsfæstet sammen med ham, én på hver side af ham.",
+      "new_paragraph": false
+    },
+    {
+      "v": 39,
+      "ord_for_ord": "Men de forbipasserende spottede ham, rystede på deres hoveder",
+      "hverdagsdansk": "De, der gik forbi, hånede ham, rystede på hovedet",
+      "new_paragraph": true
+    },
+    {
+      "v": 40,
+      "ord_for_ord": "og sagde: Du, [som] bryder templet ned og på tre dage bygger [det] op, red dig selv; hvis du er Guds søn, stig ned fra korset!",
+      "hverdagsdansk": "og sagde: \"Du, der kan rive templet ned og bygge det op igen på tre dage — red nu dig selv! Hvis du er Guds søn, så stig ned fra korset!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 41,
+      "ord_for_ord": "Ligeså hånede også ypperstepræsterne sammen med de skriftlærde og ældste [ham og] sagde:",
+      "hverdagsdansk": "På samme måde gjorde ypperstepræsterne nar ad ham sammen med de skriftlærde og de ældste:",
+      "new_paragraph": false
+    },
+    {
+      "v": 42,
+      "ord_for_ord": "Andre har han reddet, sig selv kan han ikke redde; han er Israels konge, lad ham stige ned nu fra korset, og vi vil fæste lid til ham.",
+      "hverdagsdansk": "\"Andre har han reddet, men sig selv kan han ikke redde! Hvis han er Israels konge, så lad ham stige ned fra korset nu — så skal vi nok tro på ham!",
+      "new_paragraph": false
+    },
+    {
+      "v": 43,
+      "ord_for_ord": "Han har sat sin lid til Gud, lad ham nu befri [ham], hvis han vil have ham; for han sagde: Jeg er Guds søn.",
+      "hverdagsdansk": "Han stoler jo på Gud — så lad Gud redde ham nu, hvis han bryder sig om ham! Han har jo selv sagt: 'Jeg er Guds søn.'\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 44,
+      "ord_for_ord": "Det samme hånede også røverne, som var korsfæstet sammen med ham, ham med.",
+      "hverdagsdansk": "Selv de to forbrydere, der var korsfæstet sammen med ham, hånede ham på samme måde.",
+      "new_paragraph": false
+    },
+    {
+      "v": 45,
+      "ord_for_ord": "Men fra den sjette time faldt der mørke over hele landet indtil den niende time.",
+      "hverdagsdansk": "Fra klokken tolv middag faldt der mørke over hele landet helt frem til klokken tre.",
+      "new_paragraph": true
+    },
+    {
+      "v": 46,
+      "ord_for_ord": "Men omkring den niende time råbte Jesus med høj røst [og] sagde: Eli, Eli, lema sabaktani? Det er: Min Gud, min Gud, hvorfor har du forladt mig?",
+      "hverdagsdansk": "Ved tretiden råbte Jesus med høj stemme: \"Eli, Eli, lema sabaktani?\" Det betyder: \"Min Gud, min Gud, hvorfor har du forladt mig?\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 47,
+      "ord_for_ord": "Men nogle af dem, [der] stod dér, da de hørte [det], sagde: Han kalder på Elias.",
+      "hverdagsdansk": "Nogle af dem, der stod der, hørte det og sagde: \"Han råber på Elias!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 48,
+      "ord_for_ord": "Og straks løb én af dem hen, tog [en] svamp, fyldte [den] med sur vin, satte [den] på [et] rør og gav ham at drikke.",
+      "hverdagsdansk": "Straks løb én af dem hen, dyppede en svamp i sur vin, satte den på en stang og rakte den op til ham, så han kunne drikke.",
+      "new_paragraph": false
+    },
+    {
+      "v": 49,
+      "ord_for_ord": "Men de andre sagde: Lad [os] se, om Elias kommer for at redde ham.",
+      "hverdagsdansk": "Men de andre sagde: \"Lad være! Lad os se, om Elias kommer og redder ham.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 50,
+      "ord_for_ord": "Men Jesus råbte igen med høj røst [og] opgav ånden.",
+      "hverdagsdansk": "Men Jesus råbte igen højt og udåndede.",
+      "new_paragraph": false
+    },
+    {
+      "v": 51,
+      "ord_for_ord": "Og se, templets forhæng flængedes fra øverst til nederst i to [stykker], og jorden skælvede, og klipperne revnede,",
+      "hverdagsdansk": "I det samme flængedes det store forhæng i templet i to dele fra øverst til nederst. Jorden rystede, klipperne slog revner,",
+      "new_paragraph": true
+    },
+    {
+      "v": 52,
+      "ord_for_ord": "og gravene blev åbnet, og mange kroppe af de hensovede hellige blev rejst op,",
+      "hverdagsdansk": "og gravene åbnede sig, og mange døde af Guds hellige folk blev gjort levende igen.",
+      "new_paragraph": false
+    },
+    {
+      "v": 53,
+      "ord_for_ord": "og da de var gået ud af gravene efter hans oprejsning, gik [de] ind i den hellige by og viste sig for mange.",
+      "hverdagsdansk": "Efter at Jesus var stået op, gik de ud af gravene, kom ind i den hellige by og viste sig for mange mennesker.",
+      "new_paragraph": false
+    },
+    {
+      "v": 54,
+      "ord_for_ord": "Men officeren og de, [der] sammen med ham holdt vagt over Jesus, da [de] så jordskælvet og det, [der] skete, blev meget bange [og] sagde: Sandelig, Guds søn var denne.",
+      "hverdagsdansk": "Da den romerske officer og soldaterne, der holdt vagt ved Jesus, mærkede jordskælvet og så alt det, der skete, blev de grebet af rædsel og sagde: \"Han var virkelig Guds søn!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 55,
+      "ord_for_ord": "Men der var mange kvinder dér, betragtende på afstand, som havde fulgt Jesus fra Galilæa, tjenende ham;",
+      "hverdagsdansk": "Der stod også mange kvinder og så på længere borte fra. De havde fulgt med Jesus fra Galilæa og hjulpet ham.",
+      "new_paragraph": true
+    },
+    {
+      "v": 56,
+      "ord_for_ord": "iblandt hvem var Maria Magdalene og Maria, Jakobs og Josefs mor, og Zebedæus' sønners mor.",
+      "hverdagsdansk": "Blandt dem var Maria Magdalene, Maria, der var mor til Jakob og Josef, og mor til Zebedæus' sønner.",
+      "new_paragraph": false
+    },
+    {
+      "v": 57,
+      "ord_for_ord": "Men da det var blevet aften, kom [en] rig mand fra Arimatæa ved navn Josef, som også selv var blevet gjort til lærling af Jesus;",
+      "hverdagsdansk": "Hen mod aften kom en rig mand fra Arimatæa, som hed Josef, og som også selv var blevet lærling af Jesus.",
+      "new_paragraph": true
+    },
+    {
+      "v": 58,
+      "ord_for_ord": "han gik hen til Pilatus [og] bad om Jesu krop. Da befalede Pilatus, [at den skulle] udleveres.",
+      "hverdagsdansk": "Han gik til Pilatus og bad om at få Jesu lig udleveret, og Pilatus gav ordre til, at han skulle få det.",
+      "new_paragraph": false
+    },
+    {
+      "v": 59,
+      "ord_for_ord": "Og Josef tog kroppen [og] svøbte den i [et] rent linnedklæde,",
+      "hverdagsdansk": "Josef tog liget, svøbte det i et rent linnedklæde",
+      "new_paragraph": false
+    },
+    {
+      "v": 60,
+      "ord_for_ord": "og lagde den i sin nye grav, som han havde hugget ud i klippen, og efter at have rullet [en] stor sten for gravens dør gik [han] bort.",
+      "hverdagsdansk": "og lagde det i sin egen nye grav, som han havde fået hugget ud i klippen. Så rullede han en stor sten for indgangen til graven og gik.",
+      "new_paragraph": false
+    },
+    {
+      "v": 61,
+      "ord_for_ord": "Men dér var Mariam Magdalene og den anden Maria, siddende lige over for graven.",
+      "hverdagsdansk": "Maria Magdalene og den anden Maria blev siddende lige over for graven.",
+      "new_paragraph": false
+    },
+    {
+      "v": 62,
+      "ord_for_ord": "Men dagen efter, som er efter forberedelsesdagen, samledes ypperstepræsterne og farisæerne hos Pilatus",
+      "hverdagsdansk": "Næste dag, som var sabbat, gik ypperstepræsterne og farisæerne sammen op til Pilatus",
+      "new_paragraph": true
+    },
+    {
+      "v": 63,
+      "ord_for_ord": "[og] sagde: Herre, vi huskede, at den bedrager sagde, mens [han] endnu levede: Efter tre dage rejses jeg op;",
+      "hverdagsdansk": "og sagde: \"Herre, vi kom i tanker om, at den bedrager sagde, mens han stadig levede: 'Efter tre dage vil jeg stå op igen.'",
+      "new_paragraph": false
+    },
+    {
+      "v": 64,
+      "ord_for_ord": "befal derfor, [at] graven sikres indtil den tredje dag, for at hans lærlinge ikke skal komme [og] stjæle ham og sige til folket: Han er rejst op fra de døde, og den sidste vildfarelse skal blive værre end den første.",
+      "hverdagsdansk": "Giv derfor ordre til, at graven bliver bevogtet til og med den tredje dag, så hans lærlinge ikke kommer og stjæler liget og bagefter påstår over for folket, at han er stået op fra de døde! Det sidste bedrag ville blive værre end det første.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 65,
+      "ord_for_ord": "Pilatus sagde til dem: I har [en] vagtstyrke; gå bort [og] sikr [den], så godt I kan.",
+      "hverdagsdansk": "Pilatus svarede dem: \"I kan få en vagtstyrke. Gå hen og bevogt graven så godt, I kan.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 66,
+      "ord_for_ord": "Men de gik bort [og] sikrede graven ved at forsegle stenen sammen med vagtstyrken.",
+      "hverdagsdansk": "Så gik de hen og sikrede graven ved at sætte segl på stenen og stille vagter ved den.",
+      "new_paragraph": false
+    }
+  ],
+  "notes": [
+    {
+      "note": "Navneformen Ἰησοῦν Βαραββᾶν (»Jesus Barabbas«) i 27:16–17 er bevaret i en række tidlige vidner og optaget i SBLGNT; navnet Barabbas betyder »faders søn« (bar-abba).",
+      "ref": "27:16–17"
+    },
+    {
+      "note": "Citatet i 27:9–10 tilskrives profeten Jeremias, men stammer overvejende fra Zakarias 11:12–13 kombineret med pottemager-motiver fra Jeremias 18–19 og 32.",
+      "ref": "27:9–10"
+    },
+    {
+      "note": "»Eli, Eli, lema sabaktani« i 27:46 er en gengivelse af Salme 22:2 i aramæisk-hebraisk blanding, som forklarer tilhørernes misforståelse om Elias i v. 47.",
+      "ref": "27:46–47"
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "verses": [
+    {
+      "v": 1,
+      "ord_for_ord": "Efter dette drog Jesus bort til den modsatte side af Galilæas sø, den ved Tiberias.",
+      "hverdagsdansk": "Derefter sejlede Jesus over til den anden side af Galilæas Sø, Tiberias-søen.",
+      "new_paragraph": true
+    },
+    {
+      "v": 2,
+      "ord_for_ord": "Men en stor mængde fulgte ham, fordi de betragtede tegnene, som han gjorde på de syge.",
+      "hverdagsdansk": "En stor folkemængde fulgte efter ham, fordi de havde set de helbredelsestegn, han gjorde på de syge.",
+      "new_paragraph": false
+    },
+    {
+      "v": 3,
+      "ord_for_ord": "Men Jesus gik op på bjerget, og der sad han sammen med sine disciple.",
+      "hverdagsdansk": "Jesus gik op på bjerget og satte sig dér sammen med sine disciple.",
+      "new_paragraph": false
+    },
+    {
+      "v": 4,
+      "ord_for_ord": "Men påsken, judæernes fest, var nær.",
+      "hverdagsdansk": "Det var lige før påske, jødernes store fest.",
+      "new_paragraph": false
+    },
+    {
+      "v": 5,
+      "ord_for_ord": "Løftende altså øjnene og betragtende at en stor mængde kommer til ham siger Jesus til Filip: Hvorfra skal vi købe brød, for at disse kan spise?",
+      "hverdagsdansk": "Da Jesus så op og opdagede, at en stor folkemængde var på vej hen imod ham, spurgte han Filip: \"Hvor skal vi købe brød til alle disse mennesker?\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 6,
+      "ord_for_ord": "Men dette sagde han prøvende ham, for han selv vidste, hvad han skulle til at gøre.",
+      "hverdagsdansk": "Det sagde han for at sætte ham på prøve, for han vidste selv, hvad han ville gøre.",
+      "new_paragraph": false
+    },
+    {
+      "v": 7,
+      "ord_for_ord": "Filip svarede ham: Brød for to hundrede denarer rækker ikke for dem, for at enhver skal modtage en lille smule.",
+      "hverdagsdansk": "Filip svarede ham: \"Brød for to hundrede denarer ville ikke engang række til, at hver fik en lille bid.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 8,
+      "ord_for_ord": "Én af hans disciple, Andreas, Simon Peters bror, siger til ham:",
+      "hverdagsdansk": "En anden af hans disciple, Andreas, Simon Peters bror, sagde til ham:",
+      "new_paragraph": false
+    },
+    {
+      "v": 9,
+      "ord_for_ord": "[Her] er en lille dreng her, som har fem bygbrød og to småfisk; men hvad er disse til så mange?",
+      "hverdagsdansk": "\"Her er en lille dreng, som har fem bygbrød og to små fisk. Men hvad rækker det til så mange?\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 10,
+      "ord_for_ord": "Jesus sagde: Få menneskene [til] at lægge sig ned. Men [der] var meget græs på stedet. Mændene lagde sig altså ned, i antal omkring fem tusind.",
+      "hverdagsdansk": "Jesus sagde: \"Få folk til at sætte sig ned!\" Der var rigeligt med græs på stedet, så mændene satte sig ned — omkring fem tusind i alt.",
+      "new_paragraph": false
+    },
+    {
+      "v": 11,
+      "ord_for_ord": "Jesus tog altså brødene og takkende delte [dem] ud til de til bords liggende, på samme måde også af småfiskene, så meget de ville.",
+      "hverdagsdansk": "Så tog Jesus brødene, bad takkebøn og delte dem ud til dem, der sad der, og ligeledes af fiskene, så meget som de ville have.",
+      "new_paragraph": false
+    },
+    {
+      "v": 12,
+      "ord_for_ord": "Men da de var blevet mætte, siger han til sine disciple: Saml de overskydende stumper sammen, for at intet skal gå tabt.",
+      "hverdagsdansk": "Da alle var blevet mætte, sagde han til sine disciple: \"Saml de stykker sammen, der er til overs, så intet går til spilde.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 13,
+      "ord_for_ord": "De samlede altså sammen, og de fyldte tolv kurve med stumper af de fem bygbrød, som var blevet til overs for dem, som havde spist.",
+      "hverdagsdansk": "Det gjorde de, og de fyldte tolv kurve med brødstykker fra de fem bygbrød, som de spisende havde levnet.",
+      "new_paragraph": false
+    },
+    {
+      "v": 14,
+      "ord_for_ord": "Da menneskene altså så det tegn, som han gjorde, sagde de, at denne i sandhed er profeten, den kommende ind i verden.",
+      "hverdagsdansk": "Da folk så det tegn, han havde gjort, sagde de: \"Han er virkelig den profet, som skal komme til verden!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 15,
+      "ord_for_ord": "Da Jesus altså erkendte, at de skulle til at komme og rive ham med, for at de kunne gøre [ham til] konge, trak han sig tilbage igen til bjerget, han selv alene.",
+      "hverdagsdansk": "Men da Jesus mærkede, at de havde tænkt sig at komme og tvinge ham til at blive konge, trak han sig alene tilbage op på bjerget igen.",
+      "new_paragraph": false
+    },
+    {
+      "v": 16,
+      "ord_for_ord": "Men da aften var kommet, gik hans disciple ned til søen,",
+      "hverdagsdansk": "Da det blev aften, gik hans disciple ned til søen,",
+      "new_paragraph": true
+    },
+    {
+      "v": 17,
+      "ord_for_ord": "og stigende ind i en båd kom de over på den modsatte side af søen til Kapernaum. Og mørke var allerede faldet på, og Jesus var endnu ikke kommet til dem,",
+      "hverdagsdansk": "gik om bord i en båd og sejlede over mod Kapernaum på den anden side. Det var allerede blevet mørkt, og Jesus var endnu ikke kommet hen til dem.",
+      "new_paragraph": false
+    },
+    {
+      "v": 18,
+      "ord_for_ord": "og søen oprørtes, idet en stærk vind blæste.",
+      "hverdagsdansk": "Det blæste op til en kraftig vind, og søen gik høj.",
+      "new_paragraph": false
+    },
+    {
+      "v": 19,
+      "ord_for_ord": "Efter at have roet altså omkring femogtyve eller tredive stadier betragter de Jesus gående på søen og kommende nær båden, og de blev bange.",
+      "hverdagsdansk": "Da de havde roet femogtyve til tredive stadier, så de Jesus komme gående på vandet og nærme sig båden, og de blev skrækslagne.",
+      "new_paragraph": false
+    },
+    {
+      "v": 20,
+      "ord_for_ord": "Men han siger til dem: Det er mig, frygt ikke.",
+      "hverdagsdansk": "Men han sagde til dem: \"Det er mig! Vær ikke bange.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 21,
+      "ord_for_ord": "De ville altså tage ham ind i båden, og straks var båden ved landet, hvortil de sejlede.",
+      "hverdagsdansk": "De ville så tage ham om bord, og med det samme nåede båden ind til den kyst, de var på vej til.",
+      "new_paragraph": false
+    },
+    {
+      "v": 22,
+      "ord_for_ord": "Næste dag så mængden, den stående på den modsatte side af søen, at [der] ikke var en anden lille båd der undtagen én, og at Jesus ikke var gået ind i båden sammen med sine disciple, men hans disciple alene var draget bort;",
+      "hverdagsdansk": "Næste dag lagde folkemængden, der stadig stod på den anden side af søen, mærke til, at der kun havde ligget én båd der, og at Jesus ikke var sejlet med sine disciple, men at disciplene var taget af sted alene.",
+      "new_paragraph": true
+    },
+    {
+      "v": 23,
+      "ord_for_ord": "men [der] kom små både fra Tiberias nær stedet, hvor de havde spist brødet, efter at herren havde takket.",
+      "hverdagsdansk": "Der kom imidlertid nogle andre små både fra Tiberias ind i nærheden af det sted, hvor de havde spist brødet efter herrens takkebøn.",
+      "new_paragraph": false
+    },
+    {
+      "v": 24,
+      "ord_for_ord": "Da mængden altså så, at Jesus ikke er der og heller ikke hans disciple, steg de selv ind i de små både og kom til Kapernaum søgende Jesus.",
+      "hverdagsdansk": "Da folkemængden opdagede, at hverken Jesus eller hans disciple var der længere, gik de selv om bord i bådene og sejlede til Kapernaum for at lede efter Jesus.",
+      "new_paragraph": false
+    },
+    {
+      "v": 25,
+      "ord_for_ord": "Og findende ham på den modsatte side af søen sagde de til ham: Rabbi, hvornår er du kommet herhen?",
+      "hverdagsdansk": "Da de fandt ham på den anden side af søen, spurgte de ham: \"Rabbi, hvornår er du kommet hertil?\"",
+      "new_paragraph": true
+    },
+    {
+      "v": 26,
+      "ord_for_ord": "Jesus svarede dem og sagde: Amen, amen siger jeg til jer, I søger mig, ikke fordi I så tegn, men fordi I spiste af brødene og blev mætte;",
+      "hverdagsdansk": "Jesus svarede dem: \"Det siger jeg jer rent ud: I leder ikke efter mig, fordi I har forstået tegnene, men fordi I spiste jer mætte i brødene.",
+      "new_paragraph": false
+    },
+    {
+      "v": 27,
+      "ord_for_ord": "arbejd ikke [for] den føde, den forgående, men [for] den føde, den blivende til evigt liv, som menneskesønnen vil give jer, for ham har faren, Gud, beseglet.",
+      "hverdagsdansk": "Arbejd ikke for den mad, der forgår, men for den mad, der varer ved til evigt liv — den, som menneskesønnen vil give jer, for ham har faren, Gud selv, sat sit segl på.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 28,
+      "ord_for_ord": "De sagde da til ham: Hvad skal vi gøre, for at vi kan udføre Guds gerninger?",
+      "hverdagsdansk": "De spurgte ham: \"Hvad skal vi da gøre for at udføre de gerninger, Gud kræver?\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 29,
+      "ord_for_ord": "Jesus svarede og sagde til dem: Dette er Guds gerning, at I sætter lid til ham, som han sendte.",
+      "hverdagsdansk": "Jesus svarede dem: \"Guds gerning er denne: at I sætter jeres lid til ham, som han har sendt.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 30,
+      "ord_for_ord": "De sagde da til ham: Hvilket tegn gør du da, for at vi kan se og sætte lid til dig? Hvad udfører du?",
+      "hverdagsdansk": "Så spurgte de ham: \"Hvilket tegn gør du så, som vi kan se og tro på dig ud fra? Hvad kan du udrette?",
+      "new_paragraph": false
+    },
+    {
+      "v": 31,
+      "ord_for_ord": "Vores fædre spiste mannaen i ørkenen, som [det] er skrevet: Brød fra himlen gav han dem [at] spise.",
+      "hverdagsdansk": "Vores forfædre spiste manna i ørkenen, sådan som der står skrevet: 'Han gav dem brød fra himlen at spise.'\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 32,
+      "ord_for_ord": "Jesus sagde da til dem: Amen, amen siger jeg til jer, ikke Moses har givet jer brødet fra himlen, men min far giver jer brødet fra himlen, det sande;",
+      "hverdagsdansk": "Jesus svarede dem: \"Det siger jeg jer rent ud: Det var ikke Moses, der gav jer brødet fra himlen, men min far giver jer det sande brød fra himlen.",
+      "new_paragraph": false
+    },
+    {
+      "v": 33,
+      "ord_for_ord": "for Guds brød er det nedstigende fra himlen og givende verden liv.",
+      "hverdagsdansk": "For Guds brød er det, der stiger ned fra himlen og giver verden liv.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 34,
+      "ord_for_ord": "De sagde da til ham: Herre, giv os altid dette brød.",
+      "hverdagsdansk": "Da sagde de til ham: \"herre, giv os altid det brød!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 35,
+      "ord_for_ord": "Jesus sagde til dem: Jeg er livets brød; den kommende til mig skal ingenlunde sulte, og den sætter lid til mig skal ingenlunde tørste nogen sinde.",
+      "hverdagsdansk": "Jesus sagde til dem: \"Jeg er livets brød. Den, der kommer til mig, skal aldrig sulte, og den, der sætter sin lid til mig, skal aldrig nogen sinde tørste.",
+      "new_paragraph": true
+    },
+    {
+      "v": 36,
+      "ord_for_ord": "Men jeg sagde til jer, at I også har set mig og I sætter ikke lid [til det].",
+      "hverdagsdansk": "Men som jeg sagde til jer: I har set mig, og alligevel tror I ikke.",
+      "new_paragraph": false
+    },
+    {
+      "v": 37,
+      "ord_for_ord": "Alt, hvad faren giver mig, vil komme til mig, og den kommende til mig vil jeg ingenlunde kaste udenfor,",
+      "hverdagsdansk": "Alt, hvad faren giver mig, kommer til mig, og den, der kommer til mig, vil jeg aldrig vise bort.",
+      "new_paragraph": false
+    },
+    {
+      "v": 38,
+      "ord_for_ord": "fordi jeg er steget ned fra himlen, ikke for at jeg skal gøre min egen vilje, men hans vilje, som sendte mig;",
+      "hverdagsdansk": "For jeg er ikke steget ned fra himlen for at gøre min egen vilje, men hans vilje, som har sendt mig.",
+      "new_paragraph": false
+    },
+    {
+      "v": 39,
+      "ord_for_ord": "men dette er hans vilje, som sendte mig, at af alt, hvad han har givet mig, må jeg ikke miste noget af det, men skal rejse det op på den yderste dag.",
+      "hverdagsdansk": "Og det er hans vilje, som har sendt mig, at jeg ikke skal miste noget af alt det, han har givet mig, men rejse det op på den yderste dag.",
+      "new_paragraph": false
+    },
+    {
+      "v": 40,
+      "ord_for_ord": "For dette er min fars vilje, at enhver, den betragtende sønnen og sætter lid til ham, skal have evigt liv, og jeg skal rejse ham op på den yderste dag.",
+      "hverdagsdansk": "Ja, det er min fars vilje, at enhver, der ser sønnen og sætter sin lid til ham, skal få evigt liv — og jeg vil rejse ham op på den yderste dag.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 41,
+      "ord_for_ord": "Judæerne murrede da over ham, fordi han sagde: Jeg er brødet, det nedstegne fra himlen,",
+      "hverdagsdansk": "Da begyndte de jødiske tilhørere at protestere imod ham, fordi han sagde: \"Jeg er det brød, der er steget ned fra himlen.\"",
+      "new_paragraph": true
+    },
+    {
+      "v": 42,
+      "ord_for_ord": "og de sagde: Er denne ikke Jesus, Josefs søn, hvis far og mor vi kender? Hvordan siger [han] nu, at: Fra himlen er jeg steget ned?",
+      "hverdagsdansk": "De sagde: \"Er han ikke Jesus, Josefs søn? Vi kender jo både hans far og hans mor! Hvordan kan han nu sige: 'Jeg er steget ned fra himlen'?\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 43,
+      "ord_for_ord": "Jesus svarede og sagde til dem: Mur ikke med hinanden.",
+      "hverdagsdansk": "Jesus svarede dem: \"Hold op med at mumle indbyrdes!",
+      "new_paragraph": false
+    },
+    {
+      "v": 44,
+      "ord_for_ord": "Ingen kan komme til mig, hvis ikke faren, den [som] sendte mig, drager ham, og jeg vil rejse ham op på den yderste dag.",
+      "hverdagsdansk": "Ingen kan komme til mig, medmindre faren, som har sendt mig, drager ham — og så vil jeg rejse ham op på den yderste dag.",
+      "new_paragraph": false
+    },
+    {
+      "v": 45,
+      "ord_for_ord": "[Det] er skrevet i profeterne: Og alle skal være oplærte af Gud; enhver, den hørende fra faren og lærende, kommer til mig.",
+      "hverdagsdansk": "Der står skrevet hos profeterne: 'Og alle skal være oplært af Gud.' Enhver, der har lyttet til faren og lært af ham, kommer til mig.",
+      "new_paragraph": false
+    },
+    {
+      "v": 46,
+      "ord_for_ord": "Ikke at nogen har set faren undtagen den værende fra Gud, han har set faren.",
+      "hverdagsdansk": "Ikke sådan at nogen har set faren — kun ham, der er fra Gud, har set faren.",
+      "new_paragraph": false
+    },
+    {
+      "v": 47,
+      "ord_for_ord": "Amen, amen siger jeg til jer, den sætter lid til [mig] har evigt liv.",
+      "hverdagsdansk": "Det siger jeg jer rent ud: Den, der sætter sin lid til mig, har evigt liv.",
+      "new_paragraph": false
+    },
+    {
+      "v": 48,
+      "ord_for_ord": "Jeg er livets brød;",
+      "hverdagsdansk": "Jeg er livets brød.",
+      "new_paragraph": false
+    },
+    {
+      "v": 49,
+      "ord_for_ord": "jeres fædre spiste mannaen i ørkenen og døde;",
+      "hverdagsdansk": "Jeres forfædre spiste manna i ørkenen, og de døde alligevel;",
+      "new_paragraph": false
+    },
+    {
+      "v": 50,
+      "ord_for_ord": "dette er brødet, det fra himlen nedstigende, for at man kan spise af det og ikke dø;",
+      "hverdagsdansk": "men dette er det brød, der stiger ned fra himlen, for at man kan spise af det og ikke dø.",
+      "new_paragraph": false
+    },
+    {
+      "v": 51,
+      "ord_for_ord": "jeg er det levende brød, det fra himlen nedstegne; hvis nogen spiser af dette brød, skal han leve i evighed, og brødet, som jeg vil give, er mit kød for verdens liv.",
+      "hverdagsdansk": "Jeg er det levende brød, som er steget ned fra himlen. Hvis nogen spiser af dette brød, skal han leve evigt. Og det brød, jeg vil give, er mit kød — givet for at verden kan leve.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 52,
+      "ord_for_ord": "Judæerne stredes da med hinanden sigende: Hvordan kan denne give os sit kød [at] spise?",
+      "hverdagsdansk": "Da begyndte de jødiske tilhørere at skændes indbyrdes: \"Hvordan kan han give os sit kød at spise?\"",
+      "new_paragraph": true
+    },
+    {
+      "v": 53,
+      "ord_for_ord": "Jesus sagde da til dem: Amen, amen siger jeg til jer, hvis I ikke spiser menneskesønnens kød og drikker hans blod, har I ikke liv i jer selv.",
+      "hverdagsdansk": "Jesus sagde til dem: \"Det siger jeg jer rent ud: Hvis I ikke spiser menneskesønnens kød og drikker hans blod, har I intet liv i jer.",
+      "new_paragraph": false
+    },
+    {
+      "v": 54,
+      "ord_for_ord": "Den tyggende mit kød og drikkende mit blod har evigt liv, og jeg vil rejse ham op på den yderste dag.",
+      "hverdagsdansk": "Den, der spiser mit kød og drikker mit blod, har evigt liv, og jeg vil rejse ham op på den yderste dag.",
+      "new_paragraph": false
+    },
+    {
+      "v": 55,
+      "ord_for_ord": "For mit kød er sand føde, og mit blod er sand drik.",
+      "hverdagsdansk": "For mit kød er sand mad, og mit blod er sand drik.",
+      "new_paragraph": false
+    },
+    {
+      "v": 56,
+      "ord_for_ord": "Den tyggende mit kød og drikkende mit blod bliver i mig og jeg i ham.",
+      "hverdagsdansk": "Den, der spiser mit kød og drikker mit blod, bliver i mig, og jeg i ham.",
+      "new_paragraph": false
+    },
+    {
+      "v": 57,
+      "ord_for_ord": "Ligesom den levende far sendte mig og jeg lever ved faren, skal også den tyggende mig leve ved mig.",
+      "hverdagsdansk": "Ligesom den levende far har sendt mig, og jeg lever i kraft af faren, sådan skal også den, der spiser mig, leve i kraft af mig.",
+      "new_paragraph": false
+    },
+    {
+      "v": 58,
+      "ord_for_ord": "Dette er brødet, det fra himlen nedstegne, ikke som fædrene spiste og døde; den tyggende dette brød skal leve i evighed.",
+      "hverdagsdansk": "Dette er det brød, der er steget ned fra himlen — ikke ligesom det, forfædrene spiste, og så døde de. Den, der spiser dette brød, skal leve evigt.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 59,
+      "ord_for_ord": "Disse [ting] sagde han, undervisende i en synagoge i Kapernaum.",
+      "hverdagsdansk": "Alt dette sagde han, da han underviste i synagogen i Kapernaum.",
+      "new_paragraph": false
+    },
+    {
+      "v": 60,
+      "ord_for_ord": "Mange af hans disciple, hørende [det], sagde da: Hård er denne tale; hvem kan høre på den?",
+      "hverdagsdansk": "Mange af hans disciple sagde, da de hørte det: \"Det er hård tale! Hvem kan holde ud at høre på det?\"",
+      "new_paragraph": true
+    },
+    {
+      "v": 61,
+      "ord_for_ord": "Men Jesus, vidende i sig selv at hans disciple murrer over dette, sagde til dem: Bringer dette jer til fald?",
+      "hverdagsdansk": "Jesus vidste inderst inde, at hans disciple protesterede over det, og sagde til dem: \"Vækker det anstød hos jer?",
+      "new_paragraph": false
+    },
+    {
+      "v": 62,
+      "ord_for_ord": "Hvad da hvis I betragter menneskesønnen stige op, hvor han var før?",
+      "hverdagsdansk": "Hvad så, når I ser menneskesønnen stige op til det sted, hvor han var før?",
+      "new_paragraph": false
+    },
+    {
+      "v": 63,
+      "ord_for_ord": "Ånden er det levendegørende, kødet gavner intet; de ord, som jeg har talt til jer, er ånd og er liv.",
+      "hverdagsdansk": "Det er ånden, der giver liv — kødet nytter ingenting. De ord, jeg har talt til jer, er ånd og liv.",
+      "new_paragraph": false
+    },
+    {
+      "v": 64,
+      "ord_for_ord": "Men [der] er nogle iblandt jer, som ikke sætter lid [til det]. For Jesus vidste fra begyndelsen, hvem de ikke sætter lid til er, og hvem han er, den [som] skal overgive ham.",
+      "hverdagsdansk": "Men der er nogle iblandt jer, som ikke tror.\" Jesus vidste nemlig fra begyndelsen, hvem der ikke troede, og hvem det var, der skulle forråde ham.",
+      "new_paragraph": false
+    },
+    {
+      "v": 65,
+      "ord_for_ord": "Og han sagde: Derfor har jeg sagt til jer, at ingen kan komme til mig, hvis det ikke er givet ham fra faren.",
+      "hverdagsdansk": "Og han tilføjede: \"Det var derfor, jeg sagde til jer, at ingen kan komme til mig, medmindre det er givet ham af faren.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 66,
+      "ord_for_ord": "Fra dette [tidspunkt] gik mange af hans disciple bort tilbage og gik ikke længere omkring med ham.",
+      "hverdagsdansk": "Fra da af trak mange af hans disciple sig tilbage og fulgte ham ikke længere.",
+      "new_paragraph": true
+    },
+    {
+      "v": 67,
+      "ord_for_ord": "Jesus sagde da til de tolv: Vil I ikke også gå bort?",
+      "hverdagsdansk": "Da spurgte Jesus de tolv: \"Vil I også gå jeres vej?\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 68,
+      "ord_for_ord": "Simon Peter svarede ham: Herre, til hvem skal vi gå bort? Evigt livs ord har du,",
+      "hverdagsdansk": "Simon Peter svarede ham: \"herre, hvem skulle vi gå til? Du har ord om evigt liv,",
+      "new_paragraph": false
+    },
+    {
+      "v": 69,
+      "ord_for_ord": "og vi har sat lid [til dig] og har erkendt, at du er Guds hellige.",
+      "hverdagsdansk": "og vi er kommet til tro og har erkendt, at du er Guds hellige.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 70,
+      "ord_for_ord": "Jesus svarede dem: Har jeg ikke udvalgt jer, de tolv? Og én af jer er en bagtaler.",
+      "hverdagsdansk": "Jesus svarede dem: \"Har jeg ikke selv udvalgt jer tolv? Og alligevel er én af jer en djævel!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 71,
+      "ord_for_ord": "Men han talte om Judas, Simon Iskariots [søn]; for han skulle til at overgive ham, én af de tolv.",
+      "hverdagsdansk": "Han sigtede til Judas, Simon Iskariots søn, for det var ham — en af de tolv — der skulle forråde ham.",
+      "new_paragraph": false
+    }
+  ],
+  "notes": [
+    {
+      "note": "Bespisningen af de 5.000 (v. 1–15) med fem bygbrød (fattigmandsbrød, jf. 2 Kong 4:42) og gangen på søen (v. 16–21) er de eneste mirakelfortællinger, der er fælles for alle fire evangelier. 25–30 stadier (v. 19) svarer til ca. 4,5–5,5 km.",
+      "ref": "6:1–21"
+    },
+    {
+      "note": "I brødtalen (v. 22–59) skifter teksten i v. 54–58 fra det almindelige verbum ἐσθίω (\"spise\") til det mere håndfaste τρώγω (\"tygge/gnave på\", gengivet \"tyggende\" i Trin 1). I v. 42 fastholdes spændingen mellem tilhørernes kendskab til Jesus' far Josef og den senere jomfrufødselstradition.",
+      "ref": "6:22–59"
+    },
+    {
+      "note": "I v. 69 har SBLGNT (støttet af P75, Sinaiticus, Vaticanus) bekendelsen ὁ ἅγιος τοῦ θεοῦ (\"Guds hellige\", jf. Mark 1:24), hvor yngre håndskrifter udvider til \"Kristus, den levende Guds søn\" efter Matt 16:16. Διάβολος i v. 70 betyder bogstaveligt \"bagtaler / anklager\".",
+      "ref": "6:60–71"
+    }
+  ]
+}

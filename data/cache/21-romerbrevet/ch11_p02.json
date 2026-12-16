@@ -1,0 +1,66 @@
+{
+  "verses": [
+    {
+      "v": 31,
+      "ord_for_ord": "Således var også disse nu ulydige ved jeres barmhjertighed, for at også de selv nu må blive vist barmhjertighed;",
+      "hverdagsdansk": "På samme måde er de nu blevet ulydige, for at også de nu kan møde barmhjertighed gennem den barmhjertighed, der er vist jer.",
+      "new_paragraph": false
+    },
+    {
+      "v": 32,
+      "ord_for_ord": "For Gud lukkede dem alle inde i ulydighed, for at [han] må vise dem alle barmhjertighed.",
+      "hverdagsdansk": "For Gud har lukket dem alle inde i ulydighed for at vise dem alle barmhjertighed.",
+      "new_paragraph": false
+    },
+    {
+      "v": 33,
+      "ord_for_ord": "Åh, dybde af rigdom og visdom og kundskab [hos] Gud! Hvor uudforskelige [er] hans domme, og [hvor] usporlige [er] hans veje!",
+      "hverdagsdansk": "Hvor dyb er dog Guds rigdom, visdom og indsigt! Hvor er hans afgørelser umulige at gennemskue, og hvor er hans veje umulige at spore!",
+      "new_paragraph": true
+    },
+    {
+      "v": 34,
+      "ord_for_ord": "For hvem kendte herrens sind? Eller hvem blev hans rådgiver?",
+      "hverdagsdansk": "For hvem har kendt herrens tanker, eller hvem har været hans rådgiver?",
+      "new_paragraph": false
+    },
+    {
+      "v": 35,
+      "ord_for_ord": "Eller hvem gav forud til ham, og [det] skal blive gengældt til ham?",
+      "hverdagsdansk": "Eller hvem har givet ham noget på forhånd, så han må betale det tilbage?",
+      "new_paragraph": false
+    },
+    {
+      "v": 36,
+      "ord_for_ord": "For ud fra ham og gennem ham og til ham [er] alle ting; til ham [være] æren i tidsaldrene, amen.",
+      "hverdagsdansk": "For fra ham og gennem ham og til ham er alt. Æren tilhører ham i al evighed, amen.",
+      "new_paragraph": false
+    }
+  ],
+  "notes": [
+    {
+      "note": "Dativen τῷ ὑμετέρῳ ἐλέει (\"ved jeres barmhjertighed\", hvor det possessive pronomen er objektivt: den barmhjertighed, der er vist jer) er syntaktisk flertydig. Den står umiddelbart efter ἠπείθησαν i formel parallelisme med v. 30, men de fleste nyere historisk-kritiske fortolkere forbinder den logisk med den følgende ἵνα-sætning (fremflyttet for at skabe retorisk kiasme), jf. v. 11–14, hvor ikke-jødernes modtagelse af barmhjertighed skal føre til barmhjertighed for Israel. Trin 1 bevarer den græske ordstilling, mens Trin 2 tydeliggør sammenhængen. Tekstkritisk er det andet νῦν (\"nu\", markeret ⸀νῦν i SBLGNT) omdiskuteret: det støttes bl.a. af Codex Sinaiticus (א) og Codex Vaticanus (B), men udelades i bl.a. Codex Alexandrinus (A) og den byzantinske flertalstekst. Udeladelsen kan skyldes, at skrivere opfattede Israels frelse som rent fremtidig, mens en sekundær tilføjelse kan være påvirket af det første νῦν i verset.",
+      "ref": "11:31"
+    },
+    {
+      "note": "Verbet συνέκλεισεν (af συγκλείω, \"lukke/spærre inde sammen\", jf. brugen om fisk i et net i Luk 5,6 og om loven som indespærrende magt i Gal 3,22–23) fremstiller ulydigheden (ἀπείθεια) som et fængsel, Gud aktivt har anbragt begge grupper i. Den bestemte form τοὺς πάντας (\"dem alle\") peger umiddelbart tilbage på de to omtalte grupper i v. 30–31 (ikke-jøder og jøder), og udsagnet diskuteres bredt i forskningen mellem en kollektiv folkefrelses-struktur og en universel frelseshorisont.",
+      "ref": "11:32"
+    },
+    {
+      "note": "Kæden af genitiver i πλούτου καὶ σοφίας καὶ γνώσεως θεοῦ kan syntaktisk læses enten som tre sideordnede egenskaber hos Gud (\"Guds rigdom, visdom og indsigt\", fulgt i Trin 2) eller med πλούτου som overordnet genitiv (\"dybden af rigdommen i både Guds visdom og indsigt\"). De to sjældne adjektiver ἀνεξεραύνητα (forekommer kun her i NT) og ἀνεξιχνίαστοι (af ἴχνος, \"fodspor\", dvs. umulige at spore; kun her og i Ef 3,8 i NT, jf. LXX Job 5,9; 9,10) fremhæver Guds uigennemskuelige handlemåde. τὰ κρίματα betegner i konteksten af Rom 9–11 ikke snævert straffedomme, men Guds suveræne historiske afgørelser.",
+      "ref": "11:33"
+    },
+    {
+      "note": "Verset er et forkortet citat fra Septuaginta (LXX) Esajas 40,13. Bemærkelsesværdigt nok gengiver LXX det hebraiske rûaḥ (\"ånd\") med græsk νοῦς (\"sind/forstand/tanker\"), og Paulus overtager denne græske formulering, som knytter sig direkte til \"visdom og kundskab\" i v. 33. Det anarthrøse κυρίου (\"herrens\") repræsenterer i LXX det hebraiske gudsnavn JHVH.",
+      "ref": "11:34"
+    },
+    {
+      "note": "Spørgsmålet genlyder Job 41,3 (i den hebraiske masoretiske tekst). I modsætning til v. 34 følger Paulus her ikke den overleverede Septuaginta-tekst (som har \"hvem vil stå mig imod og holde stand?\"), men ligger tæt på den hebraiske ordlyd (\"hvem har givet mig noget først, så jeg må gengælde?\"), enten direkte eller via en tidlig græsk tekstform nærmere det hebraiske forlæg. Verbet προδίδωμι (forekommer kun her i NT) betyder her \"give forud\", ikke \"forråde\". De to gange αὐτῷ (\"til ham\") har forskellig referent (først Gud, derefter det menneske, der giver), hvilket tydeliggøres i Trin 2.",
+      "ref": "11:35"
+    },
+    {
+      "note": "Den tredobbelte præpositionsformel ἐξ αὐτοῦ καὶ διʼ αὐτοῦ καὶ εἰς αὐτόν (\"ud fra ham og gennem ham og til ham\") låner struktur fra en velkendt hellenistisk-stoisk kosmologisk formel (bl.a. kendt fra Filon fra Alexandria i 1. årh. e.v.t. og Marcus Aurelius, Til mig selv 4,23, i 2. årh. e.v.t.). Hvor stoikerne typisk medtog et panteistisk \"i den/ham\" om kosmos, anvender Paulus en jødisk-hellenistisk, teocentrisk variant om Israels Gud som alle tings ophav, opretholder og mål. Historisk-kritisk afslutter verset Rom 9–11 med en jødisk præget doksologi til den ene Gud og udtrykker ikke en senere kirkelig treenighedslære.",
+      "ref": "11:36"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "verses": [
+    {
+      "v": 1,
+      "ord_for_ord": "Men efter at opløbet havde lagt sig, sendte Paulus bud efter lærlingene, og efter at have opmuntret [og] taget afsked med [dem] drog [han] ud for at rejse til Makedonien.",
+      "hverdagsdansk": "Da uroen havde lagt sig, kaldte Paulus lærlingene sammen, opmuntrede dem, sagde farvel og tog afsted til Makedonien.",
+      "new_paragraph": true
+    },
+    {
+      "v": 2,
+      "ord_for_ord": "Men da han havde rejst gennem de egne og opmuntret dem med mange ord, kom [han] til Grækenland",
+      "hverdagsdansk": "Han rejste rundt i hele området, talte længe for dem og opmuntrede dem, og nåede derefter til Grækenland,",
+      "new_paragraph": false
+    },
+    {
+      "v": 3,
+      "ord_for_ord": "og tilbragte tre måneder; da der opstod [en] sammensværgelse imod ham fra jøderne, mens [han] stod over for at sejle ud til Syrien, traf [han] beslutning om at vende tilbage gennem Makedonien.",
+      "hverdagsdansk": "hvor han blev i tre måneder. Lige som han skulle til at sejle til Syrien, opdagede han et jødisk komplot imod sig og besluttede i stedet at rejse tilbage over land gennem Makedonien.",
+      "new_paragraph": false
+    },
+    {
+      "v": 4,
+      "ord_for_ord": "Men sammen med ham fulgte Sopater, Pyrrus' [søn], fra Berøa, men af tessalonikerne Aristark og Sekundus, og Gajus fra Derbe og Timoteus, men fra Asien Tykikus og Trofimus;",
+      "hverdagsdansk": "Med på rejsen havde han Sopater, Pyrrus' søn, fra Berøa, Aristark og Sekundus fra Tessalonika, Gajus fra Derbe, Timoteus samt Tykikus og Trofimus fra provinsen Asien.",
+      "new_paragraph": false
+    },
+    {
+      "v": 5,
+      "ord_for_ord": "men disse drog i forvejen [og] ventede på os i Troas;",
+      "hverdagsdansk": "De rejste i forvejen og ventede på os i Troas.",
+      "new_paragraph": false
+    },
+    {
+      "v": 6,
+      "ord_for_ord": "men vi sejlede ud efter de usyrede brøds dage fra Filippi, og vi kom til dem i Troas inden for fem dage, hvor vi opholdt os syv dage.",
+      "hverdagsdansk": "Vi andre sejlede fra Filippi efter de usyrede brøds fest, og fem dage senere stødte vi til dem i Troas, hvor vi blev i syv dage.",
+      "new_paragraph": false
+    },
+    {
+      "v": 7,
+      "ord_for_ord": "Men på den første [dag] i ugen, da vi var samlet for at brække brød, samtalede Paulus med dem, idet [han] skulle rejse bort næste dag, og han trak talen ud indtil midnat.",
+      "hverdagsdansk": "Søndag aften var vi samlet for at bryde brødet. Paulus talte til dem, og fordi han skulle rejse næste dag, blev han ved med at tale helt til midnat.",
+      "new_paragraph": true
+    },
+    {
+      "v": 8,
+      "ord_for_ord": "Men der var en hel del olielamper i salen ovenpå, hvor vi var samlet;",
+      "hverdagsdansk": "Der brændte mange olielamper i den sal ovenpå, hvor vi var samlet.",
+      "new_paragraph": false
+    },
+    {
+      "v": 9,
+      "ord_for_ord": "men en vis ung mand ved navn Eutykus, [der] sad i vinduesåbningen, overvældet af dyb søvn, mens Paulus talte længe, faldt, overvældet af søvnen, ned fra tredje stokværk og blev løftet op død.",
+      "hverdagsdansk": "En ung mand ved navn Eutykus sad i vindueskarmen. Mens Paulus blev ved med at tale, faldt han i dyb søvn, faldt ud ad vinduet fra tredje sal og blev samlet op som død.",
+      "new_paragraph": false
+    },
+    {
+      "v": 10,
+      "ord_for_ord": "Men Paulus gik ned, kastede sig over ham og slog armene om [ham] [og] sagde: Vær ikke oprørte, for hans liv er i ham.",
+      "hverdagsdansk": "Paulus skyndte sig ned, lagde sig ind over ham, tog om ham og sagde: \"Tag det roligt — han er i live!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 11,
+      "ord_for_ord": "Men da han var gået op og havde brækket brødet og spist og samtalt [en] rum tid indtil daggry, således drog [han] bort.",
+      "hverdagsdansk": "Så gik han op igen, brækkede brødet og spiste, og efter at have talt videre med dem helt til daggry tog han afsted.",
+      "new_paragraph": false
+    },
+    {
+      "v": 12,
+      "ord_for_ord": "Men de førte drengen ind levende, og de blev ikke så lidt opmuntret.",
+      "hverdagsdansk": "Den unge mand tog de med ind i live, til enorm lettelse og glæde for alle.",
+      "new_paragraph": false
+    },
+    {
+      "v": 13,
+      "ord_for_ord": "Men vi gik i forvejen til skibet [og] sejlede ud mod Assos, idet [vi] derfra skulle tage Paulus ombord, for således havde han aftalt, da han selv ville gå til fods.",
+      "hverdagsdansk": "Vi andre gik ombord i skibet i forvejen og sejlede til Assos, hvor vi skulle samle Paulus op — det havde han selv bestemt, fordi han ville gå til fods dertil.",
+      "new_paragraph": true
+    },
+    {
+      "v": 14,
+      "ord_for_ord": "Men da han mødte os i Assos, tog [vi] ham ombord [og] kom til Mitylene,",
+      "hverdagsdansk": "Da han mødte os i Assos, tog vi ham ombord og sejlede videre til Mitylene.",
+      "new_paragraph": false
+    },
+    {
+      "v": 15,
+      "ord_for_ord": "og da [vi] var sejlet ud derfra, nåede [vi] næste dag over for Kios, men den anden dag lagde [vi] til ved Samos, men den følgende kom [vi] til Milet;",
+      "hverdagsdansk": "Derfra sejlede vi videre, nåede dagen efter ud for Kios, lagde næste dag til ved Samos og ankom dagen efter til Milet.",
+      "new_paragraph": false
+    },
+    {
+      "v": 16,
+      "ord_for_ord": "for Paulus havde besluttet at sejle forbi Efesos, for at det ikke skulle ske for ham at spilde tid i Asien, for han skyndte sig, om det var muligt for ham på pinsedagen at være i Jerusalem.",
+      "hverdagsdansk": "Paulus havde nemlig besluttet at sejle uden om Efesos for ikke at spilde tid i provinsen Asien; han havde travlt, for han ville om muligt nå frem til Jerusalem inden pinse.",
+      "new_paragraph": false
+    },
+    {
+      "v": 17,
+      "ord_for_ord": "Men fra Milet sendte [han] [bud] til Efesos [og] kaldte forsamlingens ældste til sig.",
+      "hverdagsdansk": "Fra Milet sendte han bud til Efesos og bad forsamlingens ældste om at komme ned til sig.",
+      "new_paragraph": true
+    },
+    {
+      "v": 18,
+      "ord_for_ord": "Men da de kom hen til ham, sagde [han] til dem: I ved fra [den] første dag, fra hvilken jeg satte foden i Asien, hvordan jeg var sammen med jer hele tiden,",
+      "hverdagsdansk": "Da de ankom, sagde han til dem: \"I ved selv, hvordan jeg har levet blandt jer hele tiden, lige fra den første dag jeg satte min fod i provinsen Asien.",
+      "new_paragraph": false
+    },
+    {
+      "v": 19,
+      "ord_for_ord": "tjenende herren som slave med al ydmyghed og tårer og prøvelser, som ramte mig ved jødernes sammensværgelser;",
+      "hverdagsdansk": "Jeg har tjent herren med dyb ydmyghed, under tårer og prøvelser midt i alle jødernes sammensværgelser imod mig.",
+      "new_paragraph": false
+    },
+    {
+      "v": 20,
+      "ord_for_ord": "hvordan jeg ikke holdt noget af det gavnlige tilbage fra at forkynde jer og undervise jer offentligt og i hjemmene,",
+      "hverdagsdansk": "Jeg holdt ikke noget tilbage af det, der kunne gavne jer, men forkyndte og underviste jer både offentligt og hjemme i husene,",
+      "new_paragraph": false
+    },
+    {
+      "v": 21,
+      "ord_for_ord": "idet [jeg] indtrængende vidnede for både jøder og grækere om omvendelsen til Gud og tilliden til vor herre Jesus.",
+      "hverdagsdansk": "idet jeg indtrængende opfordrede både jøder og grækere til at vende om til Gud og sætte deres lid til vores herre Jesus.",
+      "new_paragraph": false
+    },
+    {
+      "v": 22,
+      "ord_for_ord": "Og nu se, bundet af ånden rejser jeg til Jerusalem, uvidende om det, [der] vil møde mig i den,",
+      "hverdagsdansk": "Nu er jeg bundet i mit indre af ånden til at rejse til Jerusalem, uden at jeg ved, hvad der venter mig dér —",
+      "new_paragraph": false
+    },
+    {
+      "v": 23,
+      "ord_for_ord": "bortset fra, at den hellige ånd by for by vidner indtrængende for mig, sigende, at lænker og trængsler venter mig;",
+      "hverdagsdansk": "bortset fra, at Helligånden i by efter by har advaret mig om, at der venter mig fængsel og lidelser.",
+      "new_paragraph": false
+    },
+    {
+      "v": 24,
+      "ord_for_ord": "men jeg agter ikke mit liv værd at regne for noget for mig selv, [blot jeg må] fuldføre mit løb og den tjeneste, som jeg fik fra herren Jesus, at vidne indtrængende om det gode budskab om Guds nåde.",
+      "hverdagsdansk": "Men mit eget liv betyder ingenting for mig, bare jeg må fuldføre mit løb og den tjeneste, jeg fik fra herren Jesus: at vidne om det gode budskab om Guds nåde.",
+      "new_paragraph": false
+    },
+    {
+      "v": 25,
+      "ord_for_ord": "Og nu se, jeg ved, at I aldrig mere skal se mit ansigt, alle I, blandt hvem jeg drog omkring, forkyndende kongemagten.",
+      "hverdagsdansk": "Og nu ved jeg, at ingen af jer, som jeg har færdedes iblandt og forkyndt Guds rige for, nogensinde skal se mig igen.",
+      "new_paragraph": false
+    },
+    {
+      "v": 26,
+      "ord_for_ord": "Derfor bevidner jeg for jer på dagen i dag, at jeg er ren for alles blod,",
+      "hverdagsdansk": "Derfor erklærer jeg over for jer i dag, at jeg er uden skyld, hvis nogen af jer går fortabt;",
+      "new_paragraph": false
+    },
+    {
+      "v": 27,
+      "ord_for_ord": "for jeg holdt mig ikke tilbage fra at forkynde hele Guds plan for jer.",
+      "hverdagsdansk": "for jeg har ikke holdt noget tilbage, men forkyndt hele Guds plan for jer.",
+      "new_paragraph": false
+    },
+    {
+      "v": 28,
+      "ord_for_ord": "Giv agt på jer selv og på hele hjorden, i hvilken den hellige ånd satte jer [til] tilsynsmænd til at vogte Guds forsamling, som han erhvervede sig ved sit eget blod.",
+      "hverdagsdansk": "Pas godt på jer selv og på hele den hjord, som Helligånden har sat jer som tilsynsmænd over, så I kan vogte Guds forsamling, som han har købt med sit eget blod.",
+      "new_paragraph": true
+    },
+    {
+      "v": 29,
+      "ord_for_ord": "Jeg ved, at efter min bortgang skal glubske ulve komme ind iblandt jer, ikke skånende hjorden,",
+      "hverdagsdansk": "Jeg ved, at når jeg er borte, vil der komme glubske ulve ind iblandt jer, som ikke skåner hjorden.",
+      "new_paragraph": false
+    },
+    {
+      "v": 30,
+      "ord_for_ord": "og ud af jer selv skal der fremstå mænd, talende forvrængede [ting] for at trække lærlingene bort bag efter sig;",
+      "hverdagsdansk": "Ja, selv ud af jeres egen midte vil der træde folk frem, der fordrejer sandheden for at lokke lærlingene over på deres egen side.",
+      "new_paragraph": false
+    },
+    {
+      "v": 31,
+      "ord_for_ord": "våg derfor, idet [I] husker, at [jeg] i tre år nat og dag ikke holdt op med under tårer at formane hver enkelt.",
+      "hverdagsdansk": "Vær derfor på vagt! Husk, at jeg i tre år, nat og dag, aldrig holdt op med under tårer at vejlede hver enkelt af jer.",
+      "new_paragraph": false
+    },
+    {
+      "v": 32,
+      "ord_for_ord": "Og nu overgiver jeg jer til Gud og til hans nådes ord, som formår at opbygge og give arven iblandt alle de helligede.",
+      "hverdagsdansk": "Og nu overgiver jeg jer til Gud og til ordet om hans nåde — det ord, der kan opbygge jer og give jer del i arven sammen med alle de hellige.",
+      "new_paragraph": false
+    },
+    {
+      "v": 33,
+      "ord_for_ord": "Sølv eller guld eller klæder af nogen har jeg ikke begæret;",
+      "hverdagsdansk": "Jeg har aldrig været ude efter nogens sølv, guld eller tøj.",
+      "new_paragraph": false
+    },
+    {
+      "v": 34,
+      "ord_for_ord": "I ved selv, at disse hænder har tjent til mine behov og til dem, [der] var sammen med mig.",
+      "hverdagsdansk": "I ved selv, at mine egne hænder har sørget for både mit eget og mine rejsefællers underhold.",
+      "new_paragraph": false
+    },
+    {
+      "v": 35,
+      "ord_for_ord": "I alt har jeg vist jer, at idet [man] arbejder hårdt således, bør [man] tage sig af de svage og huske herren Jesu ord, at han selv sagde: Lykkeligere er det at give end at modtage.",
+      "hverdagsdansk": "På alle måder har jeg vist jer, at man ved at slide sådan bør hjælpe de svage og huske herren Jesu egne ord: 'Det gør én lykkeligere at give end at modtage.'\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 36,
+      "ord_for_ord": "Og da han havde sagt dette, bøjede [han] sine knæ sammen med dem alle [og] bad.",
+      "hverdagsdansk": "Da han havde sagt det, faldt han på knæ og bad sammen med dem alle.",
+      "new_paragraph": true
+    },
+    {
+      "v": 37,
+      "ord_for_ord": "Men der opstod [en] stærk gråd hos alle, og de faldt Paulus om halsen [og] kyssede ham indtrængende,",
+      "hverdagsdansk": "De brast alle i højlydt gråd, faldt Paulus om halsen og kyssede ham,",
+      "new_paragraph": false
+    },
+    {
+      "v": 38,
+      "ord_for_ord": "især smertede over det ord, som han havde sagt, at de ikke længere skulle se hans ansigt. Men de fulgte ham til skibet.",
+      "hverdagsdansk": "mest knuste over det, han havde sagt om, at de aldrig skulle se ham igen. Så fulgte de ham ned til skibet.",
+      "new_paragraph": false
+    }
+  ],
+  "notes": [
+    {
+      "note": "»Den første dag i ugen« (20:7) er søndag; det er et af de tidligste vidnesbyrd i Det Nye Testamente om, at forsamlingen samledes til fælles måltid (»brække brød«) søndag aften.",
+      "ref": "20:7"
+    },
+    {
+      "note": "I 20:17 og 20:28 bruges både »ældste« (πρεσβύτεροι) og »tilsynsmænd« (ἐπίσκοποι) om de samme ledere i Efesos — før den senere adskillelse af embederne som hhv. præster og biskopper.",
+      "ref": "20:17–28"
+    },
+    {
+      "note": "Jesus-ordet »Lykkeligere er det at give end at modtage« (20:35) er ikke overleveret i de fire evangelier og er et eksempel på et såkaldt agrafon (mundtligt overleveret Jesus-ord).",
+      "ref": "20:35"
+    }
+  ]
+}

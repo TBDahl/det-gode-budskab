@@ -1,0 +1,242 @@
+{
+  "verses": [
+    {
+      "v": 1,
+      "ord_for_ord": "Men da han så op, så han de rige, som lagde deres gaver i tempelblokken.",
+      "hverdagsdansk": "Da Jesus så op, lagde han mærke til de rige, der lagde deres gaver i tempelkisten.",
+      "new_paragraph": true
+    },
+    {
+      "v": 2,
+      "ord_for_ord": "Men han så også en fattig enke lægge to lepta dér,",
+      "hverdagsdansk": "Men han så også en fattig enke lægge to små kobbermønter i,",
+      "new_paragraph": false
+    },
+    {
+      "v": 3,
+      "ord_for_ord": "og han sagde: \"Sandt siger jeg jer, at denne fattige enke har lagt mere end alle,",
+      "hverdagsdansk": "og han sagde: \"Jeg siger jer, som det er: Den fattige enke her har givet mere end alle de andre!",
+      "new_paragraph": false
+    },
+    {
+      "v": 4,
+      "ord_for_ord": "for alle disse lagde af deres overflod til gaverne, men hun lagde af sin mangel hele det livsgrundlag, som hun havde.\"",
+      "hverdagsdansk": "Alle de andre gav jo bare af deres overskud, men hun gav af sin fattigdom alt det, hun havde at leve af.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 5,
+      "ord_for_ord": "Og da nogle talte om templet, at det var smykket med smukke sten og tempelgaver, sagde han:",
+      "hverdagsdansk": "Da nogle af dem stod og snakkede om templet – hvor flot det var udsmykket med prægtige sten og gaver til Gud – sagde Jesus:",
+      "new_paragraph": true
+    },
+    {
+      "v": 6,
+      "ord_for_ord": "\"Dette, som I ser – der skal komme dage, hvor der ikke skal lades sten på sten tilbage, som ikke skal brydes ned.\"",
+      "hverdagsdansk": "\"Alt det, I står og kigger på her – der kommer en dag, hvor der ikke er én sten tilbage oven på en anden; det hele vil blive revet ned.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 7,
+      "ord_for_ord": "Men de spurgte ham og sagde: \"Lærer, hvornår skal dette da ske, og hvad er tegnet, når dette står over for at ske?\"",
+      "hverdagsdansk": "De spurgte ham: \"Mester, hvornår skal det ske, og hvad er tegnet på, at det er lige ved at ske?\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 8,
+      "ord_for_ord": "Men han sagde: \"Se til, at I ikke bliver ført vild; for mange skal komme i mit navn og sige: 'Jeg er [det]!' og: 'Tiden er kommet nær!' Gå ikke efter dem!",
+      "hverdagsdansk": "Han svarede: \"Pas på, at I ikke bliver ført bag lyset! Der vil komme mange i mit navn og sige: 'Det er mig!' og 'Nu er tiden kommet!' Løb ikke efter dem!",
+      "new_paragraph": false
+    },
+    {
+      "v": 9,
+      "ord_for_ord": "Men når I hører om krige og oprør, så bliv ikke skræmt; for dette må ske først, men enden kommer ikke straks.\"",
+      "hverdagsdansk": "Og når I hører om krige og oprør, så gå ikke i panik. Alt det skal ske først, men det betyder ikke, at enden er der med det samme.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 10,
+      "ord_for_ord": "Da sagde han til dem: \"Folk skal rejse sig mod folk og rige mod rige,",
+      "hverdagsdansk": "Så fortsatte han: \"Folkeslag skal gå i krig mod folkeslag og rige mod rige.",
+      "new_paragraph": false
+    },
+    {
+      "v": 11,
+      "ord_for_ord": "og der skal være store jordskælv og stedvis hungersnød og pest, og rædsler og store tegn fra himlen skal der være.",
+      "hverdagsdansk": "Der vil komme kraftige jordskælv, og flere steder vil der være hungersnød og epidemier; der vil ske skræmmende ting og vise sig store tegn på himlen.",
+      "new_paragraph": false
+    },
+    {
+      "v": 12,
+      "ord_for_ord": "Men før alt dette skal de lægge deres hænder på jer og forfølge [jer], idet de overgiver [jer] til synagogerne og fængslerne, ført frem for konger og landshøvdinger på grund af mit navn;",
+      "hverdagsdansk": "Men før alt det sker, vil folk gribe jer og forfølge jer. De vil slæbe jer for synagoger, smide jer i fængsel og stille jer for konger og guvernører på grund af mit navn.",
+      "new_paragraph": true
+    },
+    {
+      "v": 13,
+      "ord_for_ord": "det skal falde ud til vidnesbyrd for jer.",
+      "hverdagsdansk": "Det vil give jer en chance for at vidne om mig.",
+      "new_paragraph": false
+    },
+    {
+      "v": 14,
+      "ord_for_ord": "Sæt jer derfor fast i jeres hjerter ikke i forvejen at tænke over at forsvare jer,",
+      "hverdagsdansk": "Så sæt jer fast i hovedet, at I ikke på forhånd skal spekulere over, hvordan I vil forsvare jer.",
+      "new_paragraph": false
+    },
+    {
+      "v": 15,
+      "ord_for_ord": "for jeg vil give jer mund og visdom, som alle jeres modstandere ikke skal kunne stå imod eller modsige.",
+      "hverdagsdansk": "For jeg vil selv give jer ord og visdom, som ingen af jeres modstandere kan stille noget op imod eller modsige.",
+      "new_paragraph": false
+    },
+    {
+      "v": 16,
+      "ord_for_ord": "Men I skal også overgives af forældre og brødre og slægtninge og venner, og de skal slå [nogle] af jer ihjel,",
+      "hverdagsdansk": "I vil endda blive forrådt af jeres egne forældre, søskende, slægtninge og venner, og nogle af jer vil de slå ihjel.",
+      "new_paragraph": false
+    },
+    {
+      "v": 17,
+      "ord_for_ord": "og I skal blive hadet af alle på grund af mit navn.",
+      "hverdagsdansk": "I vil blive hadet af alle, fordi I bærer mit navn.",
+      "new_paragraph": false
+    },
+    {
+      "v": 18,
+      "ord_for_ord": "Og ikke et hår på jeres hoved skal på nogen måde gå tabt.",
+      "hverdagsdansk": "Men ikke et eneste hår på jeres hoved skal gå tabt!",
+      "new_paragraph": false
+    },
+    {
+      "v": 19,
+      "ord_for_ord": "Ved jeres udholdenhed skal I vinde jeres liv!",
+      "hverdagsdansk": "Ved at holde ud skal I redde jeres liv.",
+      "new_paragraph": false
+    },
+    {
+      "v": 20,
+      "ord_for_ord": "Men når I ser Jerusalem omringet af hære, så vid da, at dens ødelæggelse er kommet nær.",
+      "hverdagsdansk": "Når I ser Jerusalem blive omringet af fjendtlige hære, så ved I, at byens ødelæggelse er tæt på.",
+      "new_paragraph": true
+    },
+    {
+      "v": 21,
+      "ord_for_ord": "Da skal de i Judæa flygte til bjergene, og de midt i den skal drage ud, og de på landet må ikke gå ind i den,",
+      "hverdagsdansk": "Så skal de, der bor i Judæa, flygte op i bjergene; de, der er inde i byen, skal skynde sig ud, og de, der er ude på landet, må ikke søge ind i byen.",
+      "new_paragraph": false
+    },
+    {
+      "v": 22,
+      "ord_for_ord": "for disse er straffens dage, for at alt det, der står skrevet, kan opfyldes.",
+      "hverdagsdansk": "For det bliver straffens dage, hvor alt det, der står skrevet i Skrifterne, går i opfyldelse.",
+      "new_paragraph": false
+    },
+    {
+      "v": 23,
+      "ord_for_ord": "Ve dem, der er med barn, og dem, der ammer, i de dage! For der skal være stor nød på jorden og vrede mod dette folk,",
+      "hverdagsdansk": "Hvor bliver det hårdt for dem, der er gravide eller ammer, i de dage! For der vil komme en frygtelig nød over landet og en streng dom over dette folk.",
+      "new_paragraph": false
+    },
+    {
+      "v": 24,
+      "ord_for_ord": "og de skal falde for sværdets æg og føres som krigsfanger til alle folkeslagene, og Jerusalem skal trampes ned af folkeslag, indtil folkeslagenes tider er fyldt ud.",
+      "hverdagsdansk": "Folk vil falde for sværdet og blive ført væk som fanger til alle verdens lande, og Jerusalem vil blive trampet ned af fremmede folkeslag, indtil deres tid er udløbet.",
+      "new_paragraph": false
+    },
+    {
+      "v": 25,
+      "ord_for_ord": "Og der skal være tegn i sol og måne og stjerner, og på jorden angst blandt folkeslag i rådvildhed ved havets og bølgernes brusen,",
+      "hverdagsdansk": "Der vil komme tegn i solen, månen og stjernerne. På jorden vil folkeslagene blive grebet af angst og panik over det brølende hav og de vilde bølger.",
+      "new_paragraph": true
+    },
+    {
+      "v": 26,
+      "ord_for_ord": "mens mennesker besvimer af frygt og forventning om det, der kommer over den beboede verden, for himlenes kræfter skal rystes.",
+      "hverdagsdansk": "Folk vil besvime af skræk og bange anelser om det, der skal ramme hele verden, for selve himmelrummets kræfter vil blive rystet.",
+      "new_paragraph": false
+    },
+    {
+      "v": 27,
+      "ord_for_ord": "Og da skal de se Menneskesønnen komme i en sky med kraft og megen herlighed.",
+      "hverdagsdansk": "Og så skal de se Menneskesønnen komme på en sky med vældig kraft og stor herlighed.",
+      "new_paragraph": false
+    },
+    {
+      "v": 28,
+      "ord_for_ord": "Men når dette begynder at ske, så ret jer op og løft jeres hoveder, fordi jeres forløsning nærmer sig.\"",
+      "hverdagsdansk": "Når alt det begynder at ske, så ret ryggen og løft hovedet, for jeres befrielse er lige om hjørnet!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 29,
+      "ord_for_ord": "Og han fortalte dem en lignelse: \"Se på figentræet og alle træerne:",
+      "hverdagsdansk": "Så fortalte han dem en lignelse: \"Se på figentræet og alle de andre træer!",
+      "new_paragraph": true
+    },
+    {
+      "v": 30,
+      "ord_for_ord": "Når de allerede skyder frem, så ser I og erkender af jer selv, at sommeren allerede er nær;",
+      "hverdagsdansk": "Så snart I ser dem springe ud, ved I jo af jer selv, at sommeren er lige om hjørnet.",
+      "new_paragraph": false
+    },
+    {
+      "v": 31,
+      "ord_for_ord": "således også I: Når I ser disse ting ske, så erkend, at Guds kongemagt er nær.",
+      "hverdagsdansk": "På samme måde ved I, når I ser alt dette ske, at Guds rige er tæt på.",
+      "new_paragraph": false
+    },
+    {
+      "v": 32,
+      "ord_for_ord": "Amen siger jeg til jer, at denne slægt på ingen måde skal forgå, før alt er sket.",
+      "hverdagsdansk": "Det siger jeg jer rent ud: Denne generation vil ikke uddø, før alt det er sket.",
+      "new_paragraph": false
+    },
+    {
+      "v": 33,
+      "ord_for_ord": "Himlen og jorden skal forgå, men mine ord skal på ingen måde forgå.",
+      "hverdagsdansk": "Himmel og jord skal forgå, men mine ord skal aldrig forgå.",
+      "new_paragraph": false
+    },
+    {
+      "v": 34,
+      "ord_for_ord": "Men tag vare på jer selv, så jeres hjerter ikke bliver tynget af svir og drukkenskab og livets bekymringer, og den dag pludselig kommer over jer",
+      "hverdagsdansk": "Pas godt på jer selv, så jeres hjerter ikke bliver sløve af fest, druk og dagligdagens bekymringer, så den dag kommer bag på jer",
+      "new_paragraph": true
+    },
+    {
+      "v": 35,
+      "ord_for_ord": "som en snare; for den skal komme ind over alle, der bor på hele jordens flade.",
+      "hverdagsdansk": "som en fælde. For den vil ramme alle, der bor over hele jorden.",
+      "new_paragraph": false
+    },
+    {
+      "v": 36,
+      "ord_for_ord": "Men våg til enhver tid og bed om, at I må få kraft til at undslippe alt dette, som skal ske, og til at stå foran Menneskesønnen.\"",
+      "hverdagsdansk": "Hold jer derfor vågne hele tiden, og bed om styrke til at slippe igennem alt det, der skal komme, så I kan stå oprejst foran Menneskesønnen.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 37,
+      "ord_for_ord": "Men om dagen var han i templet og underviste, og om natten gik han ud og overnattede på det bjerg, der kaldes Oliebjerget;",
+      "hverdagsdansk": "Om dagen stod Jesus i templet og underviste, og om natten gik han ud af byen og overnattede på Oliebjerget.",
+      "new_paragraph": true
+    },
+    {
+      "v": 38,
+      "ord_for_ord": "og hele folket stod tidligt op og kom til ham i templet for at høre på ham.",
+      "hverdagsdansk": "Og tidligt hver morgen strømmede hele folket til templet for at høre ham tale.",
+      "new_paragraph": false
+    }
+  ],
+  "notes": [
+    {
+      "ref": "21:2",
+      "note": "`λεπτὰ δύο` (*lepta dyo*, \"to lepta\"): En *lepton* var den mindste jødiske kobbermønt i omløb."
+    },
+    {
+      "ref": "21:20–24",
+      "note": "Lukas formulerer her Jerusalems ødelæggelse mere konkret militært (\"omringet af hære\", v. 20) end Markus 13:14 (\"ødelæggelsens vederstyggelighed\"), hvilket afspejler den romerske belejring i år 70 e.Kr."
+    }
+  ]
+}

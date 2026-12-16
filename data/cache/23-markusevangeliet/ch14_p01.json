@@ -1,0 +1,450 @@
+{
+  "verses": [
+    {
+      "v": 1,
+      "ord_for_ord": "Men påsken og de usyrede [brød] var om to dage. Og ypperstepræsterne og de skriftkloge søgte, hvordan de, gribende ham med list, kunne slå ham ihjel,",
+      "hverdagsdansk": "Det var to dage før påske og de usyrede brøds fest. Ypperstepræsterne og de skriftkloge ledte efter en måde at få ham pågrebet med list og slået ihjel;",
+      "new_paragraph": true
+    },
+    {
+      "v": 2,
+      "ord_for_ord": "for de sagde: Ikke under festen, for at [der] ikke skal opstå opløb blandt folket.",
+      "hverdagsdansk": "de sagde dog: \"Ikke under selve festen, så der ikke bliver optøjer blandt folk.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 3,
+      "ord_for_ord": "Og mens han var i Betania i Simon den spedalskes hus, mens han lå til bords, kom en kvinde havende en alabastkrukke [med] ægte, kostbar nardussalve; knusende alabastkrukken hældte hun [den] ud over hans hoved.",
+      "hverdagsdansk": "Mens Jesus var i Betania og sad til bords i Simon den Spedalskes hus, kom der en kvinde med en alabastkrukke fuld af ægte, kostbar nardussalve. Hun brød krukken op og hældte salven ud over hans hoved.",
+      "new_paragraph": true
+    },
+    {
+      "v": 4,
+      "ord_for_ord": "Men [der] var nogle værende vrede ved sig selv: Hvorfor er dette spild af salven sket?",
+      "hverdagsdansk": "Nogle af de tilstedeværende blev irriterede og sagde indbyrdes: \"Hvorfor dog det spild af salve?",
+      "new_paragraph": false
+    },
+    {
+      "v": 5,
+      "ord_for_ord": "For denne salve kunne være solgt for over tre hundrede denarer og givet til de fattige; og de bruste op imod hende.",
+      "hverdagsdansk": "Den salve kunne jo være solgt for over tre hundrede denarer og pengene givet til de fattige!\" Og de skældte hende ud.",
+      "new_paragraph": false
+    },
+    {
+      "v": 6,
+      "ord_for_ord": "Men Jesus sagde: Lad hende være; hvorfor volder I hende besvær? En smuk gerning har hun gjort mod mig;",
+      "hverdagsdansk": "Men Jesus sagde: \"Lad hende være! Hvorfor gør I hende ondt? Hun har gjort en smuk gerning imod mig.",
+      "new_paragraph": false
+    },
+    {
+      "v": 7,
+      "ord_for_ord": "for de fattige har I altid hos jer, og når I vil, kan I gøre godt imod dem, men mig har I ikke altid;",
+      "hverdagsdansk": "De fattige har I jo altid hos jer, og I kan hjælpe dem, når som helst I vil; men mig har I ikke altid.",
+      "new_paragraph": false
+    },
+    {
+      "v": 8,
+      "ord_for_ord": "det hun havde [evne til], gjorde hun; hun kom i forvejen [med at] salve min krop til begravelsen.",
+      "hverdagsdansk": "Hun gjorde, hvad hun formåede — hun har på forhånd salvet min krop til min begravelse.",
+      "new_paragraph": false
+    },
+    {
+      "v": 9,
+      "ord_for_ord": "Men amen siger jeg til jer, hvor det gode budskab end forkyndes i hele verden, skal også det, som denne gjorde, omtales til minde om hende.",
+      "hverdagsdansk": "Det siger jeg jer rent ud: Hvor som helst det gode budskab bliver forkyndt i hele verden, skal man også fortælle om det, hun har gjort, til minde om hende.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 10,
+      "ord_for_ord": "Og Judas Iskariot, den ene af de tolv, gik bort til ypperstepræsterne, for at han kunne overgive ham til dem.",
+      "hverdagsdansk": "Da gik Judas Iskariot, en af de tolv, hen til ypperstepræsterne for at udlevere Jesus til dem.",
+      "new_paragraph": true
+    },
+    {
+      "v": 11,
+      "ord_for_ord": "Men de, hørende [det], glædede sig og lovede [at] give ham sølvpenge. Og han søgte, hvordan han belejligt kunne overgive ham.",
+      "hverdagsdansk": "De blev glade, da de hørte det, og lovede ham penge. Derefter ledte han efter en god lejlighed til at udlevere ham.",
+      "new_paragraph": false
+    },
+    {
+      "v": 12,
+      "ord_for_ord": "Og på den første dag af de usyrede [brød], da man slagtede påskelammet, siger hans disciple til ham: Hvor vil du, [at] vi skal gå hen [og] forberede, så du kan spise påsken?",
+      "hverdagsdansk": "På den første dag under de usyrede brøds fest, den dag man slagtede påskelammet, spurgte hans disciple ham: \"Hvor vil du have, vi skal gå hen og gøre klar, så du kan spise påskemåltidet?\"",
+      "new_paragraph": true
+    },
+    {
+      "v": 13,
+      "ord_for_ord": "Og han sender to af sine disciple ud og siger til dem: Gå ind i byen, og [der] vil møde jer et menneske bærende en krukke vand; følg ham,",
+      "hverdagsdansk": "Han sendte to af sine disciple af sted med beskeden: \"Gå ind i byen. Dér vil I møde en mand, der bærer på en vandkrukke. Følg efter ham,",
+      "new_paragraph": false
+    },
+    {
+      "v": 14,
+      "ord_for_ord": "og hvor han end går ind, sig til husherren, at læreren siger: Hvor er mit gæsterum, hvor jeg kan spise påsken med mine disciple?",
+      "hverdagsdansk": "og sig til ejeren af det hus, han går ind i: 'Mesteren spørger: Hvor er det gæsteværelse, hvor jeg kan spise påskemåltidet med mine disciple?'",
+      "new_paragraph": false
+    },
+    {
+      "v": 15,
+      "ord_for_ord": "Og han selv vil vise jer en stor ovenpå-sal opredt [og] klar; og der skal I forberede for os.",
+      "hverdagsdansk": "Så vil han vise jer en stor sal ovenpå, som allerede er dækket op og klar. Dér skal I gøre alting parat til os.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 16,
+      "ord_for_ord": "Og disciplene gik ud og kom ind i byen og fandt [det], som han havde sagt til dem, og de forberedte påsken.",
+      "hverdagsdansk": "Disciplene gik ind i byen, fandt alting præcis som han havde sagt, og gjorde påskemåltidet klar.",
+      "new_paragraph": false
+    },
+    {
+      "v": 17,
+      "ord_for_ord": "Og da aften var kommet, kommer han med de tolv.",
+      "hverdagsdansk": "Da det blev aften, kom han sammen med de tolv.",
+      "new_paragraph": true
+    },
+    {
+      "v": 18,
+      "ord_for_ord": "Og mens de lå til bords og spiste, sagde Jesus: Amen siger jeg til jer, at én af jer skal overgive mig, den spisende med mig.",
+      "hverdagsdansk": "Mens de lå til bords og spiste, sagde Jesus: \"Det siger jeg jer rent ud: En af jer skal forråde mig — en, der spiser sammen med mig.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 19,
+      "ord_for_ord": "De begyndte [at] blive bedrøvede og sige til ham én efter én: Mon det [er] mig?",
+      "hverdagsdansk": "De blev dybt bedrøvede og begyndte én efter én at spørge ham: \"Det er vel ikke mig?\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 20,
+      "ord_for_ord": "Men han sagde til dem: Én af de tolv, den dyppende med mig i fadet;",
+      "hverdagsdansk": "Han svarede dem: \"Det er en af de tolv — en, der dypper i det samme fad som mig.",
+      "new_paragraph": false
+    },
+    {
+      "v": 21,
+      "ord_for_ord": "for menneskesønnen går ganske vist bort, som [det] er skrevet om ham, men ve det menneske, ved hvem menneskesønnen overgives; godt [var det] for ham, hvis det menneske ikke var blevet født.",
+      "hverdagsdansk": "Menneskesønnen går ganske vist bort, som der står skrevet om ham; men ve over det menneske, som forråder menneskesønnen! Det havde været bedre for det menneske, hvis han aldrig var blevet født.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 22,
+      "ord_for_ord": "Og mens de spiste, tagende brød, velsignende, brækkede han og gav dem og sagde: Tag, dette er min krop.",
+      "hverdagsdansk": "Mens de spiste, tog han et brød, udtalte velsignelsen, brækkede det i stykker og gav dem det med ordene: \"Tag det — dette er min krop.\"",
+      "new_paragraph": true
+    },
+    {
+      "v": 23,
+      "ord_for_ord": "Og tagende et bæger, takkende, gav han dem, og alle drak af det.",
+      "hverdagsdansk": "Så tog han et bæger, bad takkebøn og gav dem det, og de drak alle sammen af det.",
+      "new_paragraph": false
+    },
+    {
+      "v": 24,
+      "ord_for_ord": "Og han sagde til dem: Dette er mit pagtens blod, det udgydte for mange.",
+      "hverdagsdansk": "Og han sagde til dem: \"Dette er mit blod, pagtens blod, som bliver udgydt for mange.",
+      "new_paragraph": false
+    },
+    {
+      "v": 25,
+      "ord_for_ord": "Amen siger jeg til jer, at jeg skal ikke længere drikke af vintræets frugt indtil den dag, da jeg drikker den ny i Guds kongemagt.",
+      "hverdagsdansk": "Det siger jeg jer rent ud: Jeg skal aldrig mere drikke af vinstokkens frugt før den dag, da jeg drikker den ny i Guds rige.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 26,
+      "ord_for_ord": "Og efter at have sunget lovsang gik de ud til Oliebjerget.",
+      "hverdagsdansk": "Efter at de havde sunget lovsangen, gik de ud til Oliebjerget.",
+      "new_paragraph": true
+    },
+    {
+      "v": 27,
+      "ord_for_ord": "Og Jesus siger til dem, at alle skal I bringes til fald, fordi [det] er skrevet: Jeg vil slå hyrden, og fårene skal spredes.",
+      "hverdagsdansk": "Da sagde Jesus til dem: \"I vil alle sammen svigte mig, for der står skrevet: 'Jeg vil slå hyrden ned, og fårene vil blive spredt.'",
+      "new_paragraph": false
+    },
+    {
+      "v": 28,
+      "ord_for_ord": "Men efter at jeg er blevet oprejst, vil jeg gå foran jer til Galilæa.",
+      "hverdagsdansk": "Men når jeg er blevet rejst op, går jeg i forvejen for jer til Galilæa.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 29,
+      "ord_for_ord": "Men Peter sagde til ham: Selv om alle bringes til fald, dog ikke jeg.",
+      "hverdagsdansk": "Peter sagde til ham: \"Selv om alle andre svigter dig, så gør jeg det aldrig!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 30,
+      "ord_for_ord": "Og Jesus siger til ham: Amen siger jeg til dig, at du i dag, i denne nat, før en hane galer to gange, tre gange skal fornægte mig.",
+      "hverdagsdansk": "Jesus svarede ham: \"Det siger jeg dig rent ud: I nat, endnu før hanen har galet to gange, vil du have fornægtet mig tre gange.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 31,
+      "ord_for_ord": "Men han talte endnu stærkere: Hvis jeg må dø sammen med dig, skal jeg ingenlunde fornægte dig. Og på samme måde sagde også alle.",
+      "hverdagsdansk": "Men Peter insisterede endnu kraftigere: \"Om jeg så skal dø sammen med dig, vil jeg aldrig fornægte dig!\" Og det samme sagde alle de andre.",
+      "new_paragraph": false
+    },
+    {
+      "v": 32,
+      "ord_for_ord": "Og de kommer til et sted, hvis navn [er] Getsemane, og han siger til sine disciple: Sæt jer her, indtil jeg har bedt.",
+      "hverdagsdansk": "De kom til et sted, der hedder Getsemane, og Jesus sagde til sine disciple: \"Sæt jer her, mens jeg beder.\"",
+      "new_paragraph": true
+    },
+    {
+      "v": 33,
+      "ord_for_ord": "Og han tager Peter og Jakob og Johannes med sig, og han begyndte [at] blive forfærdet og ængstelig,",
+      "hverdagsdansk": "Han tog Peter, Jakob og Johannes med sig, og han blev grebet af dyb angst og uro",
+      "new_paragraph": false
+    },
+    {
+      "v": 34,
+      "ord_for_ord": "og han siger til dem: Meget bedrøvet er mit indre helt til døden; bliv her og våg.",
+      "hverdagsdansk": "og sagde til dem: \"Min sjæl er knuget af sorg helt ind til døden. Bliv her og hold jer vågne!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 35,
+      "ord_for_ord": "Og gående lidt frem faldt han på jorden, og han bad, for at hvis det er muligt, timen måtte gå forbi ham,",
+      "hverdagsdansk": "Han gik et lille stykke længere frem, kastede sig ned på jorden og bad om, at denne time måtte gå ham forbi, hvis det var muligt.",
+      "new_paragraph": false
+    },
+    {
+      "v": 36,
+      "ord_for_ord": "og han sagde: Abba, far, alt [er] muligt for dig; tag dette bæger bort fra mig; dog ikke hvad jeg vil, men hvad du [vil].",
+      "hverdagsdansk": "Han sagde: \"Abba, far! Alt er muligt for dig — tag dette bæger fra mig! Dog ikke som jeg vil, men som du vil.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 37,
+      "ord_for_ord": "Og han kommer og finder dem sovende, og siger til Peter: Simon, sover du? Evnede du ikke [at] våge én time?",
+      "hverdagsdansk": "Så kom han tilbage og fandt dem sovende, og han sagde til Peter: \"Simon, sover du? Kunne du ikke engang holde dig vågen i én time?",
+      "new_paragraph": false
+    },
+    {
+      "v": 38,
+      "ord_for_ord": "Våg og bed, for at I ikke skal komme ind i prøvelse; ånden [er] ganske vist villig, men kødet [er] svagt.",
+      "hverdagsdansk": "Hold jer vågne og bed, så I ikke bukker under i prøvelsen! Ånden er villig nok, men kroppen er svag.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 39,
+      "ord_for_ord": "Og igen gående bort bad han sigende det samme ord.",
+      "hverdagsdansk": "Han gik væk igen og bad med de samme ord.",
+      "new_paragraph": false
+    },
+    {
+      "v": 40,
+      "ord_for_ord": "Og kommende igen fandt han dem sovende, for deres øjne var tynget ned, og de vidste ikke, hvad de skulle svare ham.",
+      "hverdagsdansk": "Da han kom tilbage igen, fandt han dem atter sovende, for deres øjne var så tunge af søvn, og de vidste ikke, hvad de skulle svare ham.",
+      "new_paragraph": false
+    },
+    {
+      "v": 41,
+      "ord_for_ord": "Og han kommer tredje gang og siger til dem: Sov for resten og hvil jer! Det er nok; timen er kommet, se, menneskesønnen overgives i synderes hænder.",
+      "hverdagsdansk": "Tredje gang kom han tilbage og sagde til dem: \"Sover I stadig og hviler jer? Nu er det nok! Timen er kommet — se, menneskesønnen bliver udleveret i synderes hænder.",
+      "new_paragraph": false
+    },
+    {
+      "v": 42,
+      "ord_for_ord": "Rejs jer, lad os gå; se, den overgivende mig er kommet nær.",
+      "hverdagsdansk": "Rejs jer, lad os gå! Se, han, der forråder mig, er lige her.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 43,
+      "ord_for_ord": "Og straks, mens han endnu talte, indfinder Judas, én af de tolv, sig og med ham en mængde med sværd og knipler fra ypperstepræsterne og de skriftkloge og de ældste.",
+      "hverdagsdansk": "Straks, mens han endnu talte, dukkede Judas op — en af de tolv — og sammen med ham en bevæbnet skare med sværd og knipler, udsendt af ypperstepræsterne, de skriftkloge og de ældste.",
+      "new_paragraph": true
+    },
+    {
+      "v": 44,
+      "ord_for_ord": "Men den overgivende ham havde givet dem et aftalt tegn sigende: Den, som jeg kysser, ham er det; grib ham og før [ham] sikkert bort.",
+      "hverdagsdansk": "Forræderen havde aftalt et tegn med dem: \"Ham, jeg kysser, er det. Pågrib ham og før ham sikkert væk!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 45,
+      "ord_for_ord": "Og kommende straks, gående hen til ham, siger han: Rabbi, og kyssede ham hjerteligt.",
+      "hverdagsdansk": "Så snart Judas kom, gik han lige hen til Jesus, sagde: \"Rabbi!\" og kyssede ham.",
+      "new_paragraph": false
+    },
+    {
+      "v": 46,
+      "ord_for_ord": "Men de lagde hænderne på ham og greb ham.",
+      "hverdagsdansk": "Så lagde de hånd på ham og pågreb ham.",
+      "new_paragraph": false
+    },
+    {
+      "v": 47,
+      "ord_for_ord": "Men én af de hosstående, trækkende sværdet, slog ypperstepræstens slave og huggede hans lille øre af.",
+      "hverdagsdansk": "Men en af dem, der stod ved siden af, trak sit sværd, slog ud efter ypperstepræstens slave og huggede øret af ham.",
+      "new_paragraph": false
+    },
+    {
+      "v": 48,
+      "ord_for_ord": "Og svarende sagde Jesus til dem: Som imod en røver er I gået ud med sværd og knipler [for] at pågribe mig?",
+      "hverdagsdansk": "Jesus sagde til dem: \"Er I rykket ud med sværd og knipler for at fange mig, som om jeg var en røver?",
+      "new_paragraph": false
+    },
+    {
+      "v": 49,
+      "ord_for_ord": "Dag efter dag var jeg hos jer i helligdommen undervisende, og I greb mig ikke; men for at skrifterne skal opfyldes.",
+      "hverdagsdansk": "Dag efter dag var jeg hos jer på tempelområdet og underviste, uden at I pågreb mig. Men det sker, for at skrifterne kan gå i opfyldelse.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 50,
+      "ord_for_ord": "Og forladende ham flygtede alle.",
+      "hverdagsdansk": "Da lod alle disciplene ham i stikken og flygtede.",
+      "new_paragraph": false
+    },
+    {
+      "v": 51,
+      "ord_for_ord": "Og en ung mand fulgte med ham, iklædt et linklæde over nøgen [krop], og de griber ham,",
+      "hverdagsdansk": "En ung mand fulgte efter ham, kun klædt i et lagen over sin nøgne krop. De greb fat i ham,",
+      "new_paragraph": false
+    },
+    {
+      "v": 52,
+      "ord_for_ord": "men han, efterladende linklædet, flygtede nøgen.",
+      "hverdagsdansk": "men han lod lagnet blive i hænderne på dem og flygtede nøgen.",
+      "new_paragraph": false
+    },
+    {
+      "v": 53,
+      "ord_for_ord": "Og de førte Jesus bort til ypperstepræsten, og alle ypperstepræsterne og de ældste og de skriftkloge samles.",
+      "hverdagsdansk": "De førte Jesus hen til ypperstepræsten, og alle ypperstepræsterne, de ældste og de skriftkloge samledes.",
+      "new_paragraph": true
+    },
+    {
+      "v": 54,
+      "ord_for_ord": "Og Peter fulgte ham langt borte fra helt ind i ypperstepræstens gård, og han var siddende sammen med tjenerne og varmende sig ved ilden.",
+      "hverdagsdansk": "Peter fulgte efter ham på afstand helt ind i ypperstepræstens gård, hvor han satte sig blandt vagterne og varmede sig ved bålet.",
+      "new_paragraph": false
+    },
+    {
+      "v": 55,
+      "ord_for_ord": "Men ypperstepræsterne og hele rådet søgte vidnesbyrd imod Jesus til [at] bringe ham til døden, og de fandt [det] ikke;",
+      "hverdagsdansk": "Ypperstepræsterne og hele rådet prøvede at finde et vidneudsagn imod Jesus, så de kunne få ham dømt til døden, men de fandt ikke noget brugbart.",
+      "new_paragraph": false
+    },
+    {
+      "v": 56,
+      "ord_for_ord": "for mange aflagde falsk vidnesbyrd imod ham, og vidnesbyrdene stemte ikke overens.",
+      "hverdagsdansk": "Mange kom med falske anklager imod ham, men deres udsagn stemte ikke overens.",
+      "new_paragraph": false
+    },
+    {
+      "v": 57,
+      "ord_for_ord": "Og nogle, stående op, aflagde falsk vidnesbyrd imod ham sigende,",
+      "hverdagsdansk": "Til sidst rejste nogle sig op og vidnede falsk imod ham:",
+      "new_paragraph": false
+    },
+    {
+      "v": 58,
+      "ord_for_ord": "at: Vi hørte ham sige, at: Jeg vil rive dette tempel ned, det med hænder gjorte, og i løbet af tre dage vil jeg bygge et andet, ikke med hænder gjort;",
+      "hverdagsdansk": "\"Vi har selv hørt ham sige: 'Jeg vil rive dette tempel ned, som er bygget af menneskehænder, og på tre dage bygge et andet, som ikke er lavet af menneskehænder.'\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 59,
+      "ord_for_ord": "og selv ikke således stemte deres vidnesbyrd overens.",
+      "hverdagsdansk": "Men ikke engang på det punkt stemte deres vidneudsagn overens.",
+      "new_paragraph": false
+    },
+    {
+      "v": 60,
+      "ord_for_ord": "Og stående op i midten spurgte ypperstepræsten Jesus sigende: Svarer du intet? Hvad vidner disse imod dig?",
+      "hverdagsdansk": "Da rejste ypperstepræsten sig midt i forsamlingen og spurgte Jesus: \"Svarer du slet ikke på det, som de her anklager dig for?\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 61,
+      "ord_for_ord": "Men han tav og svarede intet. Igen spurgte ypperstepræsten ham og siger til ham: Er du den salvede, den velsignedes søn?",
+      "hverdagsdansk": "Men Jesus tav og svarede ikke et ord. Så spurgte ypperstepræsten ham igen: \"Er du Messias, den velsignedes søn?\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 62,
+      "ord_for_ord": "Men Jesus sagde: Jeg er, og I skal se menneskesønnen siddende ved kraftens højre og kommende med himlens skyer.",
+      "hverdagsdansk": "Jesus svarede: \"Ja, det er jeg! Og I skal se menneskesønnen sidde ved den almægtiges højre hånd og komme med himlens skyer.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 63,
+      "ord_for_ord": "Men ypperstepræsten, flængende sine kjortler, siger: Hvad behov har vi længere for vidner?",
+      "hverdagsdansk": "Da flængede ypperstepræsten sin kjortel og sagde: \"Hvad skal vi med flere vidner?",
+      "new_paragraph": false
+    },
+    {
+      "v": 64,
+      "ord_for_ord": "I hørte gudsbespottelsen; hvordan synes [det] jer? Men de alle dømte ham [til at] være skyldig til døden.",
+      "hverdagsdansk": "I har selv hørt gudsbespottelsen! Hvad mener I?\" Og de kendte ham alle skyldig til døden.",
+      "new_paragraph": false
+    },
+    {
+      "v": 65,
+      "ord_for_ord": "Og nogle begyndte [at] spytte på ham og tildække hans ansigt og slå ham med næver og sige til ham: Profetér! Og tjenerne tog imod ham med ørefigen.",
+      "hverdagsdansk": "Nogle begyndte at spytte på ham, binde for hans øjne, slå ham med knytnæver og håne ham: \"Profetér nu!\" Og vagterne gav ham lussinger.",
+      "new_paragraph": false
+    },
+    {
+      "v": 66,
+      "ord_for_ord": "Og mens Peter var nede i gården, kommer én af ypperstepræstens tjenestepiger,",
+      "hverdagsdansk": "Mens Peter stadig var nede i gården, kom en af ypperstepræstens tjenestepiger forbi.",
+      "new_paragraph": true
+    },
+    {
+      "v": 67,
+      "ord_for_ord": "og seende Peter varme sig, seende på ham, siger hun: Også du var med Jesus fra Nazaret;",
+      "hverdagsdansk": "Da hun så Peter stå og varme sig ved ilden, så hun nøje på ham og sagde: \"Du var da også sammen med ham fra Nazaret, Jesus!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 68,
+      "ord_for_ord": "men han nægtede sigende: Hverken ved jeg eller forstår jeg, hvad du siger; og han gik ud i forgården, og en hane galede.",
+      "hverdagsdansk": "Men han nægtede det: \"Jeg ved ikke, hvad du snakker om, og jeg kender ham ikke!\" Så gik han ud i forporten, og i det samme galede en hane.",
+      "new_paragraph": false
+    },
+    {
+      "v": 69,
+      "ord_for_ord": "Og tjenestepigen, seende ham, begyndte igen [at] sige til de hosstående, at denne er af dem.",
+      "hverdagsdansk": "Tjenestepigen så ham igen og begyndte at sige til dem, der stod der: \"Han dér er en af dem!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 70,
+      "ord_for_ord": "Men han nægtede igen. Og lidt efter sagde de hosstående igen til Peter: Virkelig er du af dem, for også galilæer er du, og din tale ligner;",
+      "hverdagsdansk": "Men han nægtede igen. Lidt efter sagde de andre, der stod omkring ham, til Peter: \"Jo, du er helt sikkert en af dem — du er jo galilæer, det kan man høre på din dialekt!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 71,
+      "ord_for_ord": "men han begyndte [at] nedkalde forbandelse og sværge, at: Jeg kender ikke dette menneske, som I taler om.",
+      "hverdagsdansk": "Da begyndte han at bande og sværge: \"Jeg kender ikke det menneske, I taler om!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 72,
+      "ord_for_ord": "Og straks for anden gang galede en hane; og Peter huskede ordet, som Jesus havde sagt til ham, at: Før en hane galer to gange, skal du fornægte mig tre gange, og brydende sammen græd han.",
+      "hverdagsdansk": "Straks galede hanen for anden gang. Da kom Peter i tanke om det, Jesus havde sagt til ham: \"Før hanen galer to gange, vil du have fornægtet mig tre gange.\" Og han brast i gråd.",
+      "new_paragraph": false
+    }
+  ],
+  "notes": [
+    {
+      "note": "Salvingen i Betania (v. 3–9) fungerer i Markus som en profetisk kongesalving og begravelsessalving. Tre hundrede denarer svarede til næsten en hel årsløn for en almindelig arbejder.",
+      "ref": "14:3–9"
+    },
+    {
+      "note": "I v. 36 bevares aramaisk Αββα (\"far\" i fortrolig tiltale). I v. 47 fastholdes τὸν δοῦλον som \"slave\". Episoden med den unge mand i linklæde (v. 51–52) er unik for Markusevangeliet.",
+      "ref": "14:32–52"
+    },
+    {
+      "note": "I v. 61 bruger ypperstepræsten den ærbødige jødiske omskrivning \"den velsignedes søn\" (for ikke at udtale Guds navn), og i v. 62 kombinerer Jesus Salme 110:1 (\"ved kraftens højre\") med Daniel 7:13 (\"menneskesønnen ... med himlens skyer\").",
+      "ref": "14:53–65"
+    }
+  ]
+}

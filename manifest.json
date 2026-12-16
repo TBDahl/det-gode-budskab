@@ -1,0 +1,271 @@
+{
+  "project": "Nytestamentlig oversættelse til dansk (videnskabelig to-trins-udgave)",
+  "language": "da",
+  "source_text": "NA28 / ECM / SBLGNT",
+  "methodology": {
+    "approach": "Historisk-kritisk, filologisk og ikke-konfessionel",
+    "stages": [
+      {
+        "id": "01-ord-for-ord",
+        "name": "Konservativ ord-for-ord-oversættelse",
+        "description": "Formel ækvivalens direkte fra kritisk koine-græsk grundtekst; underforståede danske ord i [kantede parenteser]."
+      },
+      {
+        "id": "02-hverdagsdansk",
+        "name": "Hverdagsdansk udgave",
+        "description": "Naturligt, nutidigt dansk udledt fra Trin 1 og tro mod originalens historiske og semantiske mening."
+      },
+      {
+        "id": "03-noter",
+        "name": "Filologiske og tekstkritiske noter",
+        "description": "Dokumentation af oversættelsesvalg, historisk kontekst og håndskriftsvarianter."
+      }
+    ]
+  },
+  "ordering": "ascending_greek_word_count_na28_sblgnt",
+  "books": [
+    {
+      "order": 1,
+      "dir": "01-3-johannesbrev",
+      "title_da": "3. Johannesbrev",
+      "title_en": "3 John",
+      "greek_words_approx": 219,
+      "verses_na28": 15,
+      "status": "completed"
+    },
+    {
+      "order": 2,
+      "dir": "02-2-johannesbrev",
+      "title_da": "2. Johannesbrev",
+      "title_en": "2 John",
+      "greek_words_approx": 245,
+      "verses_na28": 13,
+      "status": "completed"
+    },
+    {
+      "order": 3,
+      "dir": "03-filemonbrevet",
+      "title_da": "Filemonbrevet",
+      "title_en": "Philemon",
+      "greek_words_approx": 335,
+      "verses_na28": 25,
+      "status": "completed"
+    },
+    {
+      "order": 4,
+      "dir": "04-judasbrevet",
+      "title_da": "Judasbrevet",
+      "title_en": "Jude",
+      "greek_words_approx": 461,
+      "verses_na28": 25,
+      "status": "completed"
+    },
+    {
+      "order": 5,
+      "dir": "05-titusbrevet",
+      "title_da": "Titusbrevet",
+      "title_en": "Titus",
+      "greek_words_approx": 659,
+      "verses_na28": 46,
+      "status": "completed"
+    },
+    {
+      "order": 6,
+      "dir": "06-2-thessalonikerbrev",
+      "title_da": "2. Thessalonikerbrev",
+      "title_en": "2 Thessalonians",
+      "greek_words_approx": 823,
+      "verses_na28": 47,
+      "status": "completed"
+    },
+    {
+      "order": 7,
+      "dir": "07-2-petersbrev",
+      "title_da": "2. Petersbrev",
+      "title_en": "2 Peter",
+      "greek_words_approx": 1099,
+      "verses_na28": 61,
+      "status": "completed"
+    },
+    {
+      "order": 8,
+      "dir": "08-2-timotheusbrev",
+      "title_da": "2. Timotheusbrev",
+      "title_en": "2 Timothy",
+      "greek_words_approx": 1238,
+      "verses_na28": 83,
+      "status": "completed"
+    },
+    {
+      "order": 9,
+      "dir": "09-1-thessalonikerbrev",
+      "title_da": "1. Thessalonikerbrev",
+      "title_en": "1 Thessalonians",
+      "greek_words_approx": 1481,
+      "verses_na28": 89,
+      "status": "completed"
+    },
+    {
+      "order": 10,
+      "dir": "10-kolossenserbrevet",
+      "title_da": "Kolossenserbrevet",
+      "title_en": "Colossians",
+      "greek_words_approx": 1582,
+      "verses_na28": 95,
+      "status": "completed"
+    },
+    {
+      "order": 11,
+      "dir": "11-1-timotheusbrev",
+      "title_da": "1. Timotheusbrev",
+      "title_en": "1 Timothy",
+      "greek_words_approx": 1591,
+      "verses_na28": 113,
+      "status": "completed"
+    },
+    {
+      "order": 12,
+      "dir": "12-filipperbrevet",
+      "title_da": "Filipperbrevet",
+      "title_en": "Philippians",
+      "greek_words_approx": 1629,
+      "verses_na28": 104,
+      "status": "completed"
+    },
+    {
+      "order": 13,
+      "dir": "13-1-petersbrev",
+      "title_da": "1. Petersbrev",
+      "title_en": "1 Peter",
+      "greek_words_approx": 1684,
+      "verses_na28": 105,
+      "status": "completed"
+    },
+    {
+      "order": 14,
+      "dir": "14-jakobsbrevet",
+      "title_da": "Jakobsbrevet",
+      "title_en": "James",
+      "greek_words_approx": 1742,
+      "verses_na28": 108,
+      "status": "completed"
+    },
+    {
+      "order": 15,
+      "dir": "15-1-johannesbrev",
+      "title_da": "1. Johannesbrev",
+      "title_en": "1 John",
+      "greek_words_approx": 2141,
+      "verses_na28": 105,
+      "status": "completed"
+    },
+    {
+      "order": 16,
+      "dir": "16-galaterbrevet",
+      "title_da": "Galaterbrevet",
+      "title_en": "Galatians",
+      "greek_words_approx": 2230,
+      "verses_na28": 149,
+      "status": "completed"
+    },
+    {
+      "order": 17,
+      "dir": "17-efeserbrevet",
+      "title_da": "Efeserbrevet",
+      "title_en": "Ephesians",
+      "greek_words_approx": 2442,
+      "verses_na28": 155,
+      "status": "completed"
+    },
+    {
+      "order": 18,
+      "dir": "18-2-korintherbrev",
+      "title_da": "2. Korintherbrev",
+      "title_en": "2 Corinthians",
+      "greek_words_approx": 4477,
+      "verses_na28": 257,
+      "status": "completed"
+    },
+    {
+      "order": 19,
+      "dir": "19-hebraeerbrevet",
+      "title_da": "Hebræerbrevet",
+      "title_en": "Hebrews",
+      "greek_words_approx": 4953,
+      "verses_na28": 303,
+      "status": "completed"
+    },
+    {
+      "order": 20,
+      "dir": "20-1-korintherbrev",
+      "title_da": "1. Korintherbrev",
+      "title_en": "1 Corinthians",
+      "greek_words_approx": 6830,
+      "verses_na28": 437,
+      "status": "completed"
+    },
+    {
+      "order": 21,
+      "dir": "21-romerbrevet",
+      "title_da": "Romerbrevet",
+      "title_en": "Romans",
+      "greek_words_approx": 7111,
+      "verses_na28": 433,
+      "status": "completed"
+    },
+    {
+      "order": 22,
+      "dir": "22-johannes-aabenbaring",
+      "title_da": "Johannes' Åbenbaring",
+      "title_en": "Revelation",
+      "greek_words_approx": 9851,
+      "verses_na28": 404,
+      "status": "completed"
+    },
+    {
+      "order": 23,
+      "dir": "23-markusevangeliet",
+      "title_da": "Markusevangeliet",
+      "title_en": "Mark",
+      "greek_words_approx": 11304,
+      "verses_na28": 678,
+      "status": "completed"
+    },
+    {
+      "order": 24,
+      "dir": "24-johannesevangeliet",
+      "title_da": "Johannesevangeliet",
+      "title_en": "John",
+      "greek_words_approx": 15635,
+      "verses_na28": 879,
+      "status": "completed"
+    },
+    {
+      "order": 25,
+      "dir": "25-matthaeusevangeliet",
+      "title_da": "Matthæusevangeliet",
+      "title_en": "Matthew",
+      "greek_words_approx": 18346,
+      "verses_na28": 1071,
+      "status": "completed"
+    },
+    {
+      "order": 26,
+      "dir": "26-apostlenes-gerninger",
+      "title_da": "Apostlenes Gerninger",
+      "title_en": "Acts",
+      "greek_words_approx": 18450,
+      "verses_na28": 1007,
+      "status": "completed"
+    },
+    {
+      "order": 27,
+      "dir": "27-lukasevangeliet",
+      "title_da": "Lukasevangeliet",
+      "title_en": "Luke",
+      "greek_words_approx": 19482,
+      "verses_na28": 1151,
+      "status": "completed"
+    }
+  ]
+}

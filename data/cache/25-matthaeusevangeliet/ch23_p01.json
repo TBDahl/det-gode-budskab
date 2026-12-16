@@ -1,0 +1,246 @@
+{
+  "verses": [
+    {
+      "v": 1,
+      "ord_for_ord": "Da talte Jesus til folkemængderne og til sine lærlinge",
+      "hverdagsdansk": "Derefter talte Jesus til folkeskarerne og sine lærlinge:",
+      "new_paragraph": true
+    },
+    {
+      "v": 2,
+      "ord_for_ord": "[og] sagde: På Moses' stol har de skriftlærde og farisæerne sat sig.",
+      "hverdagsdansk": "\"De skriftlærde og farisæerne har sat sig på Moses' lærestol.",
+      "new_paragraph": false
+    },
+    {
+      "v": 3,
+      "ord_for_ord": "Alt derfor, hvad som helst de siger til jer, gør og hold, men gør ikke efter deres gerninger, for de siger [det], og gør [det] ikke.",
+      "hverdagsdansk": "Alt, hvad de siger, I skal gøre, skal I rette jer efter og overholde — men gør ikke, som de selv gør, for de lever ikke selv efter det, de prædiker.",
+      "new_paragraph": false
+    },
+    {
+      "v": 4,
+      "ord_for_ord": "Og de binder tunge byrder og lægger [dem] på menneskenes skuldre, men selv vil de ikke flytte dem med deres finger.",
+      "hverdagsdansk": "De binder tunge byrder sammen og læsser dem på folks skuldre, men selv vil de ikke røre en finger for at hjælpe.",
+      "new_paragraph": false
+    },
+    {
+      "v": 5,
+      "ord_for_ord": "Men alle deres gerninger gør de for at blive set af menneskene; for de gør deres bønneremme brede og gør deres kvaster store,",
+      "hverdagsdansk": "Alt, hvad de gør, gør de bare for at blive set af folk: De gør deres bønneremme ekstra brede og kvasterne på deres kapper ekstra store.",
+      "new_paragraph": false
+    },
+    {
+      "v": 6,
+      "ord_for_ord": "og de elsker ærespladsen ved festmåltiderne og de forreste sæder i synagogerne",
+      "hverdagsdansk": "De elsker at sidde på ærespladserne ved fester og på de forreste rækker i synagogerne,",
+      "new_paragraph": false
+    },
+    {
+      "v": 7,
+      "ord_for_ord": "og hilsenerne på torvene og at blive kaldt af menneskene: Rabbi!",
+      "hverdagsdansk": "og de nyder at blive hilst ærbødigt på torvene og kaldt 'rabbi' af folk.",
+      "new_paragraph": false
+    },
+    {
+      "v": 8,
+      "ord_for_ord": "Men I skal ikke lade jer kalde: Rabbi, for én er jeres lærer, men alle I er brødre;",
+      "hverdagsdansk": "Men I må ikke lade jer kalde 'rabbi', for I har kun én lærer, og I er alle søskende.",
+      "new_paragraph": true
+    },
+    {
+      "v": 9,
+      "ord_for_ord": "og kald ingen for jeres far på jorden, for én er jeres himmelske far;",
+      "hverdagsdansk": "Og I må ikke kalde nogen her på jorden for jeres 'far', for I har kun én far, ham i himlen.",
+      "new_paragraph": false
+    },
+    {
+      "v": 10,
+      "ord_for_ord": "og lad jer ikke kalde vejledere, fordi jeres vejleder er én, den salvede;",
+      "hverdagsdansk": "I må heller ikke lade jer kalde 'vejledere', for I har kun én vejleder, Messias.",
+      "new_paragraph": false
+    },
+    {
+      "v": 11,
+      "ord_for_ord": "men den største af jer skal være jeres tjener.",
+      "hverdagsdansk": "Den største blandt jer skal være jeres tjener.",
+      "new_paragraph": false
+    },
+    {
+      "v": 12,
+      "ord_for_ord": "Men den, som ophøjer sig selv, skal ydmyges, og den, som ydmyger sig selv, skal ophøjes.",
+      "hverdagsdansk": "For den, der ophøjer sig selv, skal ydmyges, og den, der ydmyger sig selv, skal ophøjes.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 13,
+      "ord_for_ord": "Men ve jer, skriftlærde og farisæere, hyklere, fordi I lukker himlenes kongemagt foran menneskene; for I går ikke selv ind, og heller ikke lader I dem, [der] er ved at gå ind, komme ind.",
+      "hverdagsdansk": "\"Ve jer, skriftlærde og farisæere, I hyklere! I lukker himlenes rige lige for næsen af folk. Selv går I ikke derind, og dem, der prøver at komme ind, spærrer I vejen for!",
+      "new_paragraph": true
+    },
+    {
+      "v": 15,
+      "ord_for_ord": "Ve jer, skriftlærde og farisæere, hyklere, fordi I rejser over hav og tørt [land] for at vinde én proselyt, og når han bliver [det], gør I ham til [en] søn af Gehenna dobbelt så meget som jer selv.",
+      "hverdagsdansk": "Ve jer, skriftlærde og farisæere, I hyklere! I rejser over hav og land for at vinde bare én tilhænger, og når det lykkes, gør I ham dobbelt så moden til Gehenna, som I selv er!",
+      "new_paragraph": false
+    },
+    {
+      "v": 16,
+      "ord_for_ord": "Ve jer, blinde vejledere, som siger: Den, som sværger ved templet, det er intet, men den, som sværger ved templets guld, er forpligtet.",
+      "hverdagsdansk": "Ve jer, I blinde vejledere! I siger: 'Hvis nogen sværger ved templet, gælder det ingenting; men sværger man ved templets guld, er man bundet af eden.'",
+      "new_paragraph": true
+    },
+    {
+      "v": 17,
+      "ord_for_ord": "Tåber og blinde, for hvem er størst, guldet eller templet, som har helliget guldet?",
+      "hverdagsdansk": "I tåbelige og blinde mennesker! Hvad er størst: guldet eller templet, der gør guldet helligt?",
+      "new_paragraph": false
+    },
+    {
+      "v": 18,
+      "ord_for_ord": "Og: Den, som sværger ved alteret, det er intet, men den, som sværger ved offergaven oven på det, er forpligtet.",
+      "hverdagsdansk": "Og I siger: 'Hvis nogen sværger ved alteret, gælder det ingenting; men sværger man ved offergaven på alteret, er man bundet af eden.'",
+      "new_paragraph": false
+    },
+    {
+      "v": 19,
+      "ord_for_ord": "Blinde, for hvad [er] størst, offergaven eller alteret, som helliger offergaven?",
+      "hverdagsdansk": "I blinde! Hvad er størst: offergaven eller alteret, der gør offergaven hellig?",
+      "new_paragraph": false
+    },
+    {
+      "v": 20,
+      "ord_for_ord": "Den, [der] sværger ved alteret, sværger altså ved det og ved alt det oven på det;",
+      "hverdagsdansk": "Den, der sværger ved alteret, sværger altså både ved alteret og ved alt, hvad der ligger på det.",
+      "new_paragraph": false
+    },
+    {
+      "v": 21,
+      "ord_for_ord": "og den, [der] sværger ved templet, sværger ved det og ved ham, [der] bor i det;",
+      "hverdagsdansk": "Og den, der sværger ved templet, sværger både ved templet og ved ham, der bor i det.",
+      "new_paragraph": false
+    },
+    {
+      "v": 22,
+      "ord_for_ord": "og den, [der] sværger ved himlen, sværger ved Guds trone og ved ham, [der] sidder oven på den.",
+      "hverdagsdansk": "Og den, der sværger ved himlen, sværger både ved Guds trone og ved ham, der sidder på den!",
+      "new_paragraph": false
+    },
+    {
+      "v": 23,
+      "ord_for_ord": "Ve jer, skriftlærde og farisæere, hyklere, fordi I giver tiende af mynte og dild og kommen, og har ladet det tungere i loven ligge, retten og barmhjertigheden og trofastheden; dette burde man gøre og ikke lade hint ligge.",
+      "hverdagsdansk": "Ve jer, skriftlærde og farisæere, I hyklere! I giver tiende af både mynte, dild og spidskommen, men glemmer det vigtigste i loven: retfærdighed, barmhjertighed og trofasthed. Det er det vigtigste at gøre — uden at forsømme det andet.",
+      "new_paragraph": true
+    },
+    {
+      "v": 24,
+      "ord_for_ord": "Blinde vejledere, som sier myggen fra, men sluger kamelen.",
+      "hverdagsdansk": "I blinde vejledere! I sier myggen fra, men sluger kamelen!",
+      "new_paragraph": false
+    },
+    {
+      "v": 25,
+      "ord_for_ord": "Ve jer, skriftlærde og farisæere, hyklere, fordi I renser bægerets og fadets yderside, men indeni er de fulde af rov og mangel på selvbeherskelse.",
+      "hverdagsdansk": "Ve jer, skriftlærde og farisæere, I hyklere! I vasker bægeret og fadet udenpå, men indeni er de fulde af grådighed og begær.",
+      "new_paragraph": true
+    },
+    {
+      "v": 26,
+      "ord_for_ord": "Blinde farisæer, rens først bægerets og fadets inderside, for at også dets yderside kan blive ren.",
+      "hverdagsdansk": "Din blinde farisæer! Gør først bægeret og fadet rent indeni, så bliver ydersiden også ren!",
+      "new_paragraph": false
+    },
+    {
+      "v": 27,
+      "ord_for_ord": "Ve jer, skriftlærde og farisæere, hyklere, fordi I ligner kalkede grave, som ganske vist udenpå ser smukke ud, men indeni er fulde af døde knogler og al urenhed;",
+      "hverdagsdansk": "Ve jer, skriftlærde og farisæere, I hyklere! I ligner hvidkalkede gravsteder, der ser pæne ud udenpå, men indeni er fulde af døde knogler og alskens urenhed.",
+      "new_paragraph": true
+    },
+    {
+      "v": 28,
+      "ord_for_ord": "således synes også I udenpå for menneskene retfærdige, men indeni er I fulde af hykleri og lovløshed.",
+      "hverdagsdansk": "Sådan ser I også retskafne ud i folks øjne, men indeni er I fulde af hykleri og lovløshed!",
+      "new_paragraph": false
+    },
+    {
+      "v": 29,
+      "ord_for_ord": "Ve jer, skriftlærde og farisæere, hyklere, fordi I bygger profeternes grave og smykker de retfærdiges gravminder,",
+      "hverdagsdansk": "Ve jer, skriftlærde og farisæere, I hyklere! I bygger gravmæler for profeterne og pynter de retskafnes grave",
+      "new_paragraph": true
+    },
+    {
+      "v": 30,
+      "ord_for_ord": "og siger: Hvis vi havde været i vore fædres dage, ville vi ikke have været deres medskyldige i profeternes blod;",
+      "hverdagsdansk": "og siger: 'Hvis vi havde levet på vores forfædres tid, ville vi aldrig have været med til at slå profeterne ihjel.'",
+      "new_paragraph": false
+    },
+    {
+      "v": 31,
+      "ord_for_ord": "altså vidner I imod jer selv, at I er sønner af dem, [der] myrdede profeterne.",
+      "hverdagsdansk": "Dermed indrømmer I jo selv, at I er efterkommere af dem, der myrdede profeterne!",
+      "new_paragraph": false
+    },
+    {
+      "v": 32,
+      "ord_for_ord": "Så fyld I jeres fædres mål!",
+      "hverdagsdansk": "Så gør I bare jeres forfædres værk færdigt!",
+      "new_paragraph": false
+    },
+    {
+      "v": 33,
+      "ord_for_ord": "Slanger, slange-yngel, hvordan skal I flygte fra Gehennas dom?",
+      "hverdagsdansk": "I slanger og slange-yngel! Hvordan skulle I kunne slippe fra dommen til Gehenna?",
+      "new_paragraph": false
+    },
+    {
+      "v": 34,
+      "ord_for_ord": "Derfor se, jeg sender profeter og vise og skriftlærde til jer; nogle af dem skal I slå ihjel og korsfæste, og nogle af dem skal I piske i jeres synagoger og forfølge fra by til by;",
+      "hverdagsdansk": "Derfor sender jeg nu profeter, vise og skriftlærde til jer. Nogle af dem vil I slå ihjel og korsfæste, andre vil I piske i jeres synagoger og jage fra by til by.",
+      "new_paragraph": false
+    },
+    {
+      "v": 35,
+      "ord_for_ord": "for at alt retfærdigt blod, [der er] udgydt på jorden, må komme over jer, fra den retfærdige Abels blod indtil blodet af Zakarias, Barakjas' søn, som I myrdede mellem templet og alteret.",
+      "hverdagsdansk": "Sådan skal ansvaret for alt uskyldigt blod, der er udgydt på jorden, falde på jer — lige fra den retskafne Abels blod til blodet af Zakarias, Barakjas' søn, som I myrdede mellem templet og alteret.",
+      "new_paragraph": false
+    },
+    {
+      "v": 36,
+      "ord_for_ord": "Amen siger jeg til jer, alt dette skal komme over denne slægt.",
+      "hverdagsdansk": "Det siger jeg jer rent ud: Alt dette skal ramme denne generation!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 37,
+      "ord_for_ord": "Jerusalem, Jerusalem, du, [som] slår profeterne ihjel og stener dem, [der er] sendt til dig — hvor ofte har jeg ikke villet samle dine børn sammen, på samme måde som [en] høne samler sine kyllinger under vingerne, og I ville ikke!",
+      "hverdagsdansk": "\"Jerusalem, Jerusalem — du, der slår profeterne ihjel og stener dem, der bliver sendt til dig! Hvor ofte har jeg ikke ønsket at samle dine børn, som en høne samler sine kyllinger under vingerne — men I ville ikke!",
+      "new_paragraph": true
+    },
+    {
+      "v": 38,
+      "ord_for_ord": "Se, jeres hus efterlades øde til jer;",
+      "hverdagsdansk": "Nu bliver jeres hus efterladt øde og tomt.",
+      "new_paragraph": false
+    },
+    {
+      "v": 39,
+      "ord_for_ord": "for jeg siger til jer, I skal slet ikke se mig fra nu af, indtil I siger: Velsignet [er] den, [der] kommer i herrens navn.",
+      "hverdagsdansk": "For jeg siger jer: I kommer ikke til at se mig igen, før I siger: 'Velsignet er han, der kommer i herrens navn!'\"",
+      "new_paragraph": false
+    }
+  ],
+  "notes": [
+    {
+      "note": "Vers 23:14 (ve-råbet om at fortære enkers huse) mangler i de ældste håndskrifter (bl.a. Sinaiticus og Vaticanus) og udelades i SBLGNT/NA28 som en senere indføjelse fra Mark 12:40 / Luk 20:47.",
+      "ref": "23:13–15"
+    },
+    {
+      "note": "»Bønneremme« (φυλακτήρια, tefillin) i 23:5 var små læderkapsler med skriftsteder, bundet på panden og venstre arm under bøn; »kvaster« (κράσπεδα, tzitzit) var de lovbefalede kvaster på kappens hjørner (4 Mos 15:38).",
+      "ref": "23:5"
+    },
+    {
+      "note": "I 23:35 nævnes Zakarias som »Barakjas' søn«, selv om præsten Zakarias, der blev stenet i tempelforgården i 2 Krøn 24:20–22, var søn af Jojada (profeten Zakarias i Zak 1:1 var derimod søn af Berekja).",
+      "ref": "23:35"
+    }
+  ]
+}

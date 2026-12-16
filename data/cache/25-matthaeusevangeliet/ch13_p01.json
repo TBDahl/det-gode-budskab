@@ -1,0 +1,366 @@
+{
+  "verses": [
+    {
+      "v": 1,
+      "ord_for_ord": "På den dag gik Jesus ud af huset [og] satte sig ved søen;",
+      "hverdagsdansk": "Samme dag gik Jesus ud af huset og satte sig nede ved søen.",
+      "new_paragraph": true
+    },
+    {
+      "v": 2,
+      "ord_for_ord": "og store folkemængder samledes om ham, så han steg ind i [en] båd [og] satte sig, og hele folkemængden stod på strandbredden.",
+      "hverdagsdansk": "Der samlede sig så mange mennesker om ham, at han måtte gå ombord i en båd og sætte sig der, mens hele skaren stod inde på bredden.",
+      "new_paragraph": false
+    },
+    {
+      "v": 3,
+      "ord_for_ord": "Og han talte meget til dem i lignelser [og] sagde: Se, sædemanden gik ud for at så.",
+      "hverdagsdansk": "Han fortalte dem mange ting i lignelser: \"En landmand gik ud for at så.",
+      "new_paragraph": false
+    },
+    {
+      "v": 4,
+      "ord_for_ord": "Og idet han såede, faldt noget langs vejen, og fuglene kom [og] åd det op.",
+      "hverdagsdansk": "Da han såede kornet, faldt noget af det på stien, og fuglene kom og åd det.",
+      "new_paragraph": false
+    },
+    {
+      "v": 5,
+      "ord_for_ord": "Men andet faldt på klippegrunden, hvor det ikke havde meget jord, og straks spirede [det] frem, fordi [det] ikke havde dybde af jord,",
+      "hverdagsdansk": "Noget andet faldt på klippegrund, hvor der kun var et tyndt lag jord. Det spirede hurtigt frem, fordi jorden ikke var dyb,",
+      "new_paragraph": false
+    },
+    {
+      "v": 6,
+      "ord_for_ord": "men da solen stod op, blev [det] svedet og visnede, fordi [det] ikke havde rod.",
+      "hverdagsdansk": "men da solen steg op og brændte, blev det svedet af og visnede, fordi det ikke havde slået rod.",
+      "new_paragraph": false
+    },
+    {
+      "v": 7,
+      "ord_for_ord": "Men andet faldt mellem tidslerne, og tidslerne voksede op og kvalte det.",
+      "hverdagsdansk": "Noget andet faldt mellem tidsler, og tidslerne voksede op og kvalte det.",
+      "new_paragraph": false
+    },
+    {
+      "v": 8,
+      "ord_for_ord": "Men andet faldt i den gode jord og gav frugt, noget hundrede, noget tres, noget tredive.",
+      "hverdagsdansk": "Men noget faldt i den gode jord og gav en stor høst — nogle steder hundrede gange igen, andre tres og andre tredive.",
+      "new_paragraph": false
+    },
+    {
+      "v": 9,
+      "ord_for_ord": "Den, [der] har ører, lad ham høre.",
+      "hverdagsdansk": "Den, der har ører at høre med, bør lytte!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 10,
+      "ord_for_ord": "Og lærlingene kom hen [og] sagde til ham: Hvorfor taler du til dem i lignelser?",
+      "hverdagsdansk": "Da kom lærlingene hen til ham og spurgte: \"Hvorfor taler du til dem i lignelser?\"",
+      "new_paragraph": true
+    },
+    {
+      "v": 11,
+      "ord_for_ord": "Men han svarede [og] sagde til dem: Fordi det er givet jer at kende himlenes kongemagts hemmeligheder, men til dem er det ikke givet.",
+      "hverdagsdansk": "Han svarede dem: \"Fordi I har fået lov til at kende himlenes riges hemmeligheder, men det har de ikke.",
+      "new_paragraph": false
+    },
+    {
+      "v": 12,
+      "ord_for_ord": "For den, der har, skal få givet og få i overflod; men den, der ikke har, selv det, han har, skal tages fra ham.",
+      "hverdagsdansk": "Den, der allerede har noget, vil få endnu mere i overflod; men den, der ikke har noget, vil få taget selv det lidt, han har.",
+      "new_paragraph": false
+    },
+    {
+      "v": 13,
+      "ord_for_ord": "Derfor taler jeg til dem i lignelser, fordi de ser, men ikke ser, og hører, men ikke hører og heller ikke forstår;",
+      "hverdagsdansk": "Derfor taler jeg til dem i lignelser, for de ser uden at se noget, og de hører uden at høre eller forstå.",
+      "new_paragraph": false
+    },
+    {
+      "v": 14,
+      "ord_for_ord": "og på dem opfyldes Esajas' profeti, som siger: Med hørelse skal I høre og slet ikke forstå, og seende skal I se og slet ikke opfatte.",
+      "hverdagsdansk": "På den måde går profeten Esajas' ord i opfyldelse på dem: 'I skal lytte og lytte uden at forstå, I skal se og se uden at fatte noget.",
+      "new_paragraph": false
+    },
+    {
+      "v": 15,
+      "ord_for_ord": "For dette folks hjerte er blevet sløvt, og med ørerne har de hørt tungt, og deres øjne har de lukket til; for at de ikke skal se med øjnene og høre med ørerne og forstå med hjertet og vende om, og jeg skal helbrede dem.",
+      "hverdagsdansk": "For dette folks hjerte er blevet sløvt, deres ører er tunge til at høre, og de har lukket deres øjne i, så de ikke skal se med øjnene, høre med ørerne, forstå med hjertet og vende om, så jeg kan helbrede dem.'",
+      "new_paragraph": false
+    },
+    {
+      "v": 16,
+      "ord_for_ord": "Men lykkelige [er] jeres øjne, fordi de ser, og jeres ører, fordi de hører.",
+      "hverdagsdansk": "Men lykkelige er jeres øjne, fordi de ser, og jeres ører, fordi de hører!",
+      "new_paragraph": false
+    },
+    {
+      "v": 17,
+      "ord_for_ord": "For amen siger jeg til jer, at mange profeter og retfærdige længtes efter at se, hvad I ser, og så [det] ikke, og at høre, hvad I hører, og hørte [det] ikke.",
+      "hverdagsdansk": "Det siger jeg jer rent ud: Mange profeter og retskafne mennesker længtes efter at se det, I ser, men fik det aldrig at se, og efter at høre det, I hører, men fik det aldrig at høre.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 18,
+      "ord_for_ord": "Hør I da lignelsen om sædemanden.",
+      "hverdagsdansk": "\"Hør nu forklaringen på lignelsen om landmanden, der såede:",
+      "new_paragraph": true
+    },
+    {
+      "v": 19,
+      "ord_for_ord": "Når nogen hører ordet om kongemagten og ikke forstår [det], kommer den onde og river det, [der er] sået i hans hjerte, bort; denne er den, [der blev] sået langs vejen.",
+      "hverdagsdansk": "Når nogen hører budskabet om riget uden at forstå det, kommer den onde og river det bort, som blev sået i hjertet. Det er det korn, der faldt på stien.",
+      "new_paragraph": false
+    },
+    {
+      "v": 20,
+      "ord_for_ord": "Men den, [der blev] sået på klippegrunden, det er den, som hører ordet og straks tager imod det med glæde,",
+      "hverdagsdansk": "Det, der faldt på klippegrund, svarer til den, der hører budskabet og straks tager imod det med glæde.",
+      "new_paragraph": false
+    },
+    {
+      "v": 21,
+      "ord_for_ord": "men ikke har rod i sig selv, men er flygtig; når der opstår trængsel eller forfølgelse på grund af ordet, tager [han] straks anstød.",
+      "hverdagsdansk": "Men han har ingen rod i sig og holder kun ud et stykke tid; så snart der kommer modgang eller forfølgelse på grund af budskabet, falder han fra.",
+      "new_paragraph": false
+    },
+    {
+      "v": 22,
+      "ord_for_ord": "Men den, [der blev] sået i tidslerne, det er den, som hører ordet, og denne tidsalders bekymring og rigdommens bedrag kvæler ordet, og det bliver uden frugt.",
+      "hverdagsdansk": "Det, der faldt mellem tidsler, svarer til den, der hører budskabet, men hverdagens bekymringer og rigdommens blændværk kvæler budskabet, så det ikke giver nogen frugt.",
+      "new_paragraph": false
+    },
+    {
+      "v": 23,
+      "ord_for_ord": "Men den, [der blev] sået i den gode jord, det er den, som hører ordet og forstår [det], som virkelig bærer frugt og frembringer noget hundrede, noget tres, noget tredive.",
+      "hverdagsdansk": "Men det, der faldt i den gode jord, svarer til den, der hører budskabet og forstår det; han bærer frugt og giver hundrede, tres eller tredive gange igen.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 24,
+      "ord_for_ord": "En anden lignelse fremsatte han for dem [og] sagde: Himlenes kongemagt ligner [et] menneske, [der] såede godt korn på sin mark.",
+      "hverdagsdansk": "Jesus fortalte dem endnu en lignelse: \"Himlenes rige ligner en mand, der såede godt korn på sin mark.",
+      "new_paragraph": true
+    },
+    {
+      "v": 25,
+      "ord_for_ord": "Men mens menneskene sov, kom hans fjende og såede ukrudt ind imellem hveden og gik bort.",
+      "hverdagsdansk": "Men mens folk sov, kom hans fjende, såede giftigt ukrudt ind imellem hveden og forsvandt igen.",
+      "new_paragraph": false
+    },
+    {
+      "v": 26,
+      "ord_for_ord": "Men da strået voksede frem og satte frugt, da viste også ukrudtet sig.",
+      "hverdagsdansk": "Da kornet spirede op og satte aks, kom ukrudtet også til syne.",
+      "new_paragraph": false
+    },
+    {
+      "v": 27,
+      "ord_for_ord": "Da kom husherrens slaver hen [og] sagde til ham: Herre, såede du ikke godt korn på din mark? Hvorfra har den da ukrudt?",
+      "hverdagsdansk": "Gårdens slaver kom hen til ejeren og spurgte: 'Herre, såede du ikke godt korn på din mark? Hvor kommer alt det ukrudt så fra?'",
+      "new_paragraph": false
+    },
+    {
+      "v": 28,
+      "ord_for_ord": "Men han sagde til dem: En fjendsk mand har gjort dette. Men slaverne siger til ham: Vil du da, [at] vi går hen [og] samler det sammen?",
+      "hverdagsdansk": "Han svarede dem: 'Det er en fjende, der har gjort det.' Slaverne spurgte: 'Skal vi gå ud og luge det væk?'",
+      "new_paragraph": false
+    },
+    {
+      "v": 29,
+      "ord_for_ord": "Men han siger: Nej, for at I ikke, mens I samler ukrudtet sammen, skal rykke hveden op med rode sammen med det;",
+      "hverdagsdansk": "'Nej,' svarede han, 'for når I rykker ukrudtet op, kunne I let komme til at rykke hveden op med.",
+      "new_paragraph": false
+    },
+    {
+      "v": 30,
+      "ord_for_ord": "lad begge vokse sammen indtil høsten; og på høstens tid vil jeg sige til høstfolkene: Saml først ukrudtet sammen og bind det i knipper til at brænde det op, men saml hveden ind i min lade.",
+      "hverdagsdansk": "Lad begge dele vokse side om side indtil høst. Når høsten kommer, vil jeg sige til høstfolkene: Saml først ukrudtet sammen og bind det i bundter, så det kan blive brændt, og bring så hveden ind i min lade.'\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 31,
+      "ord_for_ord": "En anden lignelse fremsatte han for dem [og] sagde: Himlenes kongemagt ligner [et] sennepsfrø, som [et] menneske tog [og] såede på sin mark;",
+      "hverdagsdansk": "Han fortalte dem en ny lignelse: \"Himlenes rige ligner et lille sennepsfrø, som en mand tog og såede på sin mark.",
+      "new_paragraph": true
+    },
+    {
+      "v": 32,
+      "ord_for_ord": "som ganske vist er mindre end alle frøene, men når det er vokset op, er [det] større end haveurterne og bliver [et] træ, så himlens fugle kommer og bygger rede i dets grene.",
+      "hverdagsdansk": "Det er mindre end alle andre frø, men når det vokser op, bliver det større end alle andre haveplanter og bliver til et helt træ, så himlens fugle kommer og bygger rede i dets grene.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 33,
+      "ord_for_ord": "Endnu en lignelse talte han til dem: Himlenes kongemagt ligner surdej, som [en] kvinde tog [og] skjulte i tre mål mel, indtil det hele var gennemsyret.",
+      "hverdagsdansk": "Endnu en lignelse fortalte han dem: \"Himlenes rige ligner en surdej, som en kvinde tog og rørte ind i en stor portion mel, indtil hele dejen var hævet.\"",
+      "new_paragraph": true
+    },
+    {
+      "v": 34,
+      "ord_for_ord": "Alt dette talte Jesus i lignelser til folkemængderne, og uden lignelse talte han intet til dem;",
+      "hverdagsdansk": "Alt dette talte Jesus i lignelser til folkeskarerne, og han talte slet ikke til dem uden i lignelser,",
+      "new_paragraph": false
+    },
+    {
+      "v": 35,
+      "ord_for_ord": "for at det skulle opfyldes, som var talt gennem profeten, der siger: Jeg vil åbne min mund i lignelser, jeg vil udtale, hvad der har været skjult fra verdens grundlæggelse.",
+      "hverdagsdansk": "for at profetens ord skulle gå i opfyldelse: 'Jeg vil åbne min mund med lignelser og fortælle om det, der har været skjult fra tidernes morgen.'",
+      "new_paragraph": false
+    },
+    {
+      "v": 36,
+      "ord_for_ord": "Da forlod han folkemængderne [og] gik ind i huset. Og hans lærlinge kom hen til ham [og] sagde: Forklar os tydeligt lignelsen om ukrudtet på marken.",
+      "hverdagsdansk": "Så forlod Jesus folkeskarerne og gik ind i huset. Hans lærlinge kom hen til ham og sagde: \"Forklar os lignelsen om ukrudtet på marken!\"",
+      "new_paragraph": true
+    },
+    {
+      "v": 37,
+      "ord_for_ord": "Men han svarede [og] sagde: Den, [der] sår det gode korn, er menneskesønnen;",
+      "hverdagsdansk": "Han svarede: \"Den, der sår det gode korn, er menneskesønnen.",
+      "new_paragraph": false
+    },
+    {
+      "v": 38,
+      "ord_for_ord": "men marken er verden; og det gode korn, det er kongemagtens sønner; men ukrudtet er den ondes sønner,",
+      "hverdagsdansk": "Marken er verden, det gode korn er dem, der hører riget til, og ukrudtet er dem, der hører den onde til.",
+      "new_paragraph": false
+    },
+    {
+      "v": 39,
+      "ord_for_ord": "og fjenden, som såede det, er djævelen; men høsten er tidsalderens afslutning, og høstfolkene er engle.",
+      "hverdagsdansk": "Fjenden, der såede ukrudtet, er djævelen; høsten er verdens ende, og høstfolkene er englene.",
+      "new_paragraph": false
+    },
+    {
+      "v": 40,
+      "ord_for_ord": "Ligesom nu ukrudtet samles sammen og brændes i ild, således skal det ske ved tidsalderens afslutning;",
+      "hverdagsdansk": "Ligesom ukrudtet bliver samlet sammen og brændt på bålet, sådan skal det også gå ved verdens ende:",
+      "new_paragraph": false
+    },
+    {
+      "v": 41,
+      "ord_for_ord": "menneskesønnen skal sende sine engle ud, og de skal samle ud af hans kongemagt alle forargelser og dem, som øver lovløsheden,",
+      "hverdagsdansk": "Menneskesønnen vil sende sine engle ud, og de skal fjerne alt det fra hans rige, som fører andre til fald, og alle, der øver uret,",
+      "new_paragraph": false
+    },
+    {
+      "v": 42,
+      "ord_for_ord": "og de skal kaste dem i ildovnen; dér skal være gråden og tænderskæren.",
+      "hverdagsdansk": "og kaste dem i ildovnen. Dér vil man græde og skære tænder.",
+      "new_paragraph": false
+    },
+    {
+      "v": 43,
+      "ord_for_ord": "Da skal de retfærdige stråle som solen i deres faders kongemagt. Den, [der] har ører, lad ham høre.",
+      "hverdagsdansk": "Så skal de retskafne stråle som solen i deres fars rige. Den, der har ører at høre med, bør lytte!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 44,
+      "ord_for_ord": "Himlenes kongemagt ligner [en] skat skjult i marken, som [et] menneske fandt [og] skjulte, og i sin glæde går [han] bort og sælger alt, hvad han ejer, og køber den mark.",
+      "hverdagsdansk": "\"Himlenes rige ligner en skat, der er gravet ned i en mark. En mand finder den, graver den ned igen, og i sin glæde går han hen, sælger alt, hvad han ejer, og køber den mark.\"",
+      "new_paragraph": true
+    },
+    {
+      "v": 45,
+      "ord_for_ord": "Igen ligner himlenes kongemagt [et] handlende menneske, [som] søger efter smukke perler;",
+      "hverdagsdansk": "\"Himlenes rige ligner også en købmand, der leder efter fine perler.",
+      "new_paragraph": true
+    },
+    {
+      "v": 46,
+      "ord_for_ord": "men da [han] fandt én meget kostbar perle, gik [han] bort, solgte alt, hvad han ejede, og købte den.",
+      "hverdagsdansk": "Da han finder én helt enestående og kostbar perle, går han hen, sælger alt, hvad han ejer, og køber den.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 47,
+      "ord_for_ord": "Igen ligner himlenes kongemagt [et] vod, [der er] kastet i søen og har samlet [fisk] af enhver slags;",
+      "hverdagsdansk": "\"Himlenes rige ligner også et stort fiskenet, der bliver kastet i søen og fanger fisk af alle slags.",
+      "new_paragraph": true
+    },
+    {
+      "v": 48,
+      "ord_for_ord": "da det var blevet fuldt, trak [de det] op på strandbredden og satte sig [og] samlede de gode i kar, men de dårlige kastede [de] ud.",
+      "hverdagsdansk": "Når det er fuldt, trækker fiskerne det op på stranden, sætter sig ned og sorterer fangsten: De gode fisk lægger de i kurve, mens de dårlige bliver smidt væk.",
+      "new_paragraph": false
+    },
+    {
+      "v": 49,
+      "ord_for_ord": "Således skal det ske ved tidsalderens afslutning; englene skal gå ud og udskille de onde fra midten af de retfærdige",
+      "hverdagsdansk": "Sådan skal det også gå ved verdens ende: Englene skal drage ud og skille de onde fra de retskafne",
+      "new_paragraph": false
+    },
+    {
+      "v": 50,
+      "ord_for_ord": "og kaste dem i ildovnen; dér skal være gråden og tænderskæren.",
+      "hverdagsdansk": "og kaste dem i ildovnen. Dér vil man græde og skære tænder.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 51,
+      "ord_for_ord": "Har I forstået alt dette? De siger til ham: Ja.",
+      "hverdagsdansk": "\"Har I forstået alt dette?\" spurgte Jesus. \"Ja,\" svarede de.",
+      "new_paragraph": true
+    },
+    {
+      "v": 52,
+      "ord_for_ord": "Men han sagde til dem: Derfor ligner enhver skriftlærd, [der er] gjort til lærling for himlenes kongemagt, [en] husherre, som bringer nyt og gammelt frem af sit forråd.",
+      "hverdagsdansk": "Så sagde han til dem: \"Derfor er enhver skriftlærd, der er blevet lærling i himlenes rige, som en husherre, der kan hente både nyt og gammelt frem fra sit forråd.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 53,
+      "ord_for_ord": "Og det skete, da Jesus havde afsluttet disse lignelser, drog [han] bort derfra.",
+      "hverdagsdansk": "Da Jesus var færdig med disse lignelser, tog han væk derfra",
+      "new_paragraph": true
+    },
+    {
+      "v": 54,
+      "ord_for_ord": "Og da han var kommet til sin hjemby, underviste [han] dem i deres synagoge, så de blev slået af forundring og sagde: Hvorfra [har] denne denne visdom og kraftgerningerne?",
+      "hverdagsdansk": "og kom tilbage til sin hjemby. Dér underviste han i deres synagoge, og folk blev helt paffe og sagde: \"Hvor har han dog den visdom og de magtfulde gerninger fra?",
+      "new_paragraph": false
+    },
+    {
+      "v": 55,
+      "ord_for_ord": "Er denne ikke tømrerens søn? Kaldes hans mor ikke Mariam, og hans brødre Jakob og Josef og Simon og Judas?",
+      "hverdagsdansk": "Er han ikke bare tømrerens søn? Hedder hans mor ikke Maria, og hans brødre Jakob, Josef, Simon og Judas?",
+      "new_paragraph": false
+    },
+    {
+      "v": 56,
+      "ord_for_ord": "Og hans søstre, er de ikke alle hos os? Hvorfra [har] denne da alt dette?",
+      "hverdagsdansk": "Og bor alle hans søstre ikke her iblandt os? Hvor har han så alt det fra?\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 57,
+      "ord_for_ord": "Og de tog anstød af ham. Men Jesus sagde til dem: En profet er ikke uden ære undtagen i sin hjemby og i sit eget hus.",
+      "hverdagsdansk": "Og de ville ikke vide af ham. Men Jesus sagde til dem: \"En profet bliver altid respekteret — undtagen i sin egen hjemby og i sin egen familie.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 58,
+      "ord_for_ord": "Og han gjorde ikke mange kraftgerninger dér på grund af deres mangel på tillid.",
+      "hverdagsdansk": "Og han gjorde ikke mange undere dér, fordi de ikke havde tillid til ham.",
+      "new_paragraph": false
+    }
+  ],
+  "notes": [
+    {
+      "note": "»Ukrudtet« (ζιζάνια) i 13:25ff. betegner specifikt giftig rajgræs (svimling, Lolium temulentum), som i sine tidlige vækststadier ligner hvede til forveksling.",
+      "ref": "13:25"
+    },
+    {
+      "note": "I 13:33 er »tre mål« græsk σάτα τρία (tre sea), svarende til ca. 36–40 liter mel — en meget stor portion til et helt gilde.",
+      "ref": "13:33"
+    },
+    {
+      "note": "Ordet τέκτων i 13:55 betyder bredt »håndværker« (i træ eller sten), traditionelt gengivet »tømrer«.",
+      "ref": "13:55"
+    }
+  ]
+}

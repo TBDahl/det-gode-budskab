@@ -1,0 +1,164 @@
+{
+  "verses": [
+    {
+      "v": 1,
+      "ord_for_ord": "Bog om oprindelsen af Jesus Kristus, Davids søn, Abrahams søn.",
+      "hverdagsdansk": "Stamtavle for Jesus Kristus, Davids søn og Abrahams søn.",
+      "new_paragraph": true
+    },
+    {
+      "v": 2,
+      "ord_for_ord": "Abraham avlede Isak, men Isak avlede Jakob, men Jakob avlede Juda og hans brødre,",
+      "hverdagsdansk": "Abraham var far til Isak, Isak var far til Jakob, Jakob var far til Juda og hans brødre.",
+      "new_paragraph": false
+    },
+    {
+      "v": 3,
+      "ord_for_ord": "men Juda avlede Peres og Zera ved Tamar, men Peres avlede Hesron, men Hesron avlede Aram,",
+      "hverdagsdansk": "Juda var far til Peres og Zera med Tamar; Peres var far til Hesron, Hesron til Aram,",
+      "new_paragraph": false
+    },
+    {
+      "v": 4,
+      "ord_for_ord": "men Aram avlede Amminadab, men Amminadab avlede Nahshon, men Nahshon avlede Salmon,",
+      "hverdagsdansk": "Aram til Amminadab, Amminadab til Nahshon, Nahshon til Salmon,",
+      "new_paragraph": false
+    },
+    {
+      "v": 5,
+      "ord_for_ord": "men Salmon avlede Boaz ved Rahab, men Boaz avlede Obed ved Rut, men Obed avlede Isaj,",
+      "hverdagsdansk": "Salmon var far til Boaz med Rahab, Boaz var far til Obed med Rut, og Obed var far til Isaj,",
+      "new_paragraph": false
+    },
+    {
+      "v": 6,
+      "ord_for_ord": "men Isaj avlede kong David. Men David avlede Salomo ved hende af Urias,",
+      "hverdagsdansk": "og Isaj var far til kong David. David var far til Salomo med Urias' enke,",
+      "new_paragraph": false
+    },
+    {
+      "v": 7,
+      "ord_for_ord": "men Salomo avlede Rehabeam, men Rehabeam avlede Abija, men Abija avlede Asaf,",
+      "hverdagsdansk": "Salomo var far til Rehabeam, Rehabeam til Abija, Abija til Asaf,",
+      "new_paragraph": false
+    },
+    {
+      "v": 8,
+      "ord_for_ord": "men Asaf avlede Joshafat, men Joshafat avlede Joram, men Joram avlede Uzzija,",
+      "hverdagsdansk": "Asaf til Joshafat, Joshafat til Joram, Joram til Uzzija,",
+      "new_paragraph": false
+    },
+    {
+      "v": 9,
+      "ord_for_ord": "men Uzzija avlede Jotam, men Jotam avlede Akaz, men Akaz avlede Hizkija,",
+      "hverdagsdansk": "Uzzija til Jotam, Jotam til Akaz, Akaz til Hizkija,",
+      "new_paragraph": false
+    },
+    {
+      "v": 10,
+      "ord_for_ord": "men Hizkija avlede Manasse, men Manasse avlede Amos, men Amos avlede Josija,",
+      "hverdagsdansk": "Hizkija til Manasse, Manasse til Amos, Amos til Josija,",
+      "new_paragraph": false
+    },
+    {
+      "v": 11,
+      "ord_for_ord": "men Josija avlede Jekonja og hans brødre ved bortførelsen til Babylon.",
+      "hverdagsdansk": "og Josija var far til Jekonja og hans brødre på den tid, da folket blev ført i eksil til Babylon.",
+      "new_paragraph": false
+    },
+    {
+      "v": 12,
+      "ord_for_ord": "Men efter bortførelsen til Babylon avlede Jekonja Shealtiel, men Shealtiel avlede Zerubbabel,",
+      "hverdagsdansk": "Efter eksilet i Babylon blev Jekonja far til Shealtiel, Shealtiel blev far til Zerubbabel,",
+      "new_paragraph": false
+    },
+    {
+      "v": 13,
+      "ord_for_ord": "men Zerubbabel avlede Abihud, men Abihud avlede Eljakim, men Eljakim avlede Azor,",
+      "hverdagsdansk": "Zerubbabel til Abihud, Abihud til Eljakim, Eljakim til Azor,",
+      "new_paragraph": false
+    },
+    {
+      "v": 14,
+      "ord_for_ord": "men Azor avlede Sadok, men Sadok avlede Akim, men Akim avlede Eliud,",
+      "hverdagsdansk": "Azor til Sadok, Sadok til Akim, Akim til Eliud,",
+      "new_paragraph": false
+    },
+    {
+      "v": 15,
+      "ord_for_ord": "men Eliud avlede Eleazar, men Eleazar avlede Mattan, men Mattan avlede Jakob,",
+      "hverdagsdansk": "Eliud til Eleazar, Eleazar til Mattan, Mattan til Jakob,",
+      "new_paragraph": false
+    },
+    {
+      "v": 16,
+      "ord_for_ord": "men Jakob avlede Josef, Marias mand, af hvem Jesus, den kaldte salvede, blev født.",
+      "hverdagsdansk": "og Jakob var far til Josef, som var gift med Maria, der fødte Jesus, som kaldes Messias.",
+      "new_paragraph": false
+    },
+    {
+      "v": 17,
+      "ord_for_ord": "Alle slægtleddene fra Abraham til David [er] altså fjorten slægtled, og fra David til bortførelsen til Babylon fjorten slægtled, og fra bortførelsen til Babylon til den salvede fjorten slægtled.",
+      "hverdagsdansk": "Alt i alt er der altså fjorten slægtled fra Abraham til David, fjorten slægtled fra David til eksilet i Babylon og fjorten slægtled fra eksilet i Babylon til Messias.",
+      "new_paragraph": false
+    },
+    {
+      "v": 18,
+      "ord_for_ord": "Men Jesus Kristus' tilblivelse var således: Da hans mor Maria var forlovet med Josef, før de kom sammen, blev hun fundet havende i maven af hellig ånd.",
+      "hverdagsdansk": "Med Jesu Kristi fødsel gik det sådan til: Hans mor Maria var forlovet med Josef; men før de var flyttet sammen, viste det sig, at hun var gravid ved hellig ånd.",
+      "new_paragraph": true
+    },
+    {
+      "v": 19,
+      "ord_for_ord": "Men Josef, hendes mand, værende retfærdig og ikke villende stille hende til skue, ville hemmeligt skille sig fra henne.",
+      "hverdagsdansk": "Hendes forlovede Josef var en retskaffen mand og ville ikke udsætte hende for offentlig vanære, så han besluttede at hæve forlovelsen i stilhed.",
+      "new_paragraph": false
+    },
+    {
+      "v": 20,
+      "ord_for_ord": "Men da han overvejede dette, se, en herrens budbringer viste sig for ham i en drøm sigende: Josef, Davids søn, frygt ikke [for] at tage Maria, din hustru, til dig, for det i hende avlede er af hellig ånd;",
+      "hverdagsdansk": "Men mens han gik og tænkte over det, viste en herrens engel sig for ham i en drøm og sagde: \"Josef, Davids søn! Vær ikke bange for at tage Maria til dig som din kone, for det barn, hun venter, er undfanget ved hellig ånd.",
+      "new_paragraph": false
+    },
+    {
+      "v": 21,
+      "ord_for_ord": "men hun skal føde en søn, og du skal kalde hans navn Jesus, for han skal redde sit folk fra deres synder.",
+      "hverdagsdansk": "Hun skal føde en søn, og du skal give ham navnet Jesus, for han skal frelse sit folk fra deres synder.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 22,
+      "ord_for_ord": "Men alt dette skete, for at det af herren gennem profeten talte skulle opfyldes, sigende:",
+      "hverdagsdansk": "Alt dette skete, for at det ord, som herren havde talt gennem profeten, skulle gå i opfyldelse:",
+      "new_paragraph": false
+    },
+    {
+      "v": 23,
+      "ord_for_ord": "Se, jomfruen skal have i maven og føde en søn, og de skal kalde hans navn Immanuel, hvilket oversat er: Med os [er] Gud.",
+      "hverdagsdansk": "\"Se, jomfruen skal blive gravid og føde en søn, og man skal give ham navnet Immanuel\" — det betyder: \"Gud er med os.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 24,
+      "ord_for_ord": "Men vågnet op af søvnen gjorde Josef, som herrens budbringer havde befalet ham, og han tog sin hustru til sig;",
+      "hverdagsdansk": "Da Josef vågnede af søvnen, gjorde han, som herrens engel havde pålagt ham, og tog sin kone til sig.",
+      "new_paragraph": false
+    },
+    {
+      "v": 25,
+      "ord_for_ord": "og han kendte hende ikke, indtil hun fødte en søn; og han kaldte hans navn Jesus.",
+      "hverdagsdansk": "Men han havde ikke samleje med hende, før hun havde født en søn; og han gav ham navnet Jesus.",
+      "new_paragraph": false
+    }
+  ],
+  "notes": [
+    {
+      "note": "Stamtavlen i v. 1–17 er opbygget skematisk i tre gange fjorten led (14 = den hebraiske talværdi af navnet David, דוד: 4+6+4) og udelader enkelte konger fra 1 Krøn 3 for at få regnestykket til at passe. Bemærk de fire kvinder fra den hebraiske bibel (Tamar, Rahab, Rut, \"Urias' hustru\" Batseba), som alle har usædvanlige eller ikke-israelitiske ægteskabshistorier. SBLGNT har kongenavnene Asaf (v. 7–8) og Amos (v. 10) i stedet for Asa og Amon.",
+      "ref": "1:1–17"
+    },
+    {
+      "note": "I v. 23 citeres Esajas 7:14 efter den græske Septuaginta (παρθένος, \"jomfru\", hvor den hebraiske grundtekst har 'almah, \"ung kvinde\"). I v. 25 udelader SBLGNT (støttet af Sinaiticus og Vaticanus) den senere tilføjelse \"sin førstefødte\" foran \"søn\". Κύριος skrives med lille (\"herrens\").",
+      "ref": "1:18–25"
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "verses": [
+    {
+      "v": 1,
+      "ord_for_ord": "Og han gik ind og drog igennem Jeriko.",
+      "hverdagsdansk": "Jesus kom ind i Jeriko og var på vej igennem byen.",
+      "new_paragraph": true
+    },
+    {
+      "v": 2,
+      "ord_for_ord": "Og se, en mand kaldet ved navn Zakæus, og han var overtolder, og han var rig;",
+      "hverdagsdansk": "Dér var der en mand, der hed Zakæus; han var chef for tolderne og meget rig.",
+      "new_paragraph": false
+    },
+    {
+      "v": 3,
+      "ord_for_ord": "og han søgte at se Jesus, hvem han var, og han var ikke i stand til det på grund af folkeskaren, fordi han var lille af vækst.",
+      "hverdagsdansk": "Han ville gerne se, hvem Jesus var, men kunne ikke komme til for folkemængden, fordi han var lille af vækst.",
+      "new_paragraph": false
+    },
+    {
+      "v": 4,
+      "ord_for_ord": "Og han løb forud og klatrede op i et morbærfigentræ for at se ham, for han skulle komme forbi den vej.",
+      "hverdagsdansk": "Så løb han i forvejen og klatrede op i et morbærfigentræ for at få ham at se, for Jesus skulle lige den vej forbi.",
+      "new_paragraph": false
+    },
+    {
+      "v": 5,
+      "ord_for_ord": "Og da han kom til stedet, så Jesus op og sagde til ham: \"Zakæus, skynd dig ned, for i dag må jeg blive i dit hus.\"",
+      "hverdagsdansk": "Da Jesus nåede hen til stedet, kiggede han op og sagde til ham: \"Zakæus, skynd dig ned! I dag vil jeg bo i dit hus.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 6,
+      "ord_for_ord": "Og han skyndte sig ned og tog imod ham med glæde.",
+      "hverdagsdansk": "Zakæus skyndte sig ned og tog imod ham med stor glæde.",
+      "new_paragraph": false
+    },
+    {
+      "v": 7,
+      "ord_for_ord": "Og da alle så det, knurrede de højt og sagde: \"Han er gået ind for at tage ophold hos en syndig mand!\"",
+      "hverdagsdansk": "Alle, der så det, begyndte at brokke sig: \"Han er taget ind for at bo hos en synder!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 8,
+      "ord_for_ord": "Men Zakæus trådte frem og sagde til herren: \"Se, halvdelen af mine ejendele, herre, giver jeg til de fattige, og hvis jeg har afpresset nogen noget, giver jeg firedobbelt tilbage.\"",
+      "hverdagsdansk": "Men Zakæus stillede sig op og sagde til herren: \"Hør her, herre: Halvdelen af alt, hvad jeg ejer, giver jeg nu til de fattige, og hvis jeg har snydt nogen, betaler jeg dem det firedobbelt tilbage!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 9,
+      "ord_for_ord": "Men Jesus sagde til ham: \"I dag er der sket frelse for dette hus, eftersom også han er en Abrahams søn;",
+      "hverdagsdansk": "Da sagde Jesus om ham: \"I dag er frelsen kommet til dette hus, for han er også en søn af Abraham!",
+      "new_paragraph": false
+    },
+    {
+      "v": 10,
+      "ord_for_ord": "for Menneskesønnen er kommet for at søge og frelse det fortabte.\"",
+      "hverdagsdansk": "For Menneskesønnen er kommet for at lede efter det, der er gået tabt, og redde det.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 11,
+      "ord_for_ord": "Men mens de hørte dette, føjede han en lignelse til og sagde [den], fordi han var nær ved Jerusalem, og de mente, at Guds kongemagt straks skulle komme til syne;",
+      "hverdagsdansk": "Mens folk stod og lyttede til det, fortalte han endnu en lignelse, fordi han nu var tæt på Jerusalem, og de troede, at Guds rige ville bryde frem lige med det samme.",
+      "new_paragraph": true
+    },
+    {
+      "v": 12,
+      "ord_for_ord": "derfor sagde han: \"En fornem mand drog til et land langt borte for at modtage kongemagt for sig selv og vende tilbage.",
+      "hverdagsdansk": "Han sagde: \"En mand af høj byrd rejste til et land langt borte for at blive udnævnt til konge og derefter vende tilbage.",
+      "new_paragraph": false
+    },
+    {
+      "v": 13,
+      "ord_for_ord": "Og han kaldte ti af sine slaver til sig og gav dem ti miner og sagde til dem: 'Driv handel, indtil jeg kommer.'",
+      "hverdagsdansk": "Inden han tog af sted, kaldte han ti af sine slaver til sig, gav dem hver en stor sum penge og sagde: 'Driv handel med dem, mens jeg er væk.'",
+      "new_paragraph": false
+    },
+    {
+      "v": 14,
+      "ord_for_ord": "Men hans borgere hadede ham og sendte et gesandtskab efter ham og sagde: 'Vi vil ikke have denne til at være konge over os.'",
+      "hverdagsdansk": "Men hans landsmænd hadede ham og sendte en delegation efter ham med beskeden: 'Vi vil ikke have ham som konge over os!'",
+      "new_paragraph": false
+    },
+    {
+      "v": 15,
+      "ord_for_ord": "Og det skete, da han vendte tilbage efter at have modtaget kongemagten, da sagde han, at disse slaver, som han havde givet sølvet, skulle kaldes til ham, for at han kunne få at vide, hvad de havde tjent ved handel.",
+      "hverdagsdansk": "Da han kom tilbage som konge, kaldte han de slaver ind, som han havde givet pengene, for at få at vide, hvor meget de hver især havde tjent.",
+      "new_paragraph": false
+    },
+    {
+      "v": 16,
+      "ord_for_ord": "Men den første trådte frem og sagde: 'Herre, din mine har indtjent ti miner mere.'",
+      "hverdagsdansk": "Den første kom ind og sagde: 'Herre, dine penge har givet ti gange så meget igen.'",
+      "new_paragraph": false
+    },
+    {
+      "v": 17,
+      "ord_for_ord": "Og han sagde til ham: 'Godt klaret, gode slave! Fordi du blev trofast i det mindste, skal du have myndighed over ti byer.'",
+      "hverdagsdansk": "Kongen sagde til ham: 'Flot klaret, min gode slave! Fordi du var til at stole på i det små, skal du nu have magten over ti byer.'",
+      "new_paragraph": false
+    },
+    {
+      "v": 18,
+      "ord_for_ord": "Og den anden kom og sagde: 'Din mine, herre, har givet fem miner.'",
+      "hverdagsdansk": "Den næste kom ind og sagde: 'Dine penge, herre, har givet fem gange igen.'",
+      "new_paragraph": false
+    },
+    {
+      "v": 19,
+      "ord_for_ord": "Men han sagde også til denne: 'Og du skal være over fem byer.'",
+      "hverdagsdansk": "Kongen sagde også til ham: 'Du skal sættes over fem byer.'",
+      "new_paragraph": false
+    },
+    {
+      "v": 20,
+      "ord_for_ord": "Og den anden kom og sagde: 'Herre, se, her er din mine, som jeg havde liggende gemt i et tørklæde;",
+      "hverdagsdansk": "Så kom en anden og sagde: 'Herre, her har du dine penge tilbage. Jeg gemte dem godt pakket ind i et tørklæde.",
+      "new_paragraph": false
+    },
+    {
+      "v": 21,
+      "ord_for_ord": "for jeg frygtede dig, fordi du er et strengt menneske: Du tager, hvad du ikke har lagt ned, og høster, hvad du ikke har sået.'",
+      "hverdagsdansk": "For jeg var bange for dig, fordi du er en hård mand – du tager det, du ikke selv har lagt, og høster det, du ikke selv har sået.'",
+      "new_paragraph": false
+    },
+    {
+      "v": 22,
+      "ord_for_ord": "Han siger til ham: 'Ud af din egen mund dømmer jeg dig, onde slave! Vidste du, at jeg er et strengt menneske, der tager, hvad jeg ikke har lagt ned, og høster, hvad jeg ikke har sået?",
+      "hverdagsdansk": "Kongen svarede ham: 'Jeg dømmer dig på dine egne ord, din dårlige slave! Hvis du vidste, at jeg er en hård mand, der tager, hvad jeg ikke har lagt, og høster, hvad jeg ikke har sået,",
+      "new_paragraph": false
+    },
+    {
+      "v": 23,
+      "ord_for_ord": "Hvorfor satte du så ikke mit sølv på en vekselererbank? Så ville jeg, når jeg kom, have krævet det ind med renter.'",
+      "hverdagsdansk": "hvorfor satte du så ikke mine penge i banken? Så kunne jeg i det mindste have fået dem tilbage med renter, da jeg kom hjem.'",
+      "new_paragraph": false
+    },
+    {
+      "v": 24,
+      "ord_for_ord": "Og til dem, der stod hos, sagde han: 'Tag minen fra ham og giv den til ham, som har de ti miner!'",
+      "hverdagsdansk": "Så sagde han til dem, der stod ved siden af: 'Tag pengene fra ham og giv dem til ham, der har ti gange så meget!'",
+      "new_paragraph": false
+    },
+    {
+      "v": 25,
+      "ord_for_ord": "– og de sagde til ham: 'Herre, han har ti miner!' –",
+      "hverdagsdansk": "De indvendte: 'Jamen herre, han har jo allerede ti gange så meget!'",
+      "new_paragraph": false
+    },
+    {
+      "v": 26,
+      "ord_for_ord": "'Jeg siger jer, at enhver, som har, skal der gives til, men fra den, der ikke har, skal selv det, han har, tages.'",
+      "hverdagsdansk": "'Jeg siger jer: Enhver, der har, skal få mere; men den, der ikke har, skal endda miste det lille, han har.",
+      "new_paragraph": false
+    },
+    {
+      "v": 27,
+      "ord_for_ord": "Dog, disse mine fjender, som ikke ville have mig til at være konge over dem – før dem herhen og slagt dem ned foran mig!'\"",
+      "hverdagsdansk": "Og hvad angår mine fjender dér, som ikke ville have mig til konge – slæb dem herhen og hug dem ned lige for øjnene af mig!'\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 28,
+      "ord_for_ord": "Og da han havde sagt dette, drog han videre foran og gik op til Jerusalem.",
+      "hverdagsdansk": "Efter at have fortalt det gik Jesus forrest videre op mod Jerusalem.",
+      "new_paragraph": true
+    },
+    {
+      "v": 29,
+      "ord_for_ord": "Og det skete, da han nærmede sig Betfage og Betania ved det bjerg, der kaldes Oliebjerget, sendte han to af disciplene ud",
+      "hverdagsdansk": "Da han nærmede sig Betfage og Betania ved det bjerg, der kaldes Oliebjerget, sendte han to af disciplene i forvejen",
+      "new_paragraph": false
+    },
+    {
+      "v": 30,
+      "ord_for_ord": "og sagde: \"Gå ind i landsbyen overfor; når I går ind i den, vil I finde et føl bundet, som intet menneske nogensinde har siddet på, og løs det og før [det] herhen.",
+      "hverdagsdansk": "og sagde: \"Gå ind i landsbyen lige overfor. Når I kommer derind, vil I finde et æselføl bundet, som ingen endnu har redet på. Bind det løs og tag det med herhen.",
+      "new_paragraph": false
+    },
+    {
+      "v": 31,
+      "ord_for_ord": "Og hvis nogen spørger jer: 'Hvorfor løser I [det]?', skal I sige således: 'Herren har brug for det.'\"",
+      "hverdagsdansk": "Hvis nogen spørger jer, hvorfor I løser det, så sig bare: 'Herren har brug for det.'\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 32,
+      "ord_for_ord": "Og de udsendte gik af sted og fandt [det] ligesom han havde sagt til dem.",
+      "hverdagsdansk": "De to gik af sted og fandt det hele præcis, som han havde sagt.",
+      "new_paragraph": false
+    },
+    {
+      "v": 33,
+      "ord_for_ord": "Men da de løste føllet, sagde dets herrer til dem: \"Hvorfor løser I føllet?\"",
+      "hverdagsdansk": "Mens de var ved at binde føllet løs, spurgte ejerne dem: \"Hvorfor løser I det føl?\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 34,
+      "ord_for_ord": "Og de sagde: \"Herren har brug for det.\"",
+      "hverdagsdansk": "De svarede: \"Herren har brug for det.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 35,
+      "ord_for_ord": "Og de førte det til Jesus, og efter at have kastet deres egne kapper på føllet satte de Jesus op [på det];",
+      "hverdagsdansk": "Så førte de føllet hen til Jesus, lagde deres kapper over ryggen på det og hjalp Jesus op at sidde.",
+      "new_paragraph": false
+    },
+    {
+      "v": 36,
+      "ord_for_ord": "og mens han red frem, bredte de deres egne kapper ud på vejen.",
+      "hverdagsdansk": "Mens han red fremad, bredte folk deres kapper ud på vejen foran ham.",
+      "new_paragraph": false
+    },
+    {
+      "v": 37,
+      "ord_for_ord": "Men da han allerede nærmede sig nedstigningen fra Oliebjerget, begyndte hele den store skare af disciple med glæde at love Gud med høj røst over alle de mægtige gerninger, de havde set,",
+      "hverdagsdansk": "Da han nåede til stedet, hvor vejen går ned ad Oliebjerget, begyndte hele den store flok af disciple at juble og lovprise Gud højlydt for alle de mirakler, de havde set.",
+      "new_paragraph": false
+    },
+    {
+      "v": 38,
+      "ord_for_ord": "idet de sagde: \"Velsignet er den kommende konge i herrens navn! I himlen fred og herlighed i det højeste!\"",
+      "hverdagsdansk": "De råbte: \"Velsignet er kongen, der kommer i herrens navn! Fred i himlen og ære i det højeste!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 39,
+      "ord_for_ord": "Og nogle af farisæerne fra folkeskaren sagde til ham: \"Lærer, irettesæt dine disciple!\"",
+      "hverdagsdansk": "Nogle farisæere i mængden sagde til ham: \"Mester, få dog dine disciple til at tie stille!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 40,
+      "ord_for_ord": "Og han svarede og sagde: \"Jeg siger jer, at hvis disse tier stille, skal stenene råbe!\"",
+      "hverdagsdansk": "Men han svarede: \"Jeg siger jer: Hvis de tier stille, så vil stenene selv råbe!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 41,
+      "ord_for_ord": "Og da han kom nær og så byen, græd han over den",
+      "hverdagsdansk": "Da han kom tættere på og så byen ligge foran sig, brast han i gråd over den",
+      "new_paragraph": true
+    },
+    {
+      "v": 42,
+      "ord_for_ord": "og sagde: \"Hvis også du på denne dag havde kendt det, der tjener til fred – men nu er det skjult for dine øjne!",
+      "hverdagsdansk": "og sagde: \"Gid du dog på denne dag havde forstået, hvad der giver dig fred! Men nu er det skjult for dine øjne.",
+      "new_paragraph": false
+    },
+    {
+      "v": 43,
+      "ord_for_ord": "For der skal komme dage over dig, da dine fjender vil kaste en belejringsvold op imod dig og omringe dig og indeslutte dig fra alle sider,",
+      "hverdagsdansk": "Der vil komme en tid, hvor dine fjender bygger belejringsvolde omkring dig, omringer dig og lukker dig inde fra alle sider.",
+      "new_paragraph": false
+    },
+    {
+      "v": 44,
+      "ord_for_ord": "og de skal jævne dig og dine børn i dig med jorden, og de skal ikke lade sten på sten tilbage i dig, fordi du ikke kendte din besøgelses tid.\"",
+      "hverdagsdansk": "De vil knuse dig og dine indbyggere mod jorden og ikke lade én eneste sten blive tilbage oven på en anden – fordi du ikke forstod, at det var nu, Gud besøgte dig.\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 45,
+      "ord_for_ord": "Og han gik ind i templet og begyndte at drive dem ud, som solgte,",
+      "hverdagsdansk": "Så gik han ind på tempelpladsen og begyndte at jage de handlende ud,",
+      "new_paragraph": true
+    },
+    {
+      "v": 46,
+      "ord_for_ord": "idet han sagde til dem: \"Der står skrevet: 'Og mit hus skal være et bønnens hus', men I har gjort det til en røverhule.\"",
+      "hverdagsdansk": "og han sagde til dem: \"Der står skrevet: 'Mit hus skal være et bedehus' – men I har gjort det til en røverkule!\"",
+      "new_paragraph": false
+    },
+    {
+      "v": 47,
+      "ord_for_ord": "Og han underviste dagligt i templet; men ypperstepræsterne og de skriftlærde og de fornemste af folket søgte at slå ham ihjel,",
+      "hverdagsdansk": "Hver eneste dag stod han og underviste i templet. Ypperstepræsterne, de skriftkloge og folkets ledere ledte efter en måde at få ham ryddet af vejen på,",
+      "new_paragraph": true
+    },
+    {
+      "v": 48,
+      "ord_for_ord": "og de fandt ikke ud af, hvad de skulle gøre, for hele folket hang ved ham, når det hørte på ham.",
+      "hverdagsdansk": "men de kunne ikke finde ud af hvordan, for hele folket lyttede intenst til hvert eneste ord, han sagde.",
+      "new_paragraph": false
+    }
+  ],
+  "notes": [
+    {
+      "ref": "19:13",
+      "note": "`δέκα μνᾶς` (*deka mnas*, \"ti miner\"): En *mine* svarede til 100 drakmer eller denarer – omkring tre til fire måneders arbejdsløn for en daglejer."
+    },
+    {
+      "ref": "19:38",
+      "note": "Citat fra Sl 118:26 udvidet med titlen `βασιλεύς` (\"konge\"), svarende til Lukasevangeliets betoning af Jesu kongemagt."
+    },
+    {
+      "ref": "19:43–44",
+      "note": "Beskrivelsen af belejringsvolden og ødelæggelsen af Jerusalem afspejler den romerske belejring i år 70 e.Kr."
+    }
+  ]
+}

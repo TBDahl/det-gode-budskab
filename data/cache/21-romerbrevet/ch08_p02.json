@@ -1,0 +1,84 @@
+{
+  "verses": [
+    {
+      "v": 31,
+      "ord_for_ord": "Hvad skal vi altså sige til dette? Hvis Gud [er] for os, hvem [er] imod os?",
+      "hverdagsdansk": "Hvad skal vi så sige til alt dette? Når Gud er på vores side, hvem kan så være imod os?",
+      "new_paragraph": true
+    },
+    {
+      "v": 32,
+      "ord_for_ord": "Han som endda ikke skånede sin egen søn, men udleverede ham for os alle, hvordan vil han ikke også sammen med ham skænke os alt?",
+      "hverdagsdansk": "Han skånede jo ikke engang sin egen søn, men udleverede ham for os alle – hvordan skulle han så ikke også give os alt sammen med ham?",
+      "new_paragraph": false
+    },
+    {
+      "v": 33,
+      "ord_for_ord": "Hvem vil rejse anklage imod Guds udvalgte? Gud [er] den der erklærer retfærdig.",
+      "hverdagsdansk": "Hvem kan anklage Guds udvalgte? Det er jo Gud, der frikender.",
+      "new_paragraph": false
+    },
+    {
+      "v": 34,
+      "ord_for_ord": "Hvem [er] den der vil fordømme? Kristus [er] den der døde, snarere dog [den der] blev oprejst, som også er ved Guds højre [hånd], som også træder frem for os.",
+      "hverdagsdansk": "Hvem kan dømme nogen skyldig? Det er jo Kristus, der døde – eller rettere blev oprejst – som også har plads ved Guds højre hånd og taler vores sag.",
+      "new_paragraph": false
+    },
+    {
+      "v": 35,
+      "ord_for_ord": "Hvem vil skille os fra Kristi kærlighed? Trængsel eller snæverhed eller forfølgelse eller sult eller nøgenhed eller fare eller sværd?",
+      "hverdagsdansk": "Hvem kan skille os fra Kristi kærlighed? Modgang eller trange kår, forfølgelse, sult eller mangel på tøj, fare eller sværd?",
+      "new_paragraph": true
+    },
+    {
+      "v": 36,
+      "ord_for_ord": "Sådan som [det] er skrevet: »For din skyld bliver vi dræbt hele dagen, vi blev regnet som slagtningens får.«",
+      "hverdagsdansk": "Som der står skrevet: »For din skyld bliver vi slået ihjel dagen lang; vi bliver regnet for slagtefår.«",
+      "new_paragraph": false
+    },
+    {
+      "v": 37,
+      "ord_for_ord": "Men i alt dette sejrer vi overlegent gennem ham der elskede os.",
+      "hverdagsdansk": "Men midt i alt dette vinder vi en overlegen sejr gennem ham, der elskede os.",
+      "new_paragraph": false
+    },
+    {
+      "v": 38,
+      "ord_for_ord": "For jeg er overbevist [om], at hverken død eller liv eller engle eller magter eller nuværende [ting] eller kommende [ting] eller kræfter",
+      "hverdagsdansk": "For jeg er overbevist om, at hverken død eller liv, hverken engle eller herskermagter, hverken noget i nutiden eller i fremtiden eller nogen kræfter,",
+      "new_paragraph": false
+    },
+    {
+      "v": 39,
+      "ord_for_ord": "eller højde eller dybde eller nogen anden skabning vil kunne skille os fra Guds kærlighed, den [som er] i Kristus Jesus, vores herre.",
+      "hverdagsdansk": "hverken højde eller dybde eller noget andet skabt vil kunne skille os fra Guds kærlighed i Kristus Jesus, vores herre.",
+      "new_paragraph": false
+    }
+  ],
+  "notes": [
+    {
+      "note": "Udtrykket οὐκ ἐφείσατο (»skånede ikke«) kombineret med τοῦ ἰδίου υἱοῦ (»sin egen søn«) genkalder Septuagintas ordlyd i 1 Mos 22:12, 16 om Abraham og Isak (οὐκ ἐφείσω τοῦ υἱοῦ σου τοῦ ἀγαπητοῦ), et motiv der i jødisk tradition fra den anden tempelperiode var knyttet til lydighed og stedfortrædelse. Verbet παρέδωκεν (»udleverede«, jf. Es 53:6, 12 LXX) har en skarp juridisk og dramatisk klang af at overgive nogen til dom eller død, mens χαρίσεται (beslægtet med χάρις) betegner en fri, ufortjent gave.",
+      "ref": "8:32"
+    },
+    {
+      "note": "Versene er gennemført bygget over hellenistisk retssalsmetaforik: ἐγκαλέω (»rejse anklage«), δικαιόω (»erklære retfærdig / frikende« – gengivet juridisk med »frikender« i hverdagsdansk), κατακρίνω (»fordømme / dømme skyldig«) og ἐντυγχάνω, som i samtidige papyri er det tekniske udtryk for at rette en henvendelse til en myndighed eller tale en sag på andres vegne (derfor »taler vores sag« i hverdagsdansk frem for det kirkeligt prægede »går i forbøn«). Da de tidligste håndskrifter mangler tegnsætning og copula (ἐστίν) er udeladt, kan θεὸς ὁ δικαιῶν og Χριστὸς ὁ ἀποθανών... enten læses som bekræftende modsvar (som i SBLGNT's tegnsætning med semikolon) eller som retoriske spørgsmål (»Er det Gud, der frikender? [Nej!] ... Er det Kristus, der døde? [Nej!]«). Udtrykket ἐν δεξιᾷ τοῦ θεοῦ alluderer til tronbestigelsessalmen Sl 110:1 (109:1 LXX).",
+      "ref": "8:33–34"
+    },
+    {
+      "note": "SBLGNT markerer fem tekstkritiske varianter i vers 34: (1) futurum participium κατακρινῶν (der parallelliserer futurum i v. 33 og 35) over for præsens κατακρίνων (en ren accentforskel, da oldtidens majuskelhåndskrifter var uden accenter); (2) det kortere Χριστὸς over for det udvidede Χριστὸς Ἰησοῦς; (3) μᾶλλον δὲ over for det forstærkede μᾶλλον δὲ καί; (4) det kortere ἐγερθείς over for afskriverudvidelsen ἐγερθεὶς ἐκ νεκρῶν (»oprejst fra de døde«); og (5) ὅς καί ἐστιν over for udeladelse af καί. De kortere læsemåder i (2) og (4) regnes i reglen for ældst, da afskrivere havde tendens til at udfylde med kendte formler.",
+      "ref": "8:34"
+    },
+    {
+      "note": "Opregningen af syv lidelser i v. 35 følger den antikke genre peristasekatalog (prøvelseslister kendt fra stoiske og kyniske filosoffer samt 2 Kor 11:23–27), hvor θλῖψις (»trængsel/pres«) og στενοχωρία (»snæverhed/trange kår«) udgør et fast par (jf. Rom 2:9), og μάχαιρα betegner kortsværd og henrettelse (jf. Rom 13:4). Bemærk at spørgsmålet indledes personligt med τίς (»hvem«), selv om listen opregner upersonlige forhold – det fastholder anaforen fra v. 31–34 og peger frem mod de kosmiske magter i v. 38–39. Vers 36 er et ordret citat fra Sl 44:23 (43:23 LXX). Det sjældne verbum ὑπερνικῶμεν i v. 37 er en karakteristisk paulinsk ὑπέρ-sammensætning (»sejre overlegent«), og aoristparticipiet τοῦ ἀγαπήσαντος (»ham der elskede«) peger tilbage på en konkret historisk handling frem for blot en tidløs egenskab.",
+      "ref": "8:35–37"
+    },
+    {
+      "note": "SBLGNT's apparatmærke om ἐνεστῶτα οὔτε μέλλοντα οὔτε δυνάμεις markerer en vigtig ordstillingsvariant: De ældste håndskriftsvidner (fulgt af SBLGNT og NA28) lader det tidsmæssige par ἐνεστῶτα (»nuværende«) og μέλλοντα (»kommende«) skille δυνάμεις (»kræfter«) fra ἄγγελοι og ἀρχαί. Den senere byzantinske tradition flytter οὔτε δυνάμεις frem lige efter οὔτε ἀρχαί for at samle de tre magtbegreber (jf. 1 Kor 15:24) – et typisk eksempel på sekundær redaktionel udglatning.",
+      "ref": "8:38"
+    },
+    {
+      "note": "Rækken ἄγγελοι (»engle«), ἀρχαί (»herskermagter«) og δυνάμεις (»kræfter«) afspejler senjødisk og hellenistisk kosmologi med overmenneskelige magter, der påvirker menneskers tilværelse. Særligt markant er parret ὕψωμα (»højde«) og βάθος (»dybde«): I hellenistisk astrologi i 1. århundrede e.v.t. var ὕψωμα fagtermen for en stjernes eller planets zenit/eksaltation, hvor dens skæbneindflydelse ansås for stærkest, mens βάθος svarede til dens laveste position (nadir) eller underverdenens dyb. κτίσις (»skabning / noget skabt«) sammenfatter hele den skabte verden (jf. 8:19–22), og κύριος (»herre«) skrives med lille begyndelsesbogstav som titel frem for dogmatisk egennavn.",
+      "ref": "8:38–39"
+    }
+  ]
+}

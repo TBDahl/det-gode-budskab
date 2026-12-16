@@ -1,0 +1,178 @@
+{
+  "verses": [
+    {
+      "v": 1,
+      "ord_for_ord": "Og jeg anbefaler til jer Føbe, vores søster, som også er tjener for forsamlingen, den i Kenkreæ,",
+      "hverdagsdansk": "Jeg vil gerne anbefale vores søster Føbe til jer. Hun er også tjener for forsamlingen i Kenkreæ.",
+      "new_paragraph": true
+    },
+    {
+      "v": 2,
+      "ord_for_ord": "for at I skal tage imod hende i herren værdigt for de hellige, og bistå hende i hvilken som helst sag, [hvori] hun måtte have brug for jer; for hun er selv blevet beskytter for mange og for mig selv.",
+      "hverdagsdansk": "Tag imod hende som en, der hører herren til, sådan som det sømmer sig for de hellige, og hjælp hende med hvad som helst, hun måtte få brug for jer til. Hun har nemlig selv været velgører for mange – også for mig.",
+      "new_paragraph": false
+    },
+    {
+      "v": 3,
+      "ord_for_ord": "Hils Priska og Akvila, mine medarbejdere i Kristus Jesus,",
+      "hverdagsdansk": "Hils Priska og Akvila, mine medarbejdere i Kristus Jesus.",
+      "new_paragraph": true
+    },
+    {
+      "v": 4,
+      "ord_for_ord": "som for min sjæl lagde deres egen hals under, hvem ikke jeg alene takker, men også alle forsamlingerne af folkeslagene,",
+      "hverdagsdansk": "De satte selv livet på spil for mit, og det er ikke kun mig, der er dem taknemmelig, men også alle forsamlingerne blandt ikke-jøderne.",
+      "new_paragraph": false
+    },
+    {
+      "v": 5,
+      "ord_for_ord": "og forsamlingen i deres hus. Hils Epainetos, min elskede, som er førstegrøde af Asien til Kristus.",
+      "hverdagsdansk": "Hils også den forsamling, der mødes i deres hjem. Hils min kære Epainetos, som var den første i provinsen Asien, der sluttede sig til Kristus.",
+      "new_paragraph": false
+    },
+    {
+      "v": 6,
+      "ord_for_ord": "Hils Mariam, som har slidt meget for jer.",
+      "hverdagsdansk": "Hils Maria, som har arbejdet så hårdt for jer.",
+      "new_paragraph": false
+    },
+    {
+      "v": 7,
+      "ord_for_ord": "Hils Andronikos og Junia, mine slægtninge og mine medfanger, som er ansete blandt apostlene, [og] som også før mig har været i Kristus.",
+      "hverdagsdansk": "Hils Andronikos og Junia, mine landsmænd og medfanger. De er højt ansete blandt apostlene og hørte også Kristus til før mig.",
+      "new_paragraph": false
+    },
+    {
+      "v": 8,
+      "ord_for_ord": "Hils Ampliatos, min elskede i herren.",
+      "hverdagsdansk": "Hils Ampliatos, min kære ven i herren.",
+      "new_paragraph": false
+    },
+    {
+      "v": 9,
+      "ord_for_ord": "Hils Urbanos, vores medarbejder i Kristus, og Stakys, min elskede.",
+      "hverdagsdansk": "Hils Urbanos, vores medarbejder i Kristus, og min kære ven Stakys.",
+      "new_paragraph": false
+    },
+    {
+      "v": 10,
+      "ord_for_ord": "Hils Apelles, den prøvede i Kristus. Hils dem fra Aristobulos' [husstand].",
+      "hverdagsdansk": "Hils Apelles, som har stået sin prøve i Kristus. Hils dem, der hører til Aristobulos' husstand.",
+      "new_paragraph": false
+    },
+    {
+      "v": 11,
+      "ord_for_ord": "Hils Herodion, min slægtning. Hils dem fra Narkissos' [husstand], dem som er i herren.",
+      "hverdagsdansk": "Hils min landsmand Herodion. Hils dem fra Narkissos' husstand, som hører herren til.",
+      "new_paragraph": false
+    },
+    {
+      "v": 12,
+      "ord_for_ord": "Hils Tryfaina og Tryfosa, som slider i herren. Hils Persis, den elskede, som har slidt meget i herren.",
+      "hverdagsdansk": "Hils Tryfaina og Tryfosa, som arbejder hårdt i herrens tjeneste. Hils den afholdte Persis, som har arbejdet meget hårdt i herrens tjeneste.",
+      "new_paragraph": false
+    },
+    {
+      "v": 13,
+      "ord_for_ord": "Hils Rufus, den udvalgte i herren, og hans og min mor.",
+      "hverdagsdansk": "Hils den fremragende Rufus, som hører herren til, og hans mor, der også har været som en mor for mig.",
+      "new_paragraph": false
+    },
+    {
+      "v": 14,
+      "ord_for_ord": "Hils Asynkritos, Flegon, Hermes, Patrobas, Hermas og brødrene sammen med dem.",
+      "hverdagsdansk": "Hils Asynkritos, Flegon, Hermes, Patrobas, Hermas og de søskende, der er sammen med dem.",
+      "new_paragraph": false
+    },
+    {
+      "v": 15,
+      "ord_for_ord": "Hils Filologos og Julia, Nereus og hans søster, og Olympas og alle de hellige sammen med dem.",
+      "hverdagsdansk": "Hils Filologos og Julia, Nereus og hans søster, samt Olympas og alle de hellige, der er sammen med dem.",
+      "new_paragraph": false
+    },
+    {
+      "v": 16,
+      "ord_for_ord": "Hils hinanden med et helligt kys. Alle Kristus' forsamlinger hilser jer.",
+      "hverdagsdansk": "Hils hinanden med et helligt kys. Alle Kristus' forsamlinger sender jer deres hilsen.",
+      "new_paragraph": false
+    },
+    {
+      "v": 17,
+      "ord_for_ord": "Men jeg opfordrer jer, brødre, til at holde øje med dem, der skaber splittelserne og anstødsstenene i strid med den undervisning, som I lærte, og vend jer bort fra dem;",
+      "hverdagsdansk": "Jeg vil indtrængende bede jer, søskende, om at holde øje med dem, der skaber splittelse og lægger faldgruber ud i strid med den undervisning, I selv har modtaget, og hold jer væk fra dem.",
+      "new_paragraph": true
+    },
+    {
+      "v": 18,
+      "ord_for_ord": "for sådanne [mennesker] er ikke slaver for vores herre Kristus, men for deres egen bug, og gennem smuk tale og smiger bedrager de de godtroendes hjerter.",
+      "hverdagsdansk": "Den slags mennesker er nemlig ikke slaver for vores herre Kristus, men for deres egen mave, og med glatte ord og smiger fører de godtroende mennesker bag lyset.",
+      "new_paragraph": false
+    },
+    {
+      "v": 19,
+      "ord_for_ord": "For jeres lydighed er nået ud til alle; over jer glæder jeg mig altså, men jeg ønsker, at I skal være vise til det gode, og ufordærvede over for det onde.",
+      "hverdagsdansk": "Rygtet om jeres lydighed har nemlig nået alle, så jeg glæder mig over jer. Men jeg vil gerne have, at I er kloge, når det gælder det gode, og uskyldige, når det gælder det onde.",
+      "new_paragraph": false
+    },
+    {
+      "v": 20,
+      "ord_for_ord": "Men fredens Gud vil knuse Satan under jeres fødder i hast. Vores herre Jesus Kristus' nåde [være] med jer.",
+      "hverdagsdansk": "Og fredens Gud vil snart knuse Satan under jeres fødder. Må vores herre Jesus Kristus' nåde være med jer.",
+      "new_paragraph": false
+    },
+    {
+      "v": 21,
+      "ord_for_ord": "Timoteus, min medarbejder, hilser jer, og Lukius og Jason og Sosipatros, mine slægtninge.",
+      "hverdagsdansk": "Min medarbejder Timoteus hilser jer, og det samme gør mine landsmænd Lukius, Jason og Sosipatros.",
+      "new_paragraph": true
+    },
+    {
+      "v": 22,
+      "ord_for_ord": "Jeg, Tertius, som har skrevet brevet, hilser jer i herren.",
+      "hverdagsdansk": "Jeg, Tertius, der har nedskrevet dette brev, hilser jer i herren.",
+      "new_paragraph": false
+    },
+    {
+      "v": 23,
+      "ord_for_ord": "Gajus, min og hele forsamlingens vært, hilser jer. Erastos, byens forvalter, hilser jer, og Kvartus, broderen.",
+      "hverdagsdansk": "Gajus, som er vært for både mig og hele forsamlingen, hilser jer. Det samme gør byens kasserer, Erastos, og vores bror Kvartus.",
+      "new_paragraph": false
+    },
+    {
+      "v": 24,
+      "ord_for_ord": "Vores herre Jesus Kristus' nåde [være] med jer alle. Amen.",
+      "hverdagsdansk": "Må vores herre Jesus Kristus' nåde være med jer alle. Amen.",
+      "new_paragraph": true
+    }
+  ],
+  "notes": [
+    {
+      "note": "Føbe omtales som διάκονος (oversat 'tjener', ikke det senere anakronistiske kirkeembede 'diakon') i forsamlingen i Kenkreæ, Korints østlige havneby, hvorfra Paulus sandsynligvis skrev brevet ca. 57 e.v.t. Hun betegnes desuden som προστάτις ('beskytter' i Trin 1, 'velgører' i Trin 2), en teknisk term fra det græsk-romerske patronatssystem om en økonomisk velstående beskytter og støtte, der kunne repræsentere og understøtte andre socialt og juridisk. Sammen med anbefalingsformularen i v. 1–2 tyder dette på, at Føbe var brevoverbringer og måske også oplæser af Romerbrevet i Rom. Tekstkritisk udelader en række håndskrifter (bl.a. B, D, F, G) καὶ før διάκονον i v. 1, mens bl.a. א, A og C* medtager det ('som også er tjener').",
+      "ref": "16:1–2"
+    },
+    {
+      "note": "I v. 4 gengives ψυχή konservativt som 'sjæl' i Trin 1 og som 'liv' i Trin 2, hvor det græske billedsprog 'lagde deres egen hals under' (τὸν ἑαυτῶν τράχηλον ὑπέθηκαν, et idiom for at risikere halshugning) overføres til nudansk 'satte selv livet på spil'. I v. 5 har de ældste og bedste håndskrifter (P46, א, A, B, C, D*) 'Asien' (Ἀσίας, den romerske provins i det vestlige Lilleasien med Efesos som centrum), mens den yngre byzantinske tradition ændrer til 'Akaia' (Ἀχαΐας), formentlig som harmonisering med 1 Kor 16:15 om Stefanas' husstand.",
+      "ref": "16:4–5"
+    },
+    {
+      "note": "Navnet Ἰουνίαν er akkusativ af det udbredte romerske kvindenavn Iunia (Junia); et maskulint 'Junias' er ikke dokumenteret i antikke græske eller latinske indskrifter, og P46 læser endda et andet kvindenavn (Ἰουλίαν, Julia). Udtrykket ἐπίσημοι ἐν τοῖς ἀποστόλοις betyder efter normal græsk syntaks inklusivt 'ansete blandt apostlene' (altså regnet med blandt apostlene, sådan som også antikke græske fortolkere som Johannes Chrysostomos forstod det). Betegnelsen συγγενεῖς (også i v. 11 og 21) er i Trin 1 gengivet bogstaveligt 'slægtninge' og i Trin 2 'landsmænd', da Paulus bruger ordet om sine jødiske landsmænd (jf. Rom 9:3).",
+      "ref": "16:7"
+    },
+    {
+      "note": "Formuleringerne 'dem fra Aristobulos' [husstand]' og 'dem fra Narkissos' [husstand]' (τοὺς ἐκ τῶν ...) betegner slaver og frigivne tilknyttet prominente romerske husholdninger – sandsynligvis Aristobulos (barnebarn af Herodes den Store) og Tiberius Claudius Narcissus (kejser Claudius' indflydelsesrige frigivne, henrettet i 54 e.v.t.), hvis personale overgik til kejserens egen husstand (familia Caesaris). Sammen med de mange græske og latinske slave- og frigivnenavne i v. 3–15 (f.eks. Ampliatos, Urbanos, Tryfaina, Tryfosa, Hermes og Hermas) vidner hilsenlisten om, at forsamlingerne i Rom i høj grad bestod af slaver, frigivne og indvandrere samlet i mindre husforsamlinger.",
+      "ref": "16:10–11"
+    },
+    {
+      "note": "I v. 17 har SBLGNT imperativen ἐκκλίνετε ('vend jer bort') støttet af bl.a. א, A, B og C, mens vestlige vidner (D, F, G) udglatter syntaksen med infinitiven ἐκκλίνειν parallelt til σκοπεῖν. I v. 18 bevares slaverimetaforen i verbet δουλεύουσιν ('er slaver for') i begge trin i skarp kontrast til 'deres egen bug/mave' (κοιλία, et klassisk polemisk billede på egeninteresse og begær). Bemærk også, at εὐλογία her anvendes i sin klassisk-retoriske, nedsættende betydning 'smiger / pæne ord' sammen med χρηστολογία ('glatte ord'), ikke som liturgisk 'velsignelse'.",
+      "ref": "16:17–18"
+    },
+    {
+      "note": "Tertius' indskud i v. 22 er et sjældent eksempel på, at en antik skriver (amanuensis), som nedskrev brevet efter Paulus' diktat, selv træder frem med en hilsen. Navnene Tertius ('den tredje') og Kvartus ('den fjerde', v. 23) er typiske latinske navne ofte båret af slaver eller frigivne. Erastos i v. 23 tituleres οἰκονόμος τῆς πόλεως ('byens forvalter' i Trin 1, 'byens kasserer' i Trin 2), en kommunal embedsmand eller offentlig regnskabsfører i Korint; i Korint er fundet en latinsk indskrift fra midten af 1. årh. e.v.t. om en aedilis ved navn Erastus, som dog i forskningen diskuteres for, om det drejer sig om samme person eller en lavere kommunal funktionær.",
+      "ref": "16:22–23"
+    },
+    {
+      "note": "V. 24 ('Vores herre Jesus Kristus' nåde [være] med jer alle. Amen.') er i SBLGNT markeret som tekstkritisk omstridt og mangler helt i de ældste og vægtigste håndskrifter (P46, P61, א, A, B, C, 1739 m.fl.). Verset er sandsynligvis en sekundær liturgisk dublet af v. 20b (hvor 'Kristus' også mangler i enkelte håndskrifter), opstået i forbindelse med den komplekse tidlige overlevering af Romerbrevets slutning, hvor doksologien (16:25–27) og nådehilsenerne cirkulerede placeret efter henholdsvis kap. 14, 15 eller 16. Også det afsluttende 'Amen' udelades i flere håndskrifter, der ellers medtager v. 24 (f.eks. D* og G).",
+      "ref": "16:20, 24"
+    }
+  ]
+}
