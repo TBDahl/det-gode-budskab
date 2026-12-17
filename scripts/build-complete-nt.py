@@ -106,6 +106,73 @@ def format_hverdagsdansk_book(hverdag_md: str) -> tuple[str, str]:
     return intro_md, "\n".join(out_lines).strip()
 
 
+def parse_notes_by_chapter(noter_md: str) -> tuple[dict[int, str], str]:
+    """Return ({chapter_num: notes_md}, fallback_single_chapter_notes_md) from 03-noter.md."""
+    _, body = strip_first_h1(noter_md)
+    m2 = re.search(r"^##\s+2\.\s+[^\n]+\n", body, re.M)
+    sec2 = body[m2.end():].strip() if m2 else body
+    sec2 = re.sub(r"\[([^\]]+)\]\(\./[^)]+\.md\)", r"\1", sec2)
+    parts = re.split(r"^###\s+Kapitel\s+(\d+)\s*$", sec2, flags=re.M)
+    if len(parts) == 1:
+        return {}, sec2
+    ch_map: dict[int, str] = {}
+    i = 1
+    while i < len(parts):
+        ch_num = int(parts[i])
+        ch_body = parts[i + 1].strip() if i + 1 < len(parts) else ""
+        ch_map[ch_num] = ch_body
+        i += 2
+    return ch_map, ""
+
+
+def format_hverdagsdansk_study_book(h_intro: str, h_text: str, noter_md: str, book_dir: str) -> tuple[str, str]:
+    """Return (study_md, study_html) with chapter notes placed directly under each chapter."""
+    ch_notes, single_notes = parse_notes_by_chapter(noter_md)
+    intro_html = markdown.markdown(h_intro, extensions=["tables", "fenced_code", "smarty"])
+
+    if not ch_notes:
+        text_html = markdown.markdown(h_text, extensions=["tables", "fenced_code", "smarty"])
+        text_html = re.sub(r"<strong>(\d+)</strong>\s*", r'<span class="verse-num">\1</span>', text_html)
+        text_html = apply_textual_coloring(text_html, book_dir)
+        notes_html = markdown.markdown(single_notes, extensions=["tables", "fenced_code", "smarty"])
+        study_md = f"{h_intro}\n\n{h_text}\n\n#### Noter\n\n{single_notes}"
+        study_html = (
+            f"{intro_html}{text_html}"
+            f'<div class="chapter-notes"><div class="chapter-notes-title">Noter</div>{notes_html}</div>'
+        )
+        return study_md, study_html
+
+    ch_parts = re.split(r"^(###\s+Kapitel\s+(\d+)\s*)$", h_text, flags=re.M)
+    md_out = [h_intro, ""]
+    html_out = [intro_html]
+    if ch_parts[0].strip():
+        md_out.append(ch_parts[0].strip())
+        html_out.append(markdown.markdown(ch_parts[0].strip(), extensions=["tables", "fenced_code", "smarty"]))
+
+    i = 1
+    while i < len(ch_parts):
+        heading = ch_parts[i].strip()
+        ch_num = int(ch_parts[i + 1])
+        ch_body = ch_parts[i + 2].strip() if i + 2 < len(ch_parts) else ""
+        ch_md = f"{heading}\n\n{ch_body}"
+        ch_html = markdown.markdown(ch_md, extensions=["tables", "fenced_code", "smarty"])
+        ch_html = re.sub(r"<strong>(\d+)</strong>\s*", r'<span class="verse-num">\1</span>', ch_html)
+        ch_html = apply_textual_coloring(ch_html, book_dir)
+        html_out.append(ch_html)
+        md_out.append(ch_md)
+
+        if ch_num in ch_notes and ch_notes[ch_num]:
+            n_md = ch_notes[ch_num]
+            n_html = markdown.markdown(n_md, extensions=["tables", "fenced_code", "smarty"])
+            html_out.append(
+                f'<div class="chapter-notes"><div class="chapter-notes-title">Noter til kapitel {ch_num}</div>{n_html}</div>'
+            )
+            md_out.append(f"#### Noter til kapitel {ch_num}\n\n{n_md}")
+        i += 3
+
+    return "\n\n".join(md_out), "\n".join(html_out)
+
+
 CSS = """
 @page {
     size: A4;
@@ -300,6 +367,50 @@ blockquote {
     margin-bottom: 3pt;
 }
 
+.chapter-notes {
+    margin: 9pt 0 14pt 0;
+    padding: 8pt 11pt;
+    background: #faf8f4;
+    border-top: 1pt solid #d8d0c3;
+    border-bottom: 0.6pt solid #e4ddd0;
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 8.4pt;
+    line-height: 1.46;
+    color: #3a352e;
+}
+
+.chapter-notes-title {
+    font-size: 8pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #8c6d46;
+    margin: 0 0 4pt 0;
+}
+
+.chapter-notes h3 {
+    font-size: 8.6pt;
+    font-weight: 700;
+    color: #6b5131;
+    margin: 6pt 0 3pt 0;
+}
+
+.chapter-notes ul {
+    margin: 0 0 4pt 0;
+    padding-left: 14pt;
+}
+
+.chapter-notes li {
+    margin-bottom: 2.5pt;
+}
+
+.chapter-notes code {
+    font-family: 'Noto Serif', serif;
+    font-size: 8.5pt;
+    background: transparent;
+    color: #1c1b18;
+}
+
 .toc ul {
     columns: 2;
     column-gap: 18pt;
@@ -395,12 +506,22 @@ def main() -> None:
         "## Indhold",
         "",
     ]
+    study_md_parts = [
+        "# Det Nye Testamente — Hverdagsdansk (Studieudgave med kapitelnoter)",
+        "",
+        "- **Tekstgrundlag:** Kritisk koine-græsk grundtekst (NA28 / ECM / SBLGNT)",
+        "- **Indhold:** Alle 27 nytestamentlige skrifter i traditionel kanonisk rækkefølge på naturligt, nutidigt dansk med filologiske, historisk-kritiske og tekstkritiske noter placeret direkte under hvert kapitel.",
+        "",
+        "## Indhold",
+        "",
+    ]
 
     for idx, b in enumerate(books, start=1):
         anchor = re.sub(r"^\d+-", "", b["dir"])
         line = f"{idx}. [{b['title_da']}](#{anchor})"
         ord_md_parts.append(line)
         hverdag_md_parts.append(line)
+        study_md_parts.append(line)
 
     ord_html_parts = [
         '<div class="toc"><h2>Indhold</h2><ul>'
@@ -409,6 +530,12 @@ def main() -> None:
         + TV_LEGEND_HTML
     ]
     hverdag_html_parts = [
+        '<div class="toc"><h2>Indhold</h2><ul>'
+        + "".join(f"<li>{idx}. {b['title_da']}</li>" for idx, b in enumerate(books, start=1))
+        + "</ul></div>"
+        + TV_LEGEND_HTML
+    ]
+    study_html_parts = [
         '<div class="toc"><h2>Indhold</h2><ul>'
         + "".join(f"<li>{idx}. {b['title_da']}</li>" for idx, b in enumerate(books, start=1))
         + "</ul></div>"
@@ -478,12 +605,28 @@ def main() -> None:
             f'<div class="book-start"><h1>{order}. {title_da}</h1>{h_body_html}</div>'
         )
 
+        study_book_md, study_book_html = format_hverdagsdansk_study_book(h_intro, h_text, noter_raw, b["dir"])
+        study_md_parts.extend([
+            "",
+            "---",
+            "",
+            f"## {order}. {title_da}",
+            "",
+            study_book_md,
+        ])
+        study_html_parts.append(
+            f'<div class="book-start"><h1>{order}. {title_da}</h1>{study_book_html}</div>'
+        )
+
     ord_md_path = ROOT / "Det-Nye-Testamente-Ord-for-ord.md"
     hverdag_md_path = ROOT / "Det-Nye-Testamente-Hverdagsdansk.md"
+    study_md_path = ROOT / "Det-Nye-Testamente-Hverdagsdansk-Studieudgave.md"
     ord_md_path.write_text("\n".join(ord_md_parts) + "\n", encoding="utf-8")
     hverdag_md_path.write_text("\n".join(hverdag_md_parts) + "\n", encoding="utf-8")
+    study_md_path.write_text("\n".join(study_md_parts) + "\n", encoding="utf-8")
     print(f"Skrev {ord_md_path}")
     print(f"Skrev {hverdag_md_path}")
+    print(f"Skrev {study_md_path}")
 
     render_volume_pdf(
         output_path=ROOT / "Det-Nye-Testamente-Ord-for-ord.pdf",
@@ -498,6 +641,13 @@ def main() -> None:
         title="Det Nye Testamente — Hverdagsdansk",
         subtitle="Alle 27 skrifter i naturligt, nutidigt dansk udledt fra NA28 / ECM / SBLGNT",
         body_html="\n".join(hverdag_html_parts),
+    )
+    render_volume_pdf(
+        output_path=ROOT / "Det-Nye-Testamente-Hverdagsdansk-Studieudgave.pdf",
+        kicker="Samlet studieudgave · Trin 2 + Kapitelnoter",
+        title="Det Nye Testamente — Hverdagsdansk (Studieudgave)",
+        subtitle="Alle 27 skrifter på nutidigt dansk med filologiske og tekstkritiske noter under hvert kapitel",
+        body_html="\n".join(study_html_parts),
     )
 
 
