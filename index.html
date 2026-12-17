@@ -394,6 +394,18 @@
       border-left: 3px solid var(--accent);
       font-size: 0.94rem;
     }
+    .txt-late { color: #9e5b16; }
+    .txt-disputed { color: #37608c; }
+    .tv-legend {
+      margin: 0 0 14px;
+      padding: 10px 14px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      font-family: 'Noto Sans', sans-serif;
+      font-size: 0.85rem;
+      line-height: 1.5;
+    }
 
     footer {
       border-top: 1px solid var(--border);
@@ -529,6 +541,54 @@
       return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     }
 
+    function renderBookMarkdown(md, bookDir) {
+      let html = simpleMarkdownToHtml(md);
+      if (bookDir) {
+        html = applyModalTextualColoring(html, bookDir);
+      }
+      return html;
+    }
+
+    const DISPUTED_VERSES = {
+      "25-matthaeusevangeliet": { 16: [3] },
+      "27-lukasevangeliet": { 22: [43, 44], 23: [34] },
+      "20-1-korintherbrev": { 14: [34, 35] }
+    };
+
+    function applyModalTextualColoring(html, bookDir) {
+      if (html.includes("⟦")) {
+        html = html.replace(/⟦([\s\S]*?)⟧/g, (_, inner) => {
+          const cleaned = inner.replace(/\((?:Senere\s+[^)]+)\)\s*/g, "").trimStart();
+          return cleaned
+            .split(/(<\/?(?:p|h[1-6]|div|blockquote)[^>]*>)/)
+            .map(part => {
+              if (!part) return "";
+              if (/^<\/?(?:p|h[1-6]|div|blockquote)[^>]*>$/.test(part)) return part;
+              return part.trim() ? `<span class="txt-late">${part}</span>` : part;
+            })
+            .join("");
+        });
+      }
+      const chMap = DISPUTED_VERSES[bookDir];
+      if (chMap) {
+        const parts = html.split(/(<h[23]>Kapitel\s+\d+<\/h[23]>)/);
+        for (let i = 1; i < parts.length; i += 2) {
+          const m = parts[i].match(/Kapitel\s+(\d+)/);
+          if (m && chMap[Number(m[1])] && parts[i + 1]) {
+            for (const v of chMap[Number(m[1])]) {
+              const re = new RegExp(`(<strong>${v}<\\/strong>[\\s\\S]*?)(?=<strong>\\d+<\\/strong>|<\\/p>)`, "g");
+              parts[i + 1] = parts[i + 1].replace(re, '<span class="txt-disputed">$1</span>');
+            }
+          }
+        }
+        html = parts.join("");
+      }
+      if (html.includes("txt-late") || html.includes("txt-disputed")) {
+        html = `<div class="tv-legend"><div><strong class="txt-late">Varm ravbrun tekst:</strong> Senere tilføjelse (mangler i de ældste håndskrifter).</div><div><strong class="txt-disputed">Skiferblå tekst:</strong> Tekstkritisk omstridt (delte tidlige håndskrifter).</div></div>` + html;
+      }
+      return html;
+    }
+
     function simpleMarkdownToHtml(md) {
       const lines = md.split(/\r?\n/);
       let html = "";
@@ -607,14 +667,14 @@
       }).join("");
     }
 
-    async function loadMarkdownIntoModal(url) {
+    async function loadMarkdownIntoModal(url, bookDir) {
       const body = document.getElementById("modalBody");
       body.innerHTML = "<p>Indlæser...</p>";
       try {
         const res = await fetch(url);
         if (!res.ok) throw new Error(res.statusText);
         const text = await res.text();
-        body.innerHTML = simpleMarkdownToHtml(text);
+        body.innerHTML = bookDir ? renderBookMarkdown(text, bookDir) : simpleMarkdownToHtml(text);
         body.scrollTop = 0;
       } catch (err) {
         body.innerHTML = `<p>Kunne ikke hente filen (${escapeHtml(String(err))}).</p>`;
@@ -637,12 +697,12 @@
         btn.addEventListener("click", () => {
           tabsEl.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
           btn.classList.add("active");
-          loadMarkdownIntoModal(`./${dir}/${btn.dataset.file}`);
+          loadMarkdownIntoModal(`./${dir}/${btn.dataset.file}`, dir);
         });
       });
 
       document.getElementById("readerModal").classList.add("open");
-      loadMarkdownIntoModal(`./${dir}/${initialFile}`);
+      loadMarkdownIntoModal(`./${dir}/${initialFile}`, dir);
     }
 
     function openDocModal(title, url) {

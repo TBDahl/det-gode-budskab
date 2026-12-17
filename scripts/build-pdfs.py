@@ -7,6 +7,7 @@ import re
 import sys
 import markdown
 import weasyprint
+from textual_variants import TV_CSS, TV_LEGEND_HTML, apply_textual_coloring, DISPUTED_VERSES
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -361,7 +362,7 @@ def render_pdf(output_path: Path, kicker: str, title: str, subtitle: str, body_h
 <head>
 <meta charset="utf-8" />
 <title>{escape_html(title)}</title>
-<style>{CSS}</style>
+<style>{CSS}{TV_CSS}</style>
 </head>
 <body>
   <div class="doc-header">
@@ -393,8 +394,10 @@ def build_book_pdfs(book: dict, total_books: int) -> None:
     hverdag_md = hverdag_path.read_text(encoding="utf-8")
     noter_md = noter_path.read_text(encoding="utf-8")
 
-    ord_html = format_word_for_word_html(ord_md)
-    hverdag_html = format_hverdagsdansk_html(hverdag_md)
+    ord_html = apply_textual_coloring(format_word_for_word_html(ord_md), book["dir"])
+    hverdag_html = apply_textual_coloring(format_hverdagsdansk_html(hverdag_md), book["dir"])
+    if "txt-late" in hverdag_html or "txt-disputed" in hverdag_html:
+        hverdag_html = TV_LEGEND_HTML + hverdag_html
     _, noter_body = strip_first_h1(noter_md)
     noter_body_clean = re.sub(r"\[([^\]]+)\]\(\./[^)]+\.md\)", r"\1", noter_body)
     noter_html = md_to_html(noter_body_clean)

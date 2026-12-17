@@ -6,6 +6,7 @@ import json
 import re
 import markdown
 import weasyprint
+from textual_variants import TV_CSS, TV_LEGEND_HTML, apply_textual_coloring, DISPUTED_VERSES
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -310,7 +311,7 @@ blockquote {
     margin-bottom: 3pt;
     break-inside: avoid;
 }
-"""
+""" + TV_CSS
 
 
 def render_volume_pdf(output_path: Path, kicker: str, title: str, subtitle: str, body_html: str) -> None:
@@ -405,11 +406,13 @@ def main() -> None:
         '<div class="toc"><h2>Indhold</h2><ul>'
         + "".join(f"<li>{idx}. {b['title_da']}</li>" for idx, b in enumerate(books, start=1))
         + "</ul></div>"
+        + TV_LEGEND_HTML
     ]
     hverdag_html_parts = [
         '<div class="toc"><h2>Indhold</h2><ul>'
         + "".join(f"<li>{idx}. {b['title_da']}</li>" for idx, b in enumerate(books, start=1))
         + "</ul></div>"
+        + TV_LEGEND_HTML
     ]
 
     for idx, b in enumerate(books, start=1):
@@ -457,6 +460,7 @@ def main() -> None:
             f"{ord_intro}\n\n{ord_text}", extensions=["tables", "fenced_code", "smarty"]
         )
         ord_body_html = re.sub(r"<strong>(\d+)</strong>\s*", r'<span class="verse-num">\1</span>', ord_body_html)
+        ord_body_html = apply_textual_coloring(ord_body_html, b["dir"])
         notes_html = markdown.markdown(notes_clean, extensions=["tables", "fenced_code", "smarty"])
         ord_html_parts.append(
             f'<div class="book-start"><h1>{order}. {title_da}</h1>'
@@ -469,6 +473,7 @@ def main() -> None:
             f"{h_intro}\n\n{h_text}", extensions=["tables", "fenced_code", "smarty"]
         )
         h_body_html = re.sub(r"<strong>(\d+)</strong>\s*", r'<span class="verse-num">\1</span>', h_body_html)
+        h_body_html = apply_textual_coloring(h_body_html, b["dir"])
         hverdag_html_parts.append(
             f'<div class="book-start"><h1>{order}. {title_da}</h1>{h_body_html}</div>'
         )
